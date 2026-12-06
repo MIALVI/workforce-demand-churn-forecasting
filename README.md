@@ -170,7 +170,7 @@ requirements.txt     Python dependencies
 5. Accuracy optimization (Phase 9; each step can take several minutes): `python -m src.run_optimize run` (variants), `compare`, `confirm`, `adopt`; the adopted forecasts are in `results/optimization/adopted_predictions.csv`.
 6. Longer history (Phase 9b): `python -m src.run_history run --start-fy 2016 --fold fold1` (one start and fold per call, about 80 s), then `python -m src.run_history compare`.
 7. Twenty companies (Phase 9c): `python -m src.run_targets20 run --fold fold1 --part pooled` and `--part ts` for each fold, then `python -m src.run_targets20 compare`.
-8. Dashboard: `streamlit run dashboard/app.py`.
+8. Dashboard: `streamlit run dashboard/app.py`. On a Mac where `pip` or `streamlit` is not found, use a virtual environment once: `python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt`, then `streamlit run dashboard/app.py` (open `http://localhost:8501`, page "Month, quarter or year?"). Next time only `source venv/bin/activate` is needed. `venv/` is git-ignored.
 
 ## 8. Limitations
 - Counts are H-1B certified worker positions, a proxy for hiring demand and not total hiring.

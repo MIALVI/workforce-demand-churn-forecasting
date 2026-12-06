@@ -29,6 +29,7 @@ Out of scope: the accuracy of the DOL source data itself, and the results of the
 
 **Prerequisites**
 - Python 3.11+ and `pip install -r requirements.txt`
+- On a Mac without `pip` on the PATH: `python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt` (the `venv/` folder is git-ignored); then `python -m pytest tests -q`
 - The data and results committed in the repo: `data/processed/h1b/workforce_demand_monthly.csv.gz`, `data/processed/panels/*.csv`, `results/phase3`, `results/phase5`, `results/phase6`. The raw DOL files are **not** needed.
 
 **Python suite** (from the project root, about 3 minutes)
