@@ -25,6 +25,7 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 | Phase 9b: longer history (`src/history.py`, `src/run_history.py`, `results/history/`, `data/processed/h1b_fy2010_2019/`, `tests/test_history.py`) | Done 2026-12-06: FY2010-FY2019 files combined (12/12 months each, no gap before FY2020), renames merged, same models trained from FY2016, FY2013, FY2010. No gain, older starts are worse (average, next month: 29.3 / 29.8 / 30.6 / 31.8); window stays FY2020-FY2025; 7 tests |
 | Phase 9c: 20 target companies (`src/more_targets.py`, `src/run_targets20.py`, `results/targets20/`, `tests/test_targets20.py`) | Done 2026-12-06: ten more IT services firms (chosen on FY2020-22 positions), pooled models trained on 20. Method beats naive on the new firms too; first-ten gain is small (Ridge plan 34.4 to 32.2, average plan 33.7 to 32.7) and does not beat the wide-pool model; 5 tests |
 | Phase 9d: planning-level view (dashboard page "Month, quarter or year?", `dashboard/data.py` `horizon_errors`, 3 new dashboard tests) | Done 2026-12-06: same 12-month plan read at month / quarter / year; adopted model 31.8 / 26.9 / 19.2 % (10 together 15.6 %); pick a company and models; limits stated on the page. Pushed to `main` (commit 015f507); local run on a Mac uses a virtual environment (see README step 8); `venv/`, `.agents/` and `.claude/` are git-ignored |
+| Phase 9f: planning ideas (`src/planning.py`, `src/run_planning.py`, `results/planning/`, `tests/test_planning.py`, notebook section 8, dashboard ranges + "tried" table) | Done 2026-12-06: direct quarter/year Ridge, top-down split, calendar / COVID / year-on-year features and 80% ranges tested with a fixed rule; none beats the adopted model (direct Ridge beats the same Ridge summed, not the adopted average); ranges contain 83% / 86% / 87% of actuals (month / quarter / year); 18 new tests (87 passed, 1 xfailed in total) |
 | **Phase 9e** (final README read-through, submission checklist, contribution documents) | **Not started** |
 | GitHub repo | Not created or pushed yet (team lead creates it; repo name: `workforce-demand-churn-forecasting`) |
 | Contribution documents (one per member, named by roll number) | Not written |
@@ -68,16 +69,24 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
    **Phase 9b done:** longer history tested, no gain (`python -m src.run_history`).
    **Phase 9c done:** 20 target companies tested (`python -m src.run_targets20`).
    **Phase 9d done:** dashboard page "Month, quarter or year?".
+   **Phase 9f done:** planning ideas and forecast ranges (`python -m src.run_planning ...`).
    **Phase 9e next:** final README read-through, submission checklist, contribution documents.
 7. Later: final README and submission (Phase 9), contribution documents.
 8. ~~Fill the README "Key results" and "Challenges" tables~~ Done for Phases 1-8.
+
+### FY2026 data: steps to add a fourth test year
+Needed: the FY2026 Q1, Q2 and Q3 LCA disclosure files (Oct 2025 to Jun 2026) from the DOL OFLC performance page (`https://www.dol.gov/agencies/eta/foreign-labor/performance`, section LCA programs). The repository already has Jul-Sep 2026 (Q4). OFLC released Q3 on 2026-08-14 and Q4 later.
+1. Download the three xlsx files and put them with the other quarterly files in the raw folder; run `java -Xmx8g combiner/H1BCombiner.java <raw_folder> <output_folder>`.
+2. Check `combine_report.txt`: FY2026 should show 12 of 12 months.
+3. Then, as a separate change: set `windows.complete_end` to `2026-09`, add a `fold4` (train FY2020-FY2025, test FY2026) to `config.yaml`, and make the 72-month constants in `src/models.py` and `src/optimize.py` follow the config (they are fixed at 72 today). Re-run Phases 3 to 9f and the tests. This also turns the FY2026 stress test into a normal fold.
+Not done yet: it changes every saved result, so it needs the team's decision first.
 
 ## 6. Open decisions (need an answer from the team or advisor)
 - Revenue: tested, no gain (Phase 7); keep it out? (Compunnel and TCS have no usable series.)
 - Add earlier years (FY2018-19)?
 - How to group small stacks (`Dev-other`)?
 - Threshold for Declining (plan says +/-10%); Phase 6 shows the best model changes with +-5% / +-15%.
-- Quarterly forecasting as its own target (the dashboard page "Month, quarter or year?" shows the summed-monthly version): Phase 9 reports quarterly error only as summed monthly forecasts. Add a direct quarterly model?
+- Quarterly forecasting as its own target: Phase 9f tested a direct quarterly / yearly Ridge; it does not beat the summed adopted forecasts (quarter 30.9% against 26.9%). Keep the summed way as the headline?
 - Add earlier years (FY2018-19)? Answered: FY2010-FY2019 were added and tested (Phase 9b); older training data made the models worse, so we do not use it.
 - Target list: 10 companies (plan) or 20 (Phase 9c shows the method works for both; the extra ten are listed in `config.yaml`, `extra_targets`)? Which one is the headline?
 - Phase 9 gain is small and several variants were compared; keep the adopted model as the headline, or keep Phase 3 as the headline and show Phase 9 as an extra?

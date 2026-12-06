@@ -27,6 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 LEVELS = P.LEVELS                      # Junior, Mid, Senior, Architect, Management, Unspecified
 N_TOP = 10
 EXTRAS = ("none", "phase1", "market", "both", "season", "season_both", "mktseason")
+CAL_EXTRAS = ("cal", "covid", "yoy", "calcovidyoy")   # Phase 9f: calendar, COVID-regime and year-on-year features (not in the default sweep)
 HUBER_GRID = [{"alpha": a} for a in (0.1, 1.0, 10.0, 100.0)]
 HUBER_DEFAULT = {"alpha": 10.0}
 
@@ -102,6 +103,15 @@ def x_at(E, idx, o, h, extra):
         si = seasonal_index(E, o)
         cols.append(np.full(n, si[t % 12] - si[o % 12]))     # expected seasonal move between the origin month and the target month
         cols.append(np.full(n, si[t % 12]))
+    if extra in ("cal", "calcovidyoy"):                       # one dummy per fiscal month of the target month (0 = October)
+        oh = np.zeros(12); oh[t % 12] = 1.0
+        cols.extend(np.full(n, v) for v in oh)
+    if extra in ("covid", "calcovidyoy"):                     # Mar-Sep 2020 (index 5..11) is inside the trailing-year window / is "the same month last year"
+        cols.append(np.full(n, float(o - 11 <= 11)))           # only origins o <= 22 (all training rows); never true for a test-year origin
+        cols.append(np.full(n, float(5 <= t - 12 <= 11)))
+    if extra in ("yoy", "calcovidyoy"):                       # last 3 months against the same 3 months a year earlier (0 until 14 months of history)
+        cols.append(_yoy(y, o))
+        cols.append(np.full(n, _yoy(E.MKT[None, :], o)[0]))
     if extra in ("season", "season_both"):
         # company-specific seasonal shape: each of the ten consultancies gets its own weight on sin, cos and last year's same month
         base3 = [cols[6], cols[7], cols[5]]
@@ -109,6 +119,13 @@ def x_at(E, idx, o, h, extra):
             f = (idx == c).astype(float)
             cols.extend(f * b for b in base3)
     return np.column_stack(cols)
+
+
+def _yoy(y, o):
+    """Log growth of the last 3 months over the same 3 months one year earlier, per row of y (2-D). Months <= o only."""
+    if o < 14:
+        return np.zeros(y.shape[0])
+    return np.log1p(y[:, o - 2:o + 1].mean(1)) - np.log1p(y[:, o - 14:o - 11].mean(1))
 
 
 def seasonal_index(E, o):

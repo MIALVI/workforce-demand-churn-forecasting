@@ -1,0 +1,13 @@
+fold,level,coverage,n,n_calib,median_upper_over_lower
+fold1,month,0.825,120,120.0,3.66
+fold1,quarter,0.9,40,40.0,3.505
+fold1,year,0.7,10,10.0,1.956
+fold2,month,0.775,120,240.0,3.139
+fold2,quarter,0.75,40,80.0,2.904
+fold2,year,0.9,10,20.0,2.137
+fold3,month,0.892,120,360.0,3.187
+fold3,quarter,0.925,40,120.0,2.951
+fold3,year,1.0,10,30.0,1.946
+all (folds 1-3),month,0.831,360,,
+all (folds 1-3),quarter,0.858,120,,
+all (folds 1-3),year,0.867,30,,

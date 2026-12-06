@@ -1,0 +1,89 @@
+model,level,fold,sMAPE
+Average of 4 with direct Ridge,quarter,fold0,37.001
+Average of 4 with direct Ridge,quarter,fold1,23.882
+Average of 4 with direct Ridge,quarter,fold2,32.454
+Average of 4 with direct Ridge,quarter,fold3,25.151
+Average of 4 with direct Ridge,year,fold0,20.905
+Average of 4 with direct Ridge,year,fold1,23.883
+Average of 4 with direct Ridge,year,fold2,24.136
+Average of 4 with direct Ridge,year,fold3,9.431
+Blend: direct Ridge + summed average,quarter,fold0,35.681
+Blend: direct Ridge + summed average,quarter,fold1,24.905
+Blend: direct Ridge + summed average,quarter,fold2,32.233
+Blend: direct Ridge + summed average,quarter,fold3,26.919
+Blend: direct Ridge + summed average,year,fold0,18.643
+Blend: direct Ridge + summed average,year,fold1,26.343
+Blend: direct Ridge + summed average,year,fold2,22.343
+Blend: direct Ridge + summed average,year,fold3,15.605
+Direct Ridge (wide pool),quarter,fold0,37.536
+Direct Ridge (wide pool),quarter,fold1,27.52
+Direct Ridge (wide pool),quarter,fold2,36.129
+Direct Ridge (wide pool),quarter,fold3,29.135
+Direct Ridge (wide pool),year,fold0,27.93
+Direct Ridge (wide pool),year,fold1,32.94
+Direct Ridge (wide pool),year,fold2,24.539
+Direct Ridge (wide pool),year,fold3,15.554
+"Mix: half top-down, half adopted average",quarter,fold0,41.763
+"Mix: half top-down, half adopted average",quarter,fold1,28.274
+"Mix: half top-down, half adopted average",quarter,fold2,32.297
+"Mix: half top-down, half adopted average",quarter,fold3,27.435
+"Mix: half top-down, half adopted average",year,fold0,30.626
+"Mix: half top-down, half adopted average",year,fold1,27.063
+"Mix: half top-down, half adopted average",year,fold2,21.568
+"Mix: half top-down, half adopted average",year,fold3,16.959
+Summed Phase 3 average,quarter,fold0,43.313
+Summed Phase 3 average,quarter,fold1,25.059
+Summed Phase 3 average,quarter,fold2,33.654
+Summed Phase 3 average,quarter,fold3,25.639
+Summed Phase 3 average,year,fold0,24.236
+Summed Phase 3 average,year,fold1,19.404
+Summed Phase 3 average,year,fold2,21.407
+Summed Phase 3 average,year,fold3,11.649
+Summed Ridge (wide pool),quarter,fold0,39.227
+Summed Ridge (wide pool),quarter,fold1,33.071
+Summed Ridge (wide pool),quarter,fold2,42.417
+Summed Ridge (wide pool),quarter,fold3,41.661
+Summed Ridge (wide pool),year,fold0,33.356
+Summed Ridge (wide pool),year,fold1,31.33
+Summed Ridge (wide pool),year,fold2,38.077
+Summed Ridge (wide pool),year,fold3,48.812
+Summed adopted average,quarter,fold0,36.441
+Summed adopted average,quarter,fold1,24.25
+Summed adopted average,quarter,fold2,31.176
+Summed adopted average,quarter,fold3,25.2
+Summed adopted average,year,fold0,24.083
+Summed adopted average,year,fold1,20.094
+Summed adopted average,year,fold2,21.017
+Summed adopted average,year,fold3,16.425
+Summed naive,quarter,fold0,36.881
+Summed naive,quarter,fold1,30.783
+Summed naive,quarter,fold2,57.053
+Summed naive,quarter,fold3,38.839
+Summed naive,year,fold0,22.32
+Summed naive,year,fold1,24.018
+Summed naive,year,fold2,39.839
+Summed naive,year,fold3,22.692
+Top-down (total of adopted average),quarter,fold0,50.185
+Top-down (total of adopted average),quarter,fold1,40.203
+Top-down (total of adopted average),quarter,fold2,34.34
+Top-down (total of adopted average),quarter,fold3,30.359
+Top-down (total of adopted average),year,fold0,38.635
+Top-down (total of adopted average),year,fold1,37.842
+Top-down (total of adopted average),year,fold2,23.343
+Top-down (total of adopted average),year,fold3,18.473
+Top-down (total of direct Ridge),quarter,fold0,39.43
+Top-down (total of direct Ridge),quarter,fold1,41.595
+Top-down (total of direct Ridge),quarter,fold2,39.623
+Top-down (total of direct Ridge),quarter,fold3,35.883
+Top-down (total of direct Ridge),year,fold0,42.319
+Top-down (total of direct Ridge),year,fold1,27.363
+Top-down (total of direct Ridge),year,fold2,22.921
+Top-down (total of direct Ridge),year,fold3,14.762
+Top-down (total of wide-pool Ridge),quarter,fold0,46.894
+Top-down (total of wide-pool Ridge),quarter,fold1,51.369
+Top-down (total of wide-pool Ridge),quarter,fold2,53.578
+Top-down (total of wide-pool Ridge),quarter,fold3,52.852
+Top-down (total of wide-pool Ridge),year,fold0,33.778
+Top-down (total of wide-pool Ridge),year,fold1,50.023
+Top-down (total of wide-pool Ridge),year,fold2,53.403
+Top-down (total of wide-pool Ridge),year,fold3,57.767

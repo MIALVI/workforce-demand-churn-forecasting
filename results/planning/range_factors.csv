@@ -1,0 +1,4 @@
+level,log_low,log_high,n
+month,-0.5389,0.5215,480
+quarter,-0.4606,0.5044,160
+year,-0.2708,0.3725,40

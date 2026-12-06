@@ -290,11 +290,55 @@ def page_horizon(d):
 **What this means.** One month of one company is hard to call, because H-1B filings arrive in bursts. A quarter or a year smooths those bursts,
 so the same model looks better. Use monthly numbers as a rough guide only, and use quarterly or yearly numbers for planning.
 
-**Limits.** Quarter and year are the monthly forecasts added together; a model trained directly on quarters or years was not tested.
-Yearly results rest on only three test years (the yearly total for the ten companies was 22% off in FY2025 for Ridge), so treat them as indicative.
+**Limits.** Quarter and year are the monthly forecasts added together. A model trained directly on quarters or years, a top-down split of the
+total and extra calendar features were all tried (table below) and none beat this way. Yearly results rest on only three test years
+(the yearly total for the ten companies was 22% off in FY2025 for Ridge), so treat them as indicative.
 Even at the yearly level the error stays well above 5%.
 """)
+    range_section(d, company)
+    tried_section(d)
     footer()
+
+
+def range_section(d, company):
+    chart_title("How wide is the range?", "80 % range for the adopted average. The range comes from the size of the errors in EARLIER test years only, "
+                                          "so it is a fair check on FY2023 to FY2025.")
+    cov = D.range_coverage(d)
+    c1, c2, c3 = st.columns(3)
+    for col, r in zip((c1, c2, c3), cov.itertuples()):
+        col.metric(f"{r.level}: actuals inside the range", f"{r.coverage:.0%}", f"target 80% · {r.n} checks", delta_color="off")
+    if company is None:
+        st.caption("Pick one company above to see its ranges against what happened.")
+        return
+    level = st.radio("Range level", D.RANGE_LEVELS, index=2, horizontal=True)
+    r = D.range_rows(d, company, level)
+    order = list(r.label)
+    base = alt.Chart(r).encode(x=alt.X("label:N", sort=order, title=None, axis=alt.Axis(labelAngle=-45 if level != "Year" else 0)))
+    rule = base.mark_rule(size=8, opacity=0.35, color=BLUE).encode(y=alt.Y("lower:Q", title="Positions"), y2="upper:Q")
+    fc = base.mark_tick(color=BLUE, size=22, thickness=3).encode(y="yhat:Q", tooltip=[alt.Tooltip("label:N", title="Period"),
+                                                                                       alt.Tooltip("yhat:Q", title="Forecast", format=",.0f"),
+                                                                                       alt.Tooltip("lower:Q", title="Low", format=",.0f"),
+                                                                                       alt.Tooltip("upper:Q", title="High", format=",.0f")])
+    act = base.mark_point(filled=True, size=70, color=TEXT).encode(y="y:Q", tooltip=[alt.Tooltip("label:N", title="Period"), alt.Tooltip("y:Q", title="Actual", format=",.0f")])
+    inside = int(r.covered.sum())
+    chart_title(f"{company}: {inside} of {len(r)} actual {level.lower()} values fell inside the 80% range",
+                "Line = range, tick = forecast, dot = what happened.")
+    show_chart(style(rule + fc + act, 330))
+    show_table(r[["label", "lower", "yhat", "upper", "y", "covered"]].rename(columns={"label": "Period", "lower": "Low", "yhat": "Forecast", "upper": "High",
+                                                                                      "y": "Actual", "covered": "Inside range"}).style.format(
+        {"Low": "{:,.0f}", "Forecast": "{:,.0f}", "High": "{:,.0f}", "Actual": "{:,.0f}"}))
+    st.caption("Ranges are wide: the high end is roughly two to three times the low end. That is the honest size of the uncertainty, not a flaw in the chart.")
+
+
+def tried_section(d):
+    with st.expander("Other ways of getting the quarter and the year that were tried (Phase 9f)"):
+        t = D.planning_tried(d)
+        show_table(t.style.format({c: "{:.1f}" for c in t.columns[1:]}))
+        st.markdown("""
+Rows are scored on the same three test years. **Summed adopted average** is the way used on this page. **Direct** models are trained on the
+quarterly or yearly total itself; **top-down** forecasts the total of the ten companies and splits it by last year's shares.
+A direct Ridge beats the same Ridge summed from months, but none of the new ways beats the adopted average.
+""")
 
 
 def page_stacks(d):
@@ -442,7 +486,7 @@ Company selection and tuning use training years only.
     with t3:
         st.markdown("""
 - Three test years and 27 Target B labels: indicative only.
-- Quarter and year errors come from adding up monthly forecasts; a model trained directly on quarters or years was not tested.
+- Quarter and year errors come from adding up monthly forecasts. A model trained directly on quarters or years, a top-down split and extra calendar features were tested (Phase 9f) and did not beat it. The 80% ranges rest on 30 yearly and 120 quarterly checks.
 - 2026 is a policy-shift quarter; normal-year models over-forecast it, and their 80% ranges are too narrow. The 2026 forecasts shown are still the Phase 5 Ridge ones; the Phase 9 model is scored on the three test years.
 - Stack and level come from keyword rules; most positions have generic titles.
 - Churn is a proxy; name changes count as churn.

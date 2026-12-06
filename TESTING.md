@@ -20,6 +20,7 @@ Owner: SQA. Keep it current: when a test is added, changed or removed, update se
 | Accuracy optimization (Phase 9) | `tests/test_optimize.py` | Yes |
 | Longer history (Phase 9b) | `tests/test_history.py` | Yes |
 | 20 target companies (Phase 9c) | `tests/test_targets20.py` | Yes |
+| Planning ideas: direct quarter/year models, top-down, calendar features, forecast ranges (Phase 9f) | `tests/test_planning.py` | Yes |
 | Dashboard (Phase 8) | `tests/test_dashboard.py` + manual checklist (section 6) | Partly |
 | Notebooks (`notebooks/*.ipynb`) | Nobody | **No** (see section 8) |
 
@@ -36,7 +37,7 @@ Out of scope: the accuracy of the DOL source data itself, and the results of the
 ```bash
 python -m pytest tests -q
 ```
-Expected result: `69 passed, 1 xfailed` (the xfail is explained in section 5). Some statsmodels `ConvergenceWarning` / `EstimationWarning` lines are normal; they are warnings, not failures.
+Expected result: `87 passed, 1 xfailed` (the xfail is explained in section 5). Some statsmodels `ConvergenceWarning` / `EstimationWarning` lines are normal; they are warnings, not failures.
 
 One file only, or one test:
 ```bash
@@ -55,7 +56,7 @@ Expected: every line `PASS`, last line `ALL PASS`. The expected values are hand-
 **Order matters when results are rebuilt.** Tests in Phases 5, 6 and 8 read saved files. After changing a model, re-run in this order before testing:
 `python -m src.panels` → `python -m src.run_models` → notebook 03 → `python -m src.run_stress` → notebook 04 → `python -m src.run_phase6`.
 
-## 3. Test inventory (70 tests)
+## 3. Test inventory (88 tests)
 
 ### `tests/test_panels.py` (Phase 1, 9 tests)
 | Test | Checks |
@@ -150,7 +151,26 @@ Expected: every line `PASS`, last line `ALL PASS`. The expected values are hand-
 | `test_twelve_step_forecasts_ignore_test_year_data_with_long_history` | Perturbing test-year data leaves 12-step forecasts unchanged, and does change next-month forecasts (mutation-checked) |
 | `test_saved_comparison_reproduces_phase_3_for_start_fy2020` | Saved comparison shows zero difference for the FY2020 start |
 
-### `tests/test_dashboard.py` (Phases 8-9, 13 tests)
+### `tests/test_planning.py` (Phase 9f, 15 tests)
+| Test | Checks |
+|---|---|
+| `test_direct_training_windows_end_before_the_test_year` | Every quarterly and yearly training target ends before the test year, in every fold |
+| `test_window_features_use_only_months_up_to_the_origin` | Direct-model features are unchanged when everything after the origin is perturbed |
+| `test_direct_forecasts_ignore_the_test_year_but_the_actuals_follow_it` | Perturbing test-year data leaves the direct forecasts unchanged while the actuals do change |
+| `test_direct_actuals_are_the_true_quarter_and_year_sums` | The "actual" columns equal the real 3-month and 12-month sums |
+| `test_summed_quarters_add_up_to_the_year_and_match_a_manual_sum` | Four quarters add to the year; sums equal a manual sum of the adopted monthly forecasts |
+| `test_log_mean_of_identical_tables_is_that_table_and_blend_is_in_between` | The log-mean and blend helpers behave on hand cases |
+| `test_top_down_keeps_the_total_and_uses_training_shares_only` | Top-down keeps each total; shares add to 1 and ignore the test year; the 50/50 mix is exact |
+| `test_ranges_use_only_earlier_folds` | A fold's range does not move when its own errors change, but moves when an earlier fold's errors change; the first fold gets no range |
+| `test_range_covered_flag_matches_the_bounds` | The covered flag equals "actual between low and high" on a hand example |
+| `test_new_feature_sets_only_add_columns_and_never_change_the_default_ones` | Calendar, COVID and year-on-year sets add columns after the 8 default ones; exactly one fiscal-month dummy is on |
+| `test_new_feature_sets_use_only_months_up_to_the_origin` | The new feature sets ignore every month after the origin (perturbation test, three origins) |
+| `test_covid_flags_mark_only_rows_whose_inputs_touch_march_to_september_2020` | COVID flags are on for the right training rows and off for every test-fold origin |
+| `test_saved_features_none_equals_the_adopted_model_and_no_feature_set_is_adopted` | The "none" row equals the adopted summary; no feature set meets the adoption rule |
+| `test_saved_level_results_match_the_adopted_summary` | Quarter and year numbers of the current way equal the adopted summary; direct and top-down are worse on both levels |
+| `test_saved_ranges_are_sane` | Ranges bracket the forecast, the covered flag is right, coverage is between 70% and 95%, and the row counts are 360 / 120 / 30 |
+
+### `tests/test_dashboard.py` (Phases 8-9f, 16 tests)
 | Test | Checks |
 |---|---|
 | `test_headline_matches_saved_results` | Overview numbers equal the saved results (12,894 / 5,730 / 52,250); the best next-month model is the adopted Phase 9 model (sMAPE 28 to 29.5) |
@@ -161,6 +181,9 @@ Expected: every line `PASS`, last line `ALL PASS`. The expected values are hand-
 | `test_horizon_errors_work_for_every_company` | Every company has the three levels for every model, no missing values |
 | `test_horizon_page_works_for_every_company_and_model_choice` | The "Month, quarter or year?" page renders for every company, all models and no model chosen |
 | `test_company_page_works_for_every_company_and_model` | Every company and every model option renders |
+| `test_range_helpers_match_the_saved_ranges` | Coverage table has month / quarter / year; every company has 36 / 12 / 3 range rows; low is not above the forecast and high is not below it |
+| `test_planning_table_lists_the_current_way_and_every_phase_9f_idea` | The "tried" table has the current way and every Phase 9f idea, and the current way equals the adopted summary |
+| `test_range_section_works_for_every_company_and_level` | The range section renders for every company at month, quarter and year level |
 
 ## 4. Traceability: project rule → test
 
@@ -183,6 +206,7 @@ The project rules come from `.agent.md` and `PROGRESS.md`. Each one should be en
 | R13 | Dashboard shows the saved results, not new numbers | `test_headline_matches_saved_results` | Covered |
 | R15 | The optimized model is reproducible from code and starts from the Phase 3 result | `test_baseline_settings_reproduce_the_saved_phase3_forecasts`, `test_adopted_outputs_are_complete` | Covered |
 | R16 | Older history only lengthens training; test years and Phase 3 inputs do not change | `test_fy2020_onward_is_identical_to_the_phase_3_series`, `test_twelve_step_forecasts_ignore_test_year_data_with_long_history`, `test_saved_comparison_reproduces_phase_3_for_start_fy2020` | Covered |
+| R17 | New planning ideas (direct quarter/year, top-down, new features, ranges) use only data before the forecast; ranges use only earlier folds | `test_direct_training_windows_end_before_the_test_year`, `test_direct_forecasts_ignore_the_test_year_but_the_actuals_follow_it`, `test_top_down_keeps_the_total_and_uses_training_shares_only`, `test_ranges_use_only_earlier_folds`, `test_new_feature_sets_use_only_months_up_to_the_origin` | Covered (each fails when the rule is broken on purpose) |
 | R14 | Results are reproducible from code | Nobody | **Gap** (section 8) |
 
 ## 5. Known failures
@@ -199,6 +223,7 @@ Automated tests prove the pages load; they cannot judge how the pages look. Run 
 
 - [ ] Every page in the sidebar opens with no red error box
 - [ ] Month, quarter or year?: pick a company and 1 to 4 models; bars, labels and the table agree; the title matches the numbers
+- [ ] Month, quarter or year?: the three range cards show coverage near 80%; pick one company and switch Month / Quarter / Year: dots and ticks sit on the lines; the "other ways" expander opens
 - [ ] Overview: four KPI cards show numbers; both charts render; the four finding cards read correctly
 - [ ] Company forecast: try at least 3 companies, each of the 3 models, and both time ranges
 - [ ] Hovering a month shows one tooltip with actual, forecast and (for 2026) the 80% range
@@ -216,6 +241,7 @@ Add one line per run that matters (before a merge, a demo or the submission).
 |---|---|---|---|---|
 | 2026-12-03 | `umair` / `5a990c5` | Python 3.13, pandas 3.1.2, Streamlit 1.68.0, Altair 6.3.0 | 43 passed, 1 xfailed, 9 warnings (statsmodels convergence), 2 m 42 s | UmairKhan9 |
 | 2026-12-06 | `main` / `14c6d50` + Phase 9 to 9d changes | Linux VM, Python 3.10, pandas 2.3.3 (run in groups) | 69 passed, 1 xfailed | MIALVI |
+| 2026-12-06 | `main` / `2a403e3` + Phase 9f changes (uncommitted) | Linux VM, Python 3.10, pandas 2.3.3 (run in three groups) | 87 passed, 1 xfailed | MIALVI |
 
 ## 8. Known gaps (not tested yet)
 

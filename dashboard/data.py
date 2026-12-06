@@ -40,6 +40,9 @@ FILES = {
     "adopted": RES / "optimization/adopted_predictions.csv",
     "adopted_summary": RES / "optimization/adopted_summary.csv",
     "base": RES / "baseline/predictions.csv",
+    "planning_levels": RES / "planning/levels_compare.csv",       # Phase 9f: direct / top-down / blend tried at quarter and year level
+    "ranges": RES / "planning/ranges.csv",                         # Phase 9f: 80 % ranges of the adopted average on the test years
+    "ranges_summary": RES / "planning/ranges_summary.csv",
 }
 
 
@@ -155,6 +158,39 @@ def horizon_errors(d, company=None):
     out = pd.DataFrame(rows, columns=["model", "level", "error"])
     out["level"] = pd.Categorical(out.level, LEVELS, ordered=True)
     return out.sort_values(["model", "level"]).reset_index(drop=True)
+
+
+RANGE_LEVELS = ["Month", "Quarter", "Year"]
+
+
+def range_coverage(d):
+    """Share of the actual values that fell inside the 80 % range, test years FY2023-FY2025 (target is 80 %)."""
+    s = d["ranges_summary"]
+    s = s[s.fold == "all (folds 1-3)"].assign(level=lambda x: x.level.str.capitalize())
+    return s.set_index("level").loc[RANGE_LEVELS, ["coverage", "n"]].reset_index()
+
+
+def range_rows(d, company, level):
+    """80 % range, forecast and actual for one company at the month / quarter / year level (FY2023-FY2025 plans)."""
+    r = d["ranges"]
+    r = r[(r.Company == company) & (r.level == level.lower())].sort_values(["test_fy", "period"]).copy()
+    if level == "Year":
+        r["label"] = "FY" + r.test_fy.astype(str)
+    elif level == "Quarter":
+        r["label"] = "FY" + r.test_fy.astype(str).str[2:] + " Q" + r.period.astype(str)
+    else:
+        r["label"] = "FY" + r.test_fy.astype(str).str[2:] + " M" + r.period.astype(str).str.zfill(2)
+    return r
+
+
+def planning_tried(d):
+    """Quarter and year error of every Phase 9f idea next to the current way (monthly forecasts of the adopted average, summed)."""
+    t = d["planning_levels"]
+    t = t[t.folds.str.startswith("select")]
+    q, y = t[t.level == "quarter"].set_index("model"), t[t.level == "year"].set_index("model")
+    out = pd.DataFrame({"Quarter, each company (sMAPE %)": q.sMAPE, "Year, each company (sMAPE %)": y.sMAPE,
+                        "Year, ten together (error %)": y["total_error_%"]})
+    return out.sort_values("Year, each company (sMAPE %)").reset_index(names="Way of getting the quarter / year")
 
 
 def hardest_companies(d, model="Ridge", n=2):

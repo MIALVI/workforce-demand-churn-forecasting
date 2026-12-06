@@ -86,3 +86,37 @@ def test_horizon_page_works_for_every_company_and_model_choice():
     assert not at.exception
     at.multiselect[0].set_value([]).run()
     assert not at.exception
+
+
+def test_range_helpers_match_the_saved_ranges():
+    cov = D.range_coverage(D10)
+    assert list(cov.level) == D.RANGE_LEVELS and cov.coverage.between(0.70, 0.95).all() and (cov.n == [360, 120, 30]).all()
+    size = {"Month": 36, "Quarter": 12, "Year": 3}
+    for c in D.companies(D10):
+        for lvl in D.RANGE_LEVELS:
+            r = D.range_rows(D10, c, lvl)
+            assert len(r) == size[lvl] and r.label.is_unique, (c, lvl)
+            assert (r.lower <= r.yhat + 1e-6).all() and (r.upper >= r.yhat - 1e-6).all()
+
+
+def test_planning_table_lists_the_current_way_and_every_phase_9f_idea():
+    t = D.planning_tried(D10)
+    ways = set(t["Way of getting the quarter / year"])
+    assert {"Summed adopted average", "Direct Ridge (wide pool)", "Top-down (total of adopted average)", "Average of 4 with direct Ridge"} <= ways
+    cur = t[t["Way of getting the quarter / year"] == "Summed adopted average"].iloc[0]
+    s = D10["adopted_summary"].set_index("model").loc[D.ADOPTED]
+    assert abs(cur["Quarter, each company (sMAPE %)"] - s["planning_quarterly_sMAPE"]) < 0.05
+    assert abs(cur["Year, each company (sMAPE %)"] - s["planning_yearly_sMAPE_per_company"]) < 0.05
+    assert t.notna().all().all()
+
+
+def test_range_section_works_for_every_company_and_level():
+    from streamlit.testing.v1 import AppTest
+    at = AppTest.from_file(APP, default_timeout=60).run()
+    at.sidebar.radio[0].set_value("Month, quarter or year?").run()
+    assert not at.exception
+    for c in D.companies(D10):
+        at.selectbox[0].set_value(c).run()
+        for lvl in D.RANGE_LEVELS:
+            at.main.radio[0].set_value(lvl).run()
+            assert not at.exception, (c, lvl, [x.value for x in at.exception])
