@@ -69,7 +69,7 @@ public class H1BCombiner {
 
     /** logical field -> accepted header names (normalised: upper case, spaces as underscores). Order = priority. */
     static final String[][] FIELDS = {
-            {"case_number", "CASE_NUMBER", "CASE_NO"},
+            {"case_number", "CASE_NUMBER", "CASE_NO", "LCA_CASE_NUMBER"},
             {"case_status", "CASE_STATUS", "STATUS"},
             {"received_date", "RECEIVED_DATE", "CASE_RECEIVED_DATE", "CASE_SUBMITTED"},
             {"decision_date", "DECISION_DATE", "CASE_DECISION_DATE"},
@@ -81,7 +81,7 @@ public class H1BCombiner {
             {"new_emp", "NEW_EMPLOYMENT"},
             {"cont_emp", "CONTINUED_EMPLOYMENT"},
             {"employer", "EMPLOYER_NAME", "LCA_CASE_EMPLOYER_NAME", "EMPLOYER_BUSINESS_NAME"},
-            {"naics", "NAICS_CODE", "LCA_CASE_NAICS_CODE"},
+            {"naics", "NAICS_CODE", "LCA_CASE_NAICS_CODE", "NAIC_CODE"},
             {"dependent", "H_1B_DEPENDENT", "H-1B_DEPENDENT", "H1B_DEPENDENT"},
             {"wage_from", "WAGE_RATE_OF_PAY_FROM", "LCA_CASE_WAGE_RATE_FROM", "WAGE_RATE_OF_PAY_FROM_1"},
             {"wage_to", "WAGE_RATE_OF_PAY_TO", "LCA_CASE_WAGE_RATE_TO", "WAGE_RATE_OF_PAY_TO_1"},

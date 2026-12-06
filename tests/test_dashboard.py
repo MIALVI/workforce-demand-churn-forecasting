@@ -17,6 +17,7 @@ def test_headline_matches_saved_results():
     assert round(h["q_2025"]) == 12894 and round(h["q_2026"]) == 5730 and round(h["fy2025_total"]) == 52250
     assert h["recovers_total"] > h["persists_total"] and abs(h["q_change_pct"] + 55.6) < 0.5
     assert h["best_smape"] < h["naive_smape"]
+    assert h["best_model"] == D.ADOPTED and 28 < h["best_smape"] < 29.5         # Phase 9 model: 28.7% next-month sMAPE
 
 
 def test_every_company_has_history_forecasts_and_a_scenario():
@@ -25,7 +26,8 @@ def test_every_company_has_history_forecasts_and_a_scenario():
         h = D.history_for(D10, c)
         assert (h.role == "window").sum() == 72 and (h.role == "stress_2026").sum() == 3
         assert len(D.stress_for(D10, c)) == 3 and len(D.test_predictions(D10, c, "Ridge")) == 36
-        assert len(D.yearly_for(D10, c)) == 9
+        assert len(D.yearly_for(D10, c)) == 12            # 3 test years x (adopted, average of 4, Ridge, Naive)
+        assert len(D.test_predictions(D10, c, D.ADOPTED)) == 36
 
 
 def test_calls_cover_nine_stacks_with_valid_labels():

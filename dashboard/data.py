@@ -12,7 +12,8 @@ from src import evaluate as E  # noqa: E402  (same metric definitions as the rep
 
 RES = ROOT / "results"
 AVG = "Average of Ridge, GBM, ETS, SARIMA"
-NEXT_MONTH_MODELS = ["Ridge", AVG, "Naive"]
+ADOPTED = "Average of 4 (wide-pool Ridge)"      # Phase 9: the average with a Ridge trained on the top-3000 employers
+NEXT_MONTH_MODELS = [ADOPTED, AVG, "Ridge", "Naive"]
 
 FILES = {
     "panel": ROOT / "data/processed/panels/company_panel.csv",
@@ -34,6 +35,8 @@ FILES = {
     "churn_scores": RES / "phase6/churn_scores.csv",
     "churn_balance": RES / "phase6/churn_balance.csv",
     "cell_scores": RES / "phase6/cell_scores.csv",
+    "adopted": RES / "optimization/adopted_predictions.csv",
+    "adopted_summary": RES / "optimization/adopted_summary.csv",
 }
 
 
@@ -45,6 +48,11 @@ def _signature():
 @lru_cache(maxsize=1)
 def _load(signature):
     d = {k: pd.read_csv(p) for k, p in FILES.items() if k != "panel"}
+    ad = d["adopted"][d["adopted"].model == ADOPTED]
+    d["preds"] = pd.concat([d["preds"], ad], ignore_index=True)           # the adopted model joins the Phase 3 forecasts
+    y12 = ad[ad.task == "12-step"].groupby(["Company", "fold", "test_fy", "model"]).agg(y=("y", "sum"), yhat=("yhat", "sum"), n=("y", "size")).reset_index()
+    y12["error_%"] = (y12.yhat - y12.y) / y12.y * 100
+    d["yearly"] = pd.concat([d["yearly"], y12], ignore_index=True)
     cp = pd.read_csv(FILES["panel"])
     d["history"] = cp[cp.level == "company_total"][["Company", "Month", "positions", "role"]].copy()
     return d
@@ -64,11 +72,14 @@ def headline(d):
     a25, a26 = sc["Jul-Sep 2025"].sum(), sc["Jul-Sep 2026"].sum()
     ridge_fc = sc["Ridge expected"].sum()
     s1 = d["sum1"].sort_values("sMAPE").iloc[0]
+    a1 = d["adopted"][(d["adopted"].model == ADOPTED) & (d["adopted"].task == "1-step")]
+    a_smape = E.smape(a1.y.to_numpy(), a1.yhat.to_numpy())
+    best_model, best_smape = (ADOPTED, float(a_smape)) if a_smape < s1.sMAPE else (s1.model, float(s1.sMAPE))
     return {"fy2025_total": float(d["scen"]["FY2025 actual"].sum()), "q_2025": float(a25), "q_2026": float(a26),
             "q_change_pct": float((a26 / a25 - 1) * 100), "ridge_q_forecast": float(ridge_fc),
             "ridge_too_high_pct": float((ridge_fc / a26 - 1) * 100),
             "recovers_total": float(d["scen"].recovers.sum()), "persists_total": float(d["scen"].persists.sum()),
-            "best_model": s1.model, "best_smape": float(s1.sMAPE),
+            "best_model": best_model, "best_smape": best_smape,
             "naive_smape": float(d["sum1"].set_index("model").loc["Naive", "sMAPE"])}
 
 
@@ -103,7 +114,7 @@ def yearly_for(d, company):
     return y[(y.Company == company) & y.model.isin(NEXT_MONTH_MODELS)][["test_fy", "model", "y", "yhat", "error_%"]].sort_values(["test_fy", "model"])
 
 
-def next_month_errors(d, company=None, models=("Naive", "Ridge", AVG)):
+def next_month_errors(d, company=None, models=("Naive", "Ridge", AVG, ADOPTED)):
     """MAE and sMAPE of the next-month forecasts over the three test years, with the project's own metric functions."""
     p = d["preds"]
     p = p[(p.task == "1-step") & p.model.isin(models)]

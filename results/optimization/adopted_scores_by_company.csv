@@ -1,0 +1,81 @@
+model,task,Company,sMAPE,MAE
+Average of 4 (wide-pool Ridge),1-step,Accenture,25.189,73.35
+Average of 4 (wide-pool Ridge),1-step,Capgemini America,28.543,66.407
+Average of 4 (wide-pool Ridge),1-step,Cognizant,23.476,235.564
+Average of 4 (wide-pool Ridge),1-step,Compunnel Software,13.223,21.38
+Average of 4 (wide-pool Ridge),1-step,HCL America,28.406,91.727
+Average of 4 (wide-pool Ridge),1-step,Infosys,51.002,952.445
+Average of 4 (wide-pool Ridge),1-step,Mastech Digital,27.881,76.207
+Average of 4 (wide-pool Ridge),1-step,Tata Consultancy Services,26.438,226.377
+Average of 4 (wide-pool Ridge),1-step,Tech Mahindra,27.328,34.443
+Average of 4 (wide-pool Ridge),1-step,Wipro,35.707,229.651
+Average of 4 (wide-pool Ridge),12-step,Accenture,28.042,78.57
+Average of 4 (wide-pool Ridge),12-step,Capgemini America,26.929,64.251
+Average of 4 (wide-pool Ridge),12-step,Cognizant,24.257,240.665
+Average of 4 (wide-pool Ridge),12-step,Compunnel Software,19.243,30.399
+Average of 4 (wide-pool Ridge),12-step,HCL America,28.168,90.144
+Average of 4 (wide-pool Ridge),12-step,Infosys,63.67,1139.884
+Average of 4 (wide-pool Ridge),12-step,Mastech Digital,31.98,87.838
+Average of 4 (wide-pool Ridge),12-step,Tata Consultancy Services,28.243,243.491
+Average of 4 (wide-pool Ridge),12-step,Tech Mahindra,27.537,35.06
+Average of 4 (wide-pool Ridge),12-step,Wipro,39.528,248.725
+"Average of Ridge, GBM, ETS, SARIMA",1-step,Accenture,25.505,73.857
+"Average of Ridge, GBM, ETS, SARIMA",1-step,Capgemini America,27.964,65.161
+"Average of Ridge, GBM, ETS, SARIMA",1-step,Cognizant,22.739,226.734
+"Average of Ridge, GBM, ETS, SARIMA",1-step,Compunnel Software,12.182,19.751
+"Average of Ridge, GBM, ETS, SARIMA",1-step,HCL America,30.325,96.133
+"Average of Ridge, GBM, ETS, SARIMA",1-step,Infosys,51.181,916.237
+"Average of Ridge, GBM, ETS, SARIMA",1-step,Mastech Digital,29.586,81.364
+"Average of Ridge, GBM, ETS, SARIMA",1-step,Tata Consultancy Services,26.92,230.44
+"Average of Ridge, GBM, ETS, SARIMA",1-step,Tech Mahindra,30.729,37.158
+"Average of Ridge, GBM, ETS, SARIMA",1-step,Wipro,36.198,229.349
+"Average of Ridge, GBM, ETS, SARIMA",12-step,Accenture,27.669,75.906
+"Average of Ridge, GBM, ETS, SARIMA",12-step,Capgemini America,28.076,66.266
+"Average of Ridge, GBM, ETS, SARIMA",12-step,Cognizant,24.602,241.627
+"Average of Ridge, GBM, ETS, SARIMA",12-step,Compunnel Software,18.215,29.273
+"Average of Ridge, GBM, ETS, SARIMA",12-step,HCL America,32.642,101.591
+"Average of Ridge, GBM, ETS, SARIMA",12-step,Infosys,66.743,1255.56
+"Average of Ridge, GBM, ETS, SARIMA",12-step,Mastech Digital,37.94,107.333
+"Average of Ridge, GBM, ETS, SARIMA",12-step,Tata Consultancy Services,28.291,240.035
+"Average of Ridge, GBM, ETS, SARIMA",12-step,Tech Mahindra,31.964,38.345
+"Average of Ridge, GBM, ETS, SARIMA",12-step,Wipro,41.12,258.533
+Ridge,1-step,Accenture,28.723,82.813
+Ridge,1-step,Capgemini America,30.597,75.028
+Ridge,1-step,Cognizant,24.379,239.093
+Ridge,1-step,Compunnel Software,15.413,25.784
+Ridge,1-step,HCL America,29.603,98.278
+Ridge,1-step,Infosys,47.847,877.982
+Ridge,1-step,Mastech Digital,30.205,80.646
+Ridge,1-step,Tata Consultancy Services,27.424,232.811
+Ridge,1-step,Tech Mahindra,35.21,42.528
+Ridge,1-step,Wipro,38.569,255.612
+Ridge,12-step,Accenture,28.743,78.498
+Ridge,12-step,Capgemini America,31.423,77.947
+Ridge,12-step,Cognizant,29.36,281.796
+Ridge,12-step,Compunnel Software,19.861,32.875
+Ridge,12-step,HCL America,31.782,97.728
+Ridge,12-step,Infosys,55.996,1057.042
+Ridge,12-step,Mastech Digital,37.072,102.902
+Ridge,12-step,Tata Consultancy Services,28.112,241.798
+Ridge,12-step,Tech Mahindra,39.692,47.165
+Ridge,12-step,Wipro,42.355,281.118
+Ridge (wide pool),1-step,Accenture,31.127,85.82
+Ridge (wide pool),1-step,Capgemini America,35.861,85.155
+Ridge (wide pool),1-step,Cognizant,29.642,286.334
+Ridge (wide pool),1-step,Compunnel Software,20.848,32.404
+Ridge (wide pool),1-step,HCL America,26.483,90.69
+Ridge (wide pool),1-step,Infosys,48.727,951.793
+Ridge (wide pool),1-step,Mastech Digital,27.245,69.572
+Ridge (wide pool),1-step,Tata Consultancy Services,27.563,240.465
+Ridge (wide pool),1-step,Tech Mahindra,26.429,36.056
+Ridge (wide pool),1-step,Wipro,40.826,264.959
+Ridge (wide pool),12-step,Accenture,42.419,105.388
+Ridge (wide pool),12-step,Capgemini America,37.524,86.879
+Ridge (wide pool),12-step,Cognizant,45.902,395.911
+Ridge (wide pool),12-step,Compunnel Software,34.645,49.1
+Ridge (wide pool),12-step,HCL America,31.908,99.125
+Ridge (wide pool),12-step,Infosys,47.85,824.486
+Ridge (wide pool),12-step,Mastech Digital,31.449,78.743
+Ridge (wide pool),12-step,Tata Consultancy Services,41.593,316.687
+Ridge (wide pool),12-step,Tech Mahindra,32.984,40.909
+Ridge (wide pool),12-step,Wipro,45.891,281.256

@@ -53,9 +53,10 @@ def get_series(company_total, cfg):
     return comps, months, Y
 
 
-def fold_bounds(fold):
-    """(t_end, te0, te1): training targets are idx < t_end; test months are te0..te1-1 (12 months)."""
-    t_end = (fold["train_fy"][1] - 2019) * 12
+def fold_bounds(fold, offset=0):
+    """(t_end, te0, te1): training targets are idx < t_end; test months are te0..te1-1 (12 months).
+    offset = number of months placed before Oct 2019 in the series (0 for the Phase 3 setup)."""
+    t_end = (fold["train_fy"][1] - 2019) * 12 + offset
     return t_end, t_end, t_end + 12
 
 
@@ -136,9 +137,9 @@ def sarima_forecasts(ylog, t_end, te_idx):
 
 
 # ---------------------------------------------------------------- one fold
-def run_fold(Y, comps, months, fold, seed=42, models=None, importance=None):
+def run_fold(Y, comps, months, fold, seed=42, models=None, importance=None, offset=0):
     models = models or ALL_MODELS
-    t_end, te0, te1 = fold_bounds(fold)
+    t_end, te0, te1 = fold_bounds(fold, offset)
     te_idx = list(range(te0, te1))
     rows = []
 

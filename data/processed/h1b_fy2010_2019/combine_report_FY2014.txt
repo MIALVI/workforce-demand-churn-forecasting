@@ -1,0 +1,220 @@
+====================================================================================================
+H-1B (DOL LCA) - DATA COMBINATION REPORT
+====================================================================================================
+Run started      : 2026-12-06T15:07:47.425809Z
+Java             : 11.0.33.1
+Input            : /sessions/rcw-01l5jjctkj7b4jo65xcypupn/mnt/H1bolddata/H-1B_FY14_Q4 (1).xlsx
+Output folder    : /tmp/old_full/FY2014
+Options          : include-non-tech=false, date-basis=decision, year-basis=fiscal (Oct-Sep), all-visa-classes=false, trace=false, revenue-file=none
+
+----------------------------------------------------------------------------------------------------
+[+    0.1s] STEP 1 - Input files
+----------------------------------------------------------------------------------------------------
+  H-1B_FY14_Q4 (1).xlsx                                            106,063,179 bytes
+
+----------------------------------------------------------------------------------------------------
+[+    0.1s] STEP 2 - Read files (newest first; each quarterly file holds only its own quarter, duplicates removed by CASE_NUMBER)
+----------------------------------------------------------------------------------------------------
+
+  FILE H-1B_FY14_Q4 (1).xlsx
+      columns in file: 35
+      mapped fields : case_number<-LCA_CASE_NUMBER  case_status<-STATUS  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-LCA_CASE_JOB_TITLE  soc_code<-LCA_CASE_SOC_CODE  soc_title<-LCA_CASE_SOC_NAME  workers<-TOTAL_WORKERS  employer<-LCA_CASE_EMPLOYER_NAME  naics<-LCA_CASE_NAICS_CODE  wage_from<-LCA_CASE_WAGE_RATE_FROM  wage_to<-LCA_CASE_WAGE_RATE_TO  wage_unit<-LCA_CASE_WAGE_RATE_UNIT  
+WARNING       optional field missing: new_emp (handled with defaults, see limitations)
+WARNING       optional field missing: cont_emp (handled with defaults, see limitations)
+WARNING       optional field missing: pw_level (handled with defaults, see limitations)
+WARNING       optional field missing: dependent (handled with defaults, see limitations)
+      sheet rows read : 519,504  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 446,416
+      dropped - case_status not CERTIFIED (CERTIFIED-WITHDRAWN): 36,350
+      dropped - case_status not CERTIFIED (DENIED): 11,938
+      dropped - case_status not CERTIFIED (INVALIDATED): 1
+      dropped - case_status not CERTIFIED (REJECTED): 2
+      dropped - case_status not CERTIFIED (WITHDRAWN): 16,069
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 7,535
+      dropped - visa_class H-1B1 CHILE (not H-1B): 479
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 714
+
+----------------------------------------------------------------------------------------------------
+[+   18.2s] STEP 3 - Records, filters and classification summary
+----------------------------------------------------------------------------------------------------
+  Rows with data (all files)              : 519,504
+  Empty formatting-only rows ignored      : 0
+  Certified H-1B records kept             : 446,416
+  Dropped records                         : 73,088
+      dropped - case_status not CERTIFIED (CERTIFIED-WITHDRAWN): 36,350
+      dropped - case_status not CERTIFIED (WITHDRAWN): 16,069
+      dropped - case_status not CERTIFIED (DENIED): 11,938
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 7,535
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 714
+      dropped - visa_class H-1B1 CHILE (not H-1B): 479
+      dropped - case_status not CERTIFIED (REJECTED): 2
+      dropped - case_status not CERTIFIED (INVALIDATED): 1
+  CASE_STATUS values seen (after de-duplication):
+      CERTIFIED: 455,144
+      CERTIFIED-WITHDRAWN: 36,350
+      WITHDRAWN: 16,069
+      DENIED: 11,938
+      REJECTED: 2
+      INVALIDATED: 1
+  VISA_CLASS values seen among certified records:
+      H-1B: 446,416
+      E-3 AUSTRALIAN: 7,535
+      H-1B1 SINGAPORE: 714
+      H-1B1 CHILE: 479
+  Designation level - how decided (records):
+         325,758  no title keyword and no wage level
+         120,658  title keyword
+  Stack - how decided (records):
+         155,280  title
+          96,343  no title rule and SOC not IT
+          88,624  soc (generic title, IT occupation code)
+          43,653  generic title, SOC not IT
+          41,913  soc (no title rule)
+          17,435  soc (more specific than generic software title)
+           1,933  title matched Software-Other but SOC not IT
+             679  title matched QA but SOC not IT
+             332  title matched Data-AI but SOC not IT
+             126  title matched IT-Ops but SOC not IT
+              40  title matched DevOps but SOC not IT
+              20  title matched Data-Eng but SOC not IT
+              18  title matched FE but SOC not IT
+               7  title matched Mobile but SOC not IT
+               5  title matched FullStack but SOC not IT
+               4  title matched BE but SOC not IT
+               4  title matched Security but SOC not IT
+  Stack rule hits (title rules, top 20):
+         127,756  Software-Other <- \b((software|application|applications|systems?|firmware|embedded) (engineer|developer|archit...
+          88,624  ?GATE <- \b(developer|engineer|programmer|architect|analyst|consultant|technical lead)\b
+          15,531  QA <- \b(qa|sdet|quality assurance (engineer|analyst|tester|automation)|test automation|software (test|quality...
+           6,648  Data-Eng <- \b(data engineer|etl|big data|data warehouse|dba|database (administrator|engineer|developer)|snowf...
+           5,743  IT-Ops <- \b(it (support|manager|specialist|technician|administrator|analyst|director)|help ?desk|systems? adm...
+           5,505  ERP-CRM <- \b(sap|salesforce|servicenow|workday|netsuite|dynamics 365|ms dynamics|oracle (ebs|fusion|erp|hcm|a...
+           3,664  BE <- \b(back[ -]?end|java (developer|engineer)|python (developer|engineer)|node(\.?js)? (developer|engineer)|...
+           3,245  FullStack <- \b(full[ -]?stack|web developer|web engineer)\b
+           2,833  Data-AI <- \b(data scien\w*|machine learning|ml engineer|ml|ai engineer|artificial intelligence|deep learning|...
+             507  Security <- \b(cyber ?security|information security|infosec|security (engineer|architect)|security analyst|pen...
+             469  DevOps <- \b(devops|devsecops|sre|site reliability|platform engineer|cloud (engineer|architect|developer|opera...
+             469  Mobile <- \b(ios|android|mobile (developer|engineer|app)|flutter|react native|swift (developer|engineer)|kotli...
+             345  FE <- \b(front[ -]?end|ui (developer|engineer)|ux engineer|react(js)?( developer| engineer)?|angular|vue(js)?|...
+  Stack distribution of certified worker positions (before tech filter):
+      Software-Other        316,895
+      Non-Tech              250,572
+      IT-Analyst            236,948
+      IT-Ops                 33,807
+      QA                     30,390
+      Data-Eng               12,457
+      ERP-CRM                10,978
+      FullStack               7,992
+      Data-AI                 4,669
+      BE                      4,587
+      Security                2,157
+      DevOps                    962
+      Mobile                    495
+      FE                        386
+  Non-tech records excluded from main output: 143,164 (250,572 positions)
+
+----------------------------------------------------------------------------------------------------
+[+   18.2s] STEP 4 - Aggregate and write outputs
+----------------------------------------------------------------------------------------------------
+  workforce_demand_h1b_dependent.csv    : 0 rows (employers DOL flags as H-1B dependent: typical outsourcing/consulting firms)
+  workforce_demand.csv                  : 47,297 rows (client x year x level x stack)
+  workforce_demand_it_consulting.csv    : 27,047 rows (NAICS 5415/5416 or H-1B dependent employers)
+  workforce_demand_monthly.csv          : 95,955 rows (client x month x level x stack) - for time-series models
+  client_year_summary.csv               : 21,504 rows (client x year)
+  revenue_lookup_template.csv           : top 150 IT/consulting employers x 1 years - fill revenue from annual reports, then re-run with --revenue=<file>
+  title_stack_audit.csv                 : top 5000 of 86,636 distinct title+SOC combinations with the stack each received - review this with the advisor
+  classification_sample.csv             : random sample of 3000 certified records with every decision
+
+----------------------------------------------------------------------------------------------------
+[+   19.5s] STEP 5 - Result summary (main output = included records)
+----------------------------------------------------------------------------------------------------
+  Worker positions in output : 662,723   distinct employers: 21,504   years: [2014]
+  Employers flagged IT/consulting by NAICS: 11000, H-1B dependent: 0
+  New vs continued employment positions: new=0, continued=0
+
+  Resource Count by year
+      Year      Positions  LCA filings  New positions
+      2014        662,723      303,252              0
+
+  Resource Count by Stack x Year (rising / declining stacks)
+      Stack                  2014
+      Software-Other      316,895
+      IT-Analyst          236,948
+      IT-Ops               33,807
+      QA                   30,390
+      Data-Eng             12,457
+      ERP-CRM              10,978
+      FullStack             7,992
+      Data-AI               4,669
+      BE                    4,587
+      Security              2,157
+      DevOps                  962
+      Mobile                  495
+      FE                      386
+
+  Resource Count by Designation Level x Year
+      Level              2014
+      Architect        16,114
+      Senior          142,352
+      Mid                   0
+      Junior              528
+      Management       54,432
+      Unspecified     449,297
+
+  Top 15 employers by Resource Count (all years)
+         53,348  COGNIZANT TECHNOLOGY SOLUTIONS U.S. CORPORATION [IT-NAICS]
+         41,696  WIPRO LIMITED [IT-NAICS]
+         37,242  DELOITTE CONSULTING LLP [IT-NAICS]
+         32,758  TATA CONSULTANCY SERVICES LIMITED [IT-NAICS]
+         25,790  PRICEWATERHOUSECOOPERS, LLP [IT-NAICS]
+         23,200  INFOSYS LIMITED [IT-NAICS]
+         21,334  TECH MAHINDRA (AMERICAS), INC. [IT-NAICS]
+         19,500  IGATE TECHNOLOGIES INC. [IT-NAICS]
+         19,276  MPHASIS CORPORATION [IT-NAICS]
+         12,738  SYNTEL CONSULTING INC. [IT-NAICS]
+         11,542  MINDTREE LIMITED [IT-NAICS]
+          9,185  ACCENTURE LLP [IT-NAICS]
+          8,123  HCL AMERICA, INC. [IT-NAICS]
+          7,528  CISCO SYSTEMS, INC.
+          6,858  CAPGEMINI FINANCIAL SERVICES USA INC [IT-NAICS]
+  Top 15 H-1B-dependent employers (DOL flag; typical outsourcing/consulting firms)
+  Top 15 employers with IT/consulting NAICS code (5415/5416; also includes software product companies)
+         53,348  COGNIZANT TECHNOLOGY SOLUTIONS U.S. CORPORATION [IT-NAICS]
+         41,696  WIPRO LIMITED [IT-NAICS]
+         37,242  DELOITTE CONSULTING LLP [IT-NAICS]
+         32,758  TATA CONSULTANCY SERVICES LIMITED [IT-NAICS]
+         25,790  PRICEWATERHOUSECOOPERS, LLP [IT-NAICS]
+         23,200  INFOSYS LIMITED [IT-NAICS]
+         21,334  TECH MAHINDRA (AMERICAS), INC. [IT-NAICS]
+         19,500  IGATE TECHNOLOGIES INC. [IT-NAICS]
+         19,276  MPHASIS CORPORATION [IT-NAICS]
+         12,738  SYNTEL CONSULTING INC. [IT-NAICS]
+         11,542  MINDTREE LIMITED [IT-NAICS]
+          9,185  ACCENTURE LLP [IT-NAICS]
+          8,123  HCL AMERICA, INC. [IT-NAICS]
+          6,858  CAPGEMINI FINANCIAL SERVICES USA INC [IT-NAICS]
+          5,721  ITELLIGENCE, INC. [IT-NAICS]
+
+----------------------------------------------------------------------------------------------------
+[+   19.6s] COVERAGE CHECK - months with certified H-1B records per fiscal year (Oct-Sep, by decision date)
+----------------------------------------------------------------------------------------------------
+  FY2014: 12 of 12 months  [2013-10, 2013-11, 2013-12, 2014-01, 2014-02, 2014-03, 2014-04, 2014-05, 2014-06, 2014-07, 2014-08, 2014-09]
+
+----------------------------------------------------------------------------------------------------
+[+   19.6s] DATA LIMITATIONS - read before presenting
+----------------------------------------------------------------------------------------------------
+  1. Yearly Revenue is not in DOL data -> 'NA' unless --revenue=<file> is supplied (see revenue_lookup_template.csv).
+  2. Resource Count = certified worker positions requested on LCAs. An LCA is an attestation to hire an H-1B worker; it is NOT proof
+     the person was hired/deployed, and it covers only visa-dependent hiring in the US, not a firm's whole workforce.
+  3. Client = the employer on the LCA. For consultancies/staffing firms this is the consultancy; end-client names are not in this data.
+  4. Client churn is NOT observable here. Declining/ceasing filings by an employer is only a weak proxy for lost demand.
+  5. Designation Level: title keywords first (architect, manager/director, senior/lead/principal/staff, junior/intern), then DOL prevailing-wage
+     level (I=Junior, II=Mid, III/IV=Senior). Wage level reflects the offered job's requirements, not the person's seniority.
+  6. Stack: LCAs have no job description. Stack comes from the job-title rules plus the SOC occupation code; generic titles such as
+     'Software Developer' cannot be split into FE/BE and land in Software-Other. Review title_stack_audit.csv.
+  7. Employer names are normalised (case, punctuation, legal suffixes such as INC/LLC/LTD, trailing US/USA) so spellings merge;
+     different legal entities of one group (e.g. separate US and India subsidiaries) can still appear as separate clients.
+  8. Put ALL quarterly files (Q1-Q4) of every fiscal year in the input folder: the DOL files seen so far hold only their own quarter, with
+     thousands of empty formatted rows after the data. Duplicates across files are removed by CASE_NUMBER (newer file wins). See COVERAGE CHECK.
+
+DONE. Report: /tmp/old_full/FY2014/combine_report.txt

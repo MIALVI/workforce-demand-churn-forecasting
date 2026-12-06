@@ -1,0 +1,25 @@
+model,task,fold,sMAPE,MAE
+Average of 4 (wide-pool Ridge),1-step,fold1,30.531,270.58
+Average of 4 (wide-pool Ridge),1-step,fold2,31.942,191.129
+Average of 4 (wide-pool Ridge),1-step,fold3,23.685,140.557
+Average of 4 (wide-pool Ridge),12-step,fold1,31.126,253.954
+Average of 4 (wide-pool Ridge),12-step,fold2,35.81,260.453
+Average of 4 (wide-pool Ridge),12-step,fold3,28.343,163.302
+"Average of Ridge, GBM, ETS, SARIMA",1-step,fold1,31.427,257.194
+"Average of Ridge, GBM, ETS, SARIMA",1-step,fold2,32.176,194.194
+"Average of Ridge, GBM, ETS, SARIMA",1-step,fold3,24.396,141.467
+"Average of Ridge, GBM, ETS, SARIMA",12-step,fold1,33.339,271.947
+"Average of Ridge, GBM, ETS, SARIMA",12-step,fold2,38.802,288.382
+"Average of Ridge, GBM, ETS, SARIMA",12-step,fold3,29.038,164.011
+Ridge,1-step,fold1,33.923,272.928
+Ridge,1-step,fold2,32.399,182.184
+Ridge,1-step,fold3,26.068,148.061
+Ridge,12-step,fold1,35.241,309.408
+Ridge,12-step,fold2,38.873,216.261
+Ridge,12-step,fold3,29.205,163.992
+Ridge (wide pool),1-step,fold1,31.627,278.201
+Ridge (wide pool),1-step,fold2,33.163,197.329
+Ridge (wide pool),1-step,fold3,29.635,167.445
+Ridge (wide pool),12-step,fold1,34.543,252.351
+Ridge (wide pool),12-step,fold2,42.342,224.485
+Ridge (wide pool),12-step,fold3,40.765,206.71

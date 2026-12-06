@@ -1,0 +1,5 @@
+model,next_month_sMAPE,next_month_MAE,planning_monthly_sMAPE,planning_quarterly_sMAPE,planning_yearly_sMAPE_per_company,planning_yearly_portfolio_error_%
+"Average of Ridge, GBM, ETS, SARIMA",29.333,197.618,33.726,28.117,17.487,17.724
+Average of 4 (wide-pool Ridge),28.719,200.755,31.76,26.875,19.179,15.629
+Ridge,30.797,201.058,34.44,29.92,20.217,8.342
+Ridge (wide pool),31.475,214.325,39.217,39.05,39.406,26.783

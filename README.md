@@ -63,7 +63,7 @@ The notebook has 13 numbered sections in two parts, each with a question, a char
 
 Conventions: features are understood before cleaning, and each cleaning rule points back to the feature behind it; one colour theme (blue = demand, grey = missing or out of scope, ordered levels on a blue ramp, one fixed colour per stack); every chart title states the finding. Written findings: [`results/EDA_FINDINGS.md`](results/EDA_FINDINGS.md); charts: `results/eda/`.
 
-### 3.4 Modelling plan *(Phases 1-7 done; results in section 4)*
+### 3.4 Modelling plan *(Phases 1-9 done; results in section 4)*
 - **Validation:** walk-forward (expanding window). Train FY2020-2022, predict 2023; add 2023, predict 2024; and so on. Never k-fold, because it would use the future to predict the past.
 - **Features:** lag 1, 3 and 12, rolling mean, month of year, level and stack mix, `post_sep_2025` policy flag.
 - **Baselines:** naive, seasonal naive, moving average.
@@ -105,6 +105,16 @@ Joint targets (Phase 6, `notebooks/05_joint_targets.ipynb`, 3 origins, so only *
 - **Churn proxy** (client with 10+ positions drops to half or less next year; 18-32% of clients per year): AUC 0.68-0.74 and top-10% precision 52-59% (base rate 22-32%), against AUC 0.38-0.49 for simple baselines. Name changes count as churn (limit).
 - **Hire / hold / reskill** is a rule table on the Target B call, not a validated prediction.
 
+Accuracy optimization (Phase 9, `notebooks/07_accuracy_optimization.ipynb`, `src/optimize.py`, `results/optimization/`): we tried to cut the remaining error on the same three folds. The error is genuine variance (no zeros, no bias), so most levers did not help.
+- **Tried:** training on more employers (top 10 to all 9,284 with at least 10 early positions), extra features (level mix, new-employment share, market level and momentum, company and market seasonality), Huber loss, other ensemble mixes. Each variant was scored against the Phase 3 result with a month-block bootstrap; a change was adopted only if it was better in at least 2 of 3 folds and the interval excluded zero.
+- **Adopted: "Average of 4 (wide-pool Ridge)".** Same average of Ridge, Gradient Boosting, ETS and SARIMA, but the Ridge member is trained on the top 3,000 employers (the 10 consultancies keep their own one-hot columns). Next-month sMAPE 29.3% to 28.7% (paired change -0.6, interval -1.3 to +0.1, so **not** clearly different from zero; better in 3/3 folds); 12-month planning, monthly sMAPE 33.7% to 31.8% (-2.0, interval -3.2 to -0.7, better in 3/3 folds); quarterly 28.1% to 26.9%; 10-company yearly total error 17.7% to 15.6%.
+- **Confirmed on an earlier fold** (train FY2020-21, test FY2022, not used for choosing): wide-pool averages score about 41% against 45.8% for the Phase 3 average, but naive (38.9%) is still ahead on that short history.
+- **Honest limits:** the gain is small; many variants were compared, so some of it may be luck; MAE is slightly worse (198 to 201 positions); per-company yearly totals are not better (17.5% to 19.2%); Infosys is unchanged (51%); the wide-pool Ridge alone is worse than the Phase 3 Ridge. The dashboard shows the adopted model as the default next-month model; the 2026 forecasts still come from the Phase 5 Ridge.
+
+Longer history (Phase 9b, `src/history.py`, `src/run_history.py`, `results/history/`): we added the DOL files for FY2010 to FY2019 (one file per year, 12 of 12 months each, joined to FY2020 with no gap) and trained the same models with the training window starting earlier. Test years (FY2023 to FY2025) did not change, and starting in FY2020 reproduces the Phase 3 forecasts exactly. Company renames before FY2020 were merged (Infosys Technologies to Infosys, Mastech Holdings to Mastech Digital, iGate and Capgemini Financial Services to Capgemini America, Satyam to Tech Mahindra).
+- **Result: a longer history does not help; the further back, the worse.** Average of four, sMAPE: next month 29.3% (train from FY2020), 29.8% (FY2016), 30.6% (FY2013), 31.8% (FY2010); 12-month plan 33.7%, 35.1%, 36.7%, 39.8%. FY2010 is clearly worse (paired intervals above zero); FY2016 is not clearly different. The one exception is Gradient Boosting on the 12-month plan with FY2016 start (33.3% against 36.5%, better in 3 of 3 folds), which does not carry over to the average.
+- **Why:** the old years are a different period (recession recovery, different cap conditions, and a very different mix of firms: Wipro and iGate were far larger in 2011 to 2015 than now), so the models learn patterns that no longer apply. Only the ten consultancies were tested with the longer history; down-weighting old years and the wide-pool model with long history were not tried. We keep FY2020 to FY2025 as the training window and the Phase 9 model as the best one.
+
 Dashboard (Phase 8, `dashboard/app.py`): five pages (overview, company forecast with the 2026 range, stack calls with the hire/hold/reskill rule, client risk list, how to read this). It only reads the saved results, so it opens in seconds; run `streamlit run dashboard/app.py`. Charts in `results/phase8/`.
 
 Revenue (Phase 7, optional, `notebooks/06_revenue.ipynb`, 8 companies with public revenue): adding parent-company annual revenue to Ridge does **not** help (next month MAE 221 to 226, p = 0.21; yearly planning 238 to 284, p = 0.018 worse). Revenue is not used in the final model.
@@ -121,6 +131,8 @@ Revenue (Phase 7, optional, `notebooks/06_revenue.ipynb`, 8 companies with publi
 | File size limits | GitHub allows 100 MB per file | Outputs split by year or gzipped; raw files excluded |
 | Split company names | Amazon appears under 6+ keys | Merge names before choosing the top 10 |
 | Product vs consulting companies | Ranking by size picks Amazon, Qualcomm, ServiceNow | Top 10 chosen from IT consultancies only |
+| Older data (FY2010-FY2019) did not help | Company renames changed series (Infosys was Infosys Technologies, iGate became Capgemini); old years behave differently | Merged renames, tested training starts FY2010, FY2013, FY2016, FY2020 on the same folds; older starts were worse, so the window stays FY2020 to FY2025 |
+| Remaining error after Phase 4 | Error is variance, not bias; few features or pools helped | Compared 20+ variants with a paired bootstrap, adopted only the wide-pool Ridge in the average (small gain), reported the rest as no gain |
 | Policy shift in 2026 | New H-1B fee changes demand | Flag feature, intervals, separate stress test (it shows normal-year models over-forecast by 97%) |
 | Few Target B labels | 9 stacks x 3 origins = 27 labels | Report as indicative, show threshold sensitivity, two routes plus an "Uncertain" flag |
 | Label leakage in a direct classifier | A 12-month label looks into the test year | Purge: train only on origins whose label window ends before the test origin; tested |
@@ -133,10 +145,11 @@ combiner/            Java combiner, how-to, synthetic tests
 data/processed/h1b/  clean tables + combine_report.txt (audit trail)
 data/processed/panels/ market_panel.csv, company_panel.csv (Phase 1)
 config.yaml          settings for the whole pipeline (top 10, folds, features)
-src/                 panels.py, evaluate.py, models.py + run_models.py, stress.py + run_stress.py, targetb.py + split.py + churn.py + run_phase6.py, revenue.py; dashboard/ (app.py, data.py)
+data/processed/h1b_fy2010_2019/  combined FY2010-FY2019 monthly table + one combine report per year (Phase 9b)
+src/                 history.py + run_history.py (Phase 9b), panels.py, evaluate.py, models.py + run_models.py, stress.py + run_stress.py, targetb.py + split.py + churn.py + run_phase6.py, revenue.py, optimize.py + run_optimize.py; dashboard/ (app.py, data.py)
 tests/               integrity and leakage tests
-notebooks/           00_eda ... 03_models_walkforward, 04_stress_test, 05_joint_targets, 06_revenue (.ipynb)
-results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/, phase1/ ... phase3/, phase5/ (stress test), phase6/ (Target B, split, churn), phase7/ (revenue)
+notebooks/           00_eda ... 03_models_walkforward, 04_stress_test, 05_joint_targets, 06_revenue, 07_accuracy_optimization (.ipynb)
+results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/, phase1/ ... phase3/, phase5/ (stress test), phase6/ (Target B, split, churn), phase7/ (revenue), baseline/ (frozen Phase 3 scores), optimization/ (Phase 9), history/ (Phase 9b)
 data/external/       revenue_annual.csv (public revenue figures with source URLs)
 PROJECT_PLAN.md      full plan, phases, decisions
 requirements.txt     Python dependencies
@@ -147,7 +160,9 @@ requirements.txt     Python dependencies
 2. `java -Xmx8g combiner/H1BCombiner.java <raw_folder> <output_folder>` (about 5-6 minutes for 25 files).
 3. `pip install -r requirements.txt`, then open `notebooks/00_eda.ipynb`.
 4. Models and results (about 2 minutes): `python -m src.run_models`, `python -m src.run_stress`, `python -m src.run_phase6`; tests: `python -m pytest tests`.
-5. Dashboard: `streamlit run dashboard/app.py`.
+5. Accuracy optimization (Phase 9; each step can take several minutes): `python -m src.run_optimize run` (variants), `compare`, `confirm`, `adopt`; the adopted forecasts are in `results/optimization/adopted_predictions.csv`.
+6. Longer history (Phase 9b): `python -m src.run_history run --start-fy 2016 --fold fold1` (one start and fold per call, about 80 s), then `python -m src.run_history compare`.
+7. Dashboard: `streamlit run dashboard/app.py`.
 
 ## 8. Limitations
 - Counts are H-1B certified worker positions, a proxy for hiring demand and not total hiring.

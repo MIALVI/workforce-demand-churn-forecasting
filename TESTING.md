@@ -17,6 +17,8 @@ Owner: SQA. Keep it current: when a test is added, changed or removed, update se
 | 2026 stress test (Phase 5) | `tests/test_stress.py` | Yes |
 | Target B, company-by-stack split, churn proxy (Phase 6) | `tests/test_phase6.py` | Yes |
 | Revenue features (Phase 7) | `tests/test_revenue.py` | Yes |
+| Accuracy optimization (Phase 9) | `tests/test_optimize.py` | Yes |
+| Longer history (Phase 9b) | `tests/test_history.py` | Yes |
 | Dashboard (Phase 8) | `tests/test_dashboard.py` + manual checklist (section 6) | Partly |
 | Notebooks (`notebooks/*.ipynb`) | Nobody | **No** (see section 8) |
 
@@ -32,7 +34,7 @@ Out of scope: the accuracy of the DOL source data itself, and the results of the
 ```bash
 python -m pytest tests -q
 ```
-Expected result: `43 passed, 1 xfailed` (the xfail is explained in section 5). Some statsmodels `ConvergenceWarning` / `EstimationWarning` lines are normal; they are warnings, not failures.
+Expected result: `60 passed, 1 xfailed` (the xfail is explained in section 5). Some statsmodels `ConvergenceWarning` / `EstimationWarning` lines are normal; they are warnings, not failures.
 
 One file only, or one test:
 ```bash
@@ -51,7 +53,7 @@ Expected: every line `PASS`, last line `ALL PASS`. The expected values are hand-
 **Order matters when results are rebuilt.** Tests in Phases 5, 6 and 8 read saved files. After changing a model, re-run in this order before testing:
 `python -m src.panels` → `python -m src.run_models` → notebook 03 → `python -m src.run_stress` → notebook 04 → `python -m src.run_phase6`.
 
-## 3. Test inventory (44 tests)
+## 3. Test inventory (61 tests)
 
 ### `tests/test_panels.py` (Phase 1, 9 tests)
 | Test | Checks |
@@ -112,11 +114,36 @@ Expected: every line `PASS`, last line `ALL PASS`. The expected values are hand-
 | `test_companies_with_a_public_series_are_tested_and_others_are_left_out` | Compunnel and TCS are left out; Infosys and Wipro are in |
 | `test_every_revenue_row_has_a_source` | Every revenue figure has a source and is positive |
 
+### `tests/test_optimize.py` (Phase 9, 10 tests)
+| Test | Checks |
+|---|---|
+| `test_ten_consultancies_come_first_and_pool_always_contains_them` | The 10 target companies are always in every training pool, in config order |
+| `test_baseline_settings_reproduce_the_saved_phase3_forecasts` | Pool 10 with no extra features gives the Phase 3 forecasts (difference below 0.001) |
+| `test_features_at_an_origin_ignore_every_later_month` | Every feature set ignores months after the origin (perturbation test) |
+| `test_features_do_use_the_months_up_to_the_origin` | The same perturbation on earlier months does change the features (the test can fail) |
+| `test_pool_ranking_uses_training_months_only` | Employer ranking for the wide pool ignores the test year |
+| `test_training_rows_stop_before_the_test_year_and_only_target_later_months` | No training row targets a month in the test year |
+| `test_twelve_step_forecasts_do_not_depend_on_test_year_data` | 12-month forecasts are unchanged when test-year data is perturbed |
+| `test_one_step_forecast_for_the_first_test_month_uses_only_training_months` | The first next-month forecast uses training months only |
+| `test_ensemble_is_the_log_mean_of_its_four_members` | "Average of 4" equals the log-space mean of Ridge, GBM, ETS, SARIMA |
+| `test_adopted_outputs_are_complete` | Adopted forecasts cover every company, month and fold, and beat the Phase 3 average on next-month and monthly planning sMAPE |
+
+### `tests/test_history.py` (Phase 9b, 7 tests)
+| Test | Checks |
+|---|---|
+| `test_long_series_has_192_consecutive_months_and_no_gap_before_fy2020` | Series run Oct 2009 to Sep 2025 with no missing month; Sep 2019 is followed by Oct 2019 |
+| `test_fy2020_onward_is_identical_to_the_phase_3_series` | The FY2020-FY2025 part equals the Phase 3 input; no negative counts |
+| `test_starting_in_fy2020_gives_the_phase_3_setup` | Starting at Oct 2019 gives exactly the Phase 3 series and offset 0 |
+| `test_company_renames_are_merged_before_fy2020` | Infosys Technologies, iGate and Satyam filings land in the right company (mutation-checked) |
+| `test_fold_bounds_shift_with_the_offset` | Training end and test months move by the number of added months |
+| `test_twelve_step_forecasts_ignore_test_year_data_with_long_history` | Perturbing test-year data leaves 12-step forecasts unchanged, and does change next-month forecasts (mutation-checked) |
+| `test_saved_comparison_reproduces_phase_3_for_start_fy2020` | Saved comparison shows zero difference for the FY2020 start |
+
 ### `tests/test_dashboard.py` (Phase 8, 9 tests)
 | Test | Checks |
 |---|---|
-| `test_headline_matches_saved_results` | Overview numbers equal the saved results (12,894 / 5,730 / 52,250) |
-| `test_every_company_has_history_forecasts_and_a_scenario` | Each company: 72 + 3 months of history, 36 next-month and 3 stress forecasts |
+| `test_headline_matches_saved_results` | Overview numbers equal the saved results (12,894 / 5,730 / 52,250); the best next-month model is the adopted Phase 9 model (sMAPE 28 to 29.5) |
+| `test_every_company_has_history_forecasts_and_a_scenario` | Each company: 72 + 3 months of history, 36 next-month forecasts for each model (including the adopted one), 12 yearly rows (3 years x 4 models) and 3 stress forecasts |
 | `test_calls_cover_nine_stacks_with_valid_labels` | 9 stack calls with valid labels; exposure shares add to 1 |
 | `test_each_page_runs_without_error` (x5) | Every page opens without an exception |
 | `test_company_page_works_for_every_company_and_model` | Every company and every model option renders |
@@ -128,7 +155,7 @@ The project rules come from `.agent.md` and `PROGRESS.md`. Each one should be en
 | # | Project rule | Enforced by | Status |
 |---|---|---|---|
 | R1 | Walk-forward validation, never shuffled; test years follow training years | `test_folds_test_years_follow_training_years_and_are_complete`, `test_training_targets_end_before_the_test_year` | Covered |
-| R2 | No leakage: features use only past months | `test_no_leakage_features_ignore_current_month`, `test_features_use_only_months_up_to_origin`, `test_changing_a_test_month_never_changes_its_own_forecast`, `test_features_at_origin_ignore_later_months` | Covered |
+| R2 | No leakage: features use only past months | `test_no_leakage_features_ignore_current_month`, `test_features_use_only_months_up_to_origin`, `test_changing_a_test_month_never_changes_its_own_forecast`, `test_features_at_origin_ignore_later_months`, `test_features_at_an_origin_ignore_every_later_month`, `test_pool_ranking_uses_training_months_only`, `test_twelve_step_forecasts_do_not_depend_on_test_year_data` | Covered |
 | R3 | No label leakage in the direct Target B classifier (purge) | `test_direct_classifier_training_is_purged_and_ignores_the_future` | Covered |
 | R4 | Company selection uses training years (FY2020-22) only | `test_top10_ranking_uses_training_years_only`, `test_no_candidate_outside_the_top10_ranks_above_the_tenth` | Partly: xfail, section 5 |
 | R5 | Gaps are gaps, not zeros | `test_gap_months_are_absent_not_zero`, `test_stress_rows_do_not_bridge_the_gap` | Covered |
@@ -140,6 +167,8 @@ The project rules come from `.agent.md` and `PROGRESS.md`. Each one should be en
 | R11 | Churn features known at the end of the year; label is next year | `test_churn_features_use_only_the_current_and_past_years` | Covered |
 | R12 | Cleaning rules (dedupe, certified only, H-1B only, tech filter, name merge) | Java synthetic test (`verify_test_lca.py`) | Covered, manual run |
 | R13 | Dashboard shows the saved results, not new numbers | `test_headline_matches_saved_results` | Covered |
+| R15 | The optimized model is reproducible from code and starts from the Phase 3 result | `test_baseline_settings_reproduce_the_saved_phase3_forecasts`, `test_adopted_outputs_are_complete` | Covered |
+| R16 | Older history only lengthens training; test years and Phase 3 inputs do not change | `test_fy2020_onward_is_identical_to_the_phase_3_series`, `test_twelve_step_forecasts_ignore_test_year_data_with_long_history`, `test_saved_comparison_reproduces_phase_3_for_start_fy2020` | Covered |
 | R14 | Results are reproducible from code | Nobody | **Gap** (section 8) |
 
 ## 5. Known failures
@@ -147,6 +176,8 @@ The project rules come from `.agent.md` and `PROGRESS.md`. Each one should be en
 | Test | Why it fails | When to remove the mark |
 |---|---|---|
 | `test_no_candidate_outside_the_top10_ranks_above_the_tenth` (xfail) | On FY2020-22 positions, CGI Technologies and Zensar Technologies rank above Compunnel Software and Tech Mahindra (see `config.yaml`, `to_confirm`). The top 10 are not strictly the 10 largest. | When the advisor decides: either swap them in, or write the exclusion rule into `config.yaml` and the README, then drop the `xfail` mark. |
+
+Java combiner synthetic test (section 2): on 2026-12-06, in a Linux VM with Java 11, three checks failed (`annual groups match`, `annual positions/filings/new match`, `position-weighted wage matches`; java=448 groups, expected=571). The same three fail with the combiner as committed on `main`, so they are not caused by the Phase 9b alias change. Cause not investigated; re-run on the team's Mac before the submission.
 
 ## 6. Manual dashboard checklist
 
@@ -169,6 +200,7 @@ Add one line per run that matters (before a merge, a demo or the submission).
 | Date | Branch / commit | Environment | Result | By |
 |---|---|---|---|---|
 | 2026-12-03 | `umair` / `5a990c5` | Python 3.13, pandas 3.1.2, Streamlit 1.68.0, Altair 6.3.0 | 43 passed, 1 xfailed, 9 warnings (statsmodels convergence), 2 m 42 s | UmairKhan9 |
+| 2026-12-06 | `main` / `14c6d50` + Phase 9 and 9b changes | Linux VM, Python 3.10, pandas 2.3.3 (run in three groups) | 60 passed, 1 xfailed | MIALVI |
 
 ## 8. Known gaps (not tested yet)
 

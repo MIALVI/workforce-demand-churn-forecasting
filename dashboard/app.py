@@ -386,11 +386,13 @@ October 2025 to June 2026 is missing and is never filled with zeros.
 Company selection and tuning use training years only.
 
 **Models.** Naive baselines, Ridge, Lasso, Gradient Boosting, ETS, SARIMA and an average of four. Parent-company revenue was tested and did not help.
+
+**Accuracy optimization (Phase 9).** Wider training pools and extra features were tested on the same folds. The one change that held up is training the Ridge member of the average on the top 3,000 employers instead of the ten consultancies: **Average of 4 (wide-pool Ridge)**. It lowers next-month error by about 0.6 points and the monthly error of the 12-month plan by about 2 points. Ridge alone did not improve.
 """)
     with t3:
         st.markdown("""
 - Three test years and 27 Target B labels: indicative only.
-- 2026 is a policy-shift quarter; normal-year models over-forecast it, and their 80% ranges are too narrow.
+- 2026 is a policy-shift quarter; normal-year models over-forecast it, and their 80% ranges are too narrow. The 2026 forecasts shown are still the Phase 5 Ridge ones; the Phase 9 model is scored on the three test years.
 - Stack and level come from keyword rules; most positions have generic titles.
 - Churn is a proxy; name changes count as churn.
 - The hire / hold / reskill table is a rule, not a tested prediction.
@@ -401,6 +403,13 @@ Company selection and tuning use training years only.
             with col:
                 chart_title(name)
                 show_table(d[key].rename(columns={"model": "Model"}).style.format(precision=2, thousands=","))
+        chart_title("Phase 9: adopted model against the average it replaces")
+        a = d["adopted_summary"].rename(columns={"model": "Model", "next_month_sMAPE": "Next-month sMAPE %", "next_month_MAE": "Next-month MAE",
+                                                 "planning_monthly_sMAPE": "Plan, monthly sMAPE %", "planning_quarterly_sMAPE": "Plan, quarterly sMAPE %",
+                                                 "planning_yearly_portfolio_error_%": "Plan, yearly total error % (10)"})
+        a = a[a.Model.isin([D.ADOPTED, D.AVG])]
+        show_table(a[["Model", "Next-month sMAPE %", "Next-month MAE", "Plan, monthly sMAPE %", "Plan, quarterly sMAPE %", "Plan, yearly total error % (10)"]]
+                   .style.format(precision=1, thousands=","))
     footer()
 
 

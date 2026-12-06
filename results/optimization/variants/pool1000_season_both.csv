@@ -1,0 +1,721 @@
+Company,Month,fold,test_fy,task,horizon,model,y,yhat
+Infosys,2022-10,fold1,2023,12-step,1,Ridge,3191.0,1490.538
+Cognizant,2022-10,fold1,2023,12-step,1,Ridge,1026.0,775.433
+Tata Consultancy Services,2022-10,fold1,2023,12-step,1,Ridge,538.0,328.177
+Wipro,2022-10,fold1,2023,12-step,1,Ridge,247.0,219.401
+Mastech Digital,2022-10,fold1,2023,12-step,1,Ridge,288.0,396.655
+HCL America,2022-10,fold1,2023,12-step,1,Ridge,205.0,261.187
+Capgemini America,2022-10,fold1,2023,12-step,1,Ridge,163.0,195.595
+Accenture,2022-10,fold1,2023,12-step,1,Ridge,187.0,148.738
+Compunnel Software,2022-10,fold1,2023,12-step,1,Ridge,133.0,186.76
+Tech Mahindra,2022-10,fold1,2023,12-step,1,Ridge,63.0,72.696
+Infosys,2022-10,fold1,2023,1-step,1,Ridge,3191.0,1490.538
+Cognizant,2022-10,fold1,2023,1-step,1,Ridge,1026.0,775.433
+Tata Consultancy Services,2022-10,fold1,2023,1-step,1,Ridge,538.0,328.177
+Wipro,2022-10,fold1,2023,1-step,1,Ridge,247.0,219.401
+Mastech Digital,2022-10,fold1,2023,1-step,1,Ridge,288.0,396.655
+HCL America,2022-10,fold1,2023,1-step,1,Ridge,205.0,261.187
+Capgemini America,2022-10,fold1,2023,1-step,1,Ridge,163.0,195.595
+Accenture,2022-10,fold1,2023,1-step,1,Ridge,187.0,148.738
+Compunnel Software,2022-10,fold1,2023,1-step,1,Ridge,133.0,186.76
+Tech Mahindra,2022-10,fold1,2023,1-step,1,Ridge,63.0,72.696
+Infosys,2022-11,fold1,2023,1-step,1,Ridge,2420.0,2792.238
+Cognizant,2022-11,fold1,2023,1-step,1,Ridge,848.0,750.459
+Tata Consultancy Services,2022-11,fold1,2023,1-step,1,Ridge,547.0,312.814
+Wipro,2022-11,fold1,2023,1-step,1,Ridge,391.0,221.383
+Mastech Digital,2022-11,fold1,2023,1-step,1,Ridge,336.0,351.629
+HCL America,2022-11,fold1,2023,1-step,1,Ridge,219.0,200.124
+Capgemini America,2022-11,fold1,2023,1-step,1,Ridge,163.0,176.077
+Accenture,2022-11,fold1,2023,1-step,1,Ridge,181.0,159.262
+Compunnel Software,2022-11,fold1,2023,1-step,1,Ridge,125.0,170.764
+Tech Mahindra,2022-11,fold1,2023,1-step,1,Ridge,50.0,58.889
+Infosys,2022-12,fold1,2023,1-step,1,Ridge,2370.0,4170.5
+Cognizant,2022-12,fold1,2023,1-step,1,Ridge,592.0,794.025
+Tata Consultancy Services,2022-12,fold1,2023,1-step,1,Ridge,553.0,426.907
+Wipro,2022-12,fold1,2023,1-step,1,Ridge,481.0,440.18
+Mastech Digital,2022-12,fold1,2023,1-step,1,Ridge,228.0,398.295
+HCL America,2022-12,fold1,2023,1-step,1,Ridge,207.0,194.94
+Capgemini America,2022-12,fold1,2023,1-step,1,Ridge,182.0,190.463
+Accenture,2022-12,fold1,2023,1-step,1,Ridge,142.0,193.875
+Compunnel Software,2022-12,fold1,2023,1-step,1,Ridge,130.0,176.088
+Tech Mahindra,2022-12,fold1,2023,1-step,1,Ridge,55.0,53.824
+Infosys,2023-01,fold1,2023,1-step,1,Ridge,427.0,6038.927
+Cognizant,2023-01,fold1,2023,1-step,1,Ridge,844.0,719.671
+Tata Consultancy Services,2023-01,fold1,2023,1-step,1,Ridge,496.0,564.126
+Wipro,2023-01,fold1,2023,1-step,1,Ridge,648.0,556.911
+Mastech Digital,2023-01,fold1,2023,1-step,1,Ridge,366.0,358.154
+HCL America,2023-01,fold1,2023,1-step,1,Ridge,246.0,179.27
+Capgemini America,2023-01,fold1,2023,1-step,1,Ridge,172.0,207.335
+Accenture,2023-01,fold1,2023,1-step,1,Ridge,117.0,191.531
+Compunnel Software,2023-01,fold1,2023,1-step,1,Ridge,123.0,168.126
+Tech Mahindra,2023-01,fold1,2023,1-step,1,Ridge,50.0,56.862
+Infosys,2023-02,fold1,2023,1-step,1,Ridge,2213.0,4150.542
+Cognizant,2023-02,fold1,2023,1-step,1,Ridge,895.0,832.564
+Tata Consultancy Services,2023-02,fold1,2023,1-step,1,Ridge,619.0,745.371
+Wipro,2023-02,fold1,2023,1-step,1,Ridge,636.0,907.565
+Mastech Digital,2023-02,fold1,2023,1-step,1,Ridge,354.0,371.668
+HCL America,2023-02,fold1,2023,1-step,1,Ridge,218.0,199.5
+Capgemini America,2023-02,fold1,2023,1-step,1,Ridge,148.0,219.667
+Accenture,2023-02,fold1,2023,1-step,1,Ridge,168.0,174.59
+Compunnel Software,2023-02,fold1,2023,1-step,1,Ridge,193.0,159.02
+Tech Mahindra,2023-02,fold1,2023,1-step,1,Ridge,75.0,47.187
+Infosys,2023-03,fold1,2023,1-step,1,Ridge,3881.0,6066.956
+Cognizant,2023-03,fold1,2023,1-step,1,Ridge,1148.0,1024.461
+Tata Consultancy Services,2023-03,fold1,2023,1-step,1,Ridge,888.0,1171.404
+Wipro,2023-03,fold1,2023,1-step,1,Ridge,486.0,1302.353
+Mastech Digital,2023-03,fold1,2023,1-step,1,Ridge,258.0,380.74
+HCL America,2023-03,fold1,2023,1-step,1,Ridge,308.0,235.05
+Capgemini America,2023-03,fold1,2023,1-step,1,Ridge,317.0,243.053
+Accenture,2023-03,fold1,2023,1-step,1,Ridge,227.0,195.259
+Compunnel Software,2023-03,fold1,2023,1-step,1,Ridge,203.0,184.902
+Tech Mahindra,2023-03,fold1,2023,1-step,1,Ridge,68.0,68.604
+Infosys,2023-04,fold1,2023,1-step,1,Ridge,8561.0,6313.87
+Cognizant,2023-04,fold1,2023,1-step,1,Ridge,884.0,1455.692
+Tata Consultancy Services,2023-04,fold1,2023,1-step,1,Ridge,873.0,1536.261
+Wipro,2023-04,fold1,2023,1-step,1,Ridge,2763.0,1445.374
+Mastech Digital,2023-04,fold1,2023,1-step,1,Ridge,168.0,383.304
+HCL America,2023-04,fold1,2023,1-step,1,Ridge,271.0,362.875
+Capgemini America,2023-04,fold1,2023,1-step,1,Ridge,335.0,345.379
+Accenture,2023-04,fold1,2023,1-step,1,Ridge,677.0,240.132
+Compunnel Software,2023-04,fold1,2023,1-step,1,Ridge,165.0,203.41
+Tech Mahindra,2023-04,fold1,2023,1-step,1,Ridge,93.0,80.044
+Infosys,2023-05,fold1,2023,1-step,1,Ridge,6066.0,8483.988
+Cognizant,2023-05,fold1,2023,1-step,1,Ridge,2063.0,1503.688
+Tata Consultancy Services,2023-05,fold1,2023,1-step,1,Ridge,1396.0,1777.435
+Wipro,2023-05,fold1,2023,1-step,1,Ridge,1218.0,1716.246
+Mastech Digital,2023-05,fold1,2023,1-step,1,Ridge,204.0,328.267
+HCL America,2023-05,fold1,2023,1-step,1,Ridge,603.0,413.43
+Capgemini America,2023-05,fold1,2023,1-step,1,Ridge,287.0,427.984
+Accenture,2023-05,fold1,2023,1-step,1,Ridge,212.0,391.22
+Compunnel Software,2023-05,fold1,2023,1-step,1,Ridge,221.0,222.011
+Tech Mahindra,2023-05,fold1,2023,1-step,1,Ridge,273.0,165.523
+Infosys,2023-06,fold1,2023,1-step,1,Ridge,1694.0,5851.459
+Cognizant,2023-06,fold1,2023,1-step,1,Ridge,1126.0,1819.281
+Tata Consultancy Services,2023-06,fold1,2023,1-step,1,Ridge,1050.0,1541.439
+Wipro,2023-06,fold1,2023,1-step,1,Ridge,351.0,1052.791
+Mastech Digital,2023-06,fold1,2023,1-step,1,Ridge,210.0,284.41
+HCL America,2023-06,fold1,2023,1-step,1,Ridge,262.0,613.768
+Capgemini America,2023-06,fold1,2023,1-step,1,Ridge,731.0,406.315
+Accenture,2023-06,fold1,2023,1-step,1,Ridge,186.0,271.079
+Compunnel Software,2023-06,fold1,2023,1-step,1,Ridge,170.0,218.621
+Tech Mahindra,2023-06,fold1,2023,1-step,1,Ridge,141.0,163.227
+Infosys,2023-07,fold1,2023,1-step,1,Ridge,1200.0,2393.326
+Cognizant,2023-07,fold1,2023,1-step,1,Ridge,784.0,1401.302
+Tata Consultancy Services,2023-07,fold1,2023,1-step,1,Ridge,423.0,1051.782
+Wipro,2023-07,fold1,2023,1-step,1,Ridge,353.0,444.236
+Mastech Digital,2023-07,fold1,2023,1-step,1,Ridge,186.0,242.558
+HCL America,2023-07,fold1,2023,1-step,1,Ridge,201.0,477.63
+Capgemini America,2023-07,fold1,2023,1-step,1,Ridge,163.0,404.647
+Accenture,2023-07,fold1,2023,1-step,1,Ridge,147.0,203.961
+Compunnel Software,2023-07,fold1,2023,1-step,1,Ridge,174.0,176.819
+Tech Mahindra,2023-07,fold1,2023,1-step,1,Ridge,86.0,103.838
+Infosys,2023-08,fold1,2023,1-step,1,Ridge,3274.0,1124.309
+Cognizant,2023-08,fold1,2023,1-step,1,Ridge,982.0,1016.152
+Tata Consultancy Services,2023-08,fold1,2023,1-step,1,Ridge,393.0,507.369
+Wipro,2023-08,fold1,2023,1-step,1,Ridge,974.0,235.607
+Mastech Digital,2023-08,fold1,2023,1-step,1,Ridge,462.0,220.362
+HCL America,2023-08,fold1,2023,1-step,1,Ridge,269.0,377.155
+Capgemini America,2023-08,fold1,2023,1-step,1,Ridge,210.0,234.912
+Accenture,2023-08,fold1,2023,1-step,1,Ridge,463.0,153.35
+Compunnel Software,2023-08,fold1,2023,1-step,1,Ridge,170.0,174.12
+Tech Mahindra,2023-08,fold1,2023,1-step,1,Ridge,82.0,86.089
+Infosys,2023-09,fold1,2023,1-step,1,Ridge,1814.0,1165.149
+Cognizant,2023-09,fold1,2023,1-step,1,Ridge,1384.0,797.159
+Tata Consultancy Services,2023-09,fold1,2023,1-step,1,Ridge,641.0,289.867
+Wipro,2023-09,fold1,2023,1-step,1,Ridge,1620.0,259.954
+Mastech Digital,2023-09,fold1,2023,1-step,1,Ridge,360.0,264.548
+HCL America,2023-09,fold1,2023,1-step,1,Ridge,405.0,302.227
+Capgemini America,2023-09,fold1,2023,1-step,1,Ridge,346.0,193.467
+Accenture,2023-09,fold1,2023,1-step,1,Ridge,256.0,190.449
+Compunnel Software,2023-09,fold1,2023,1-step,1,Ridge,151.0,159.973
+Tech Mahindra,2023-09,fold1,2023,1-step,1,Ridge,213.0,71.121
+Infosys,2022-11,fold1,2023,12-step,2,Ridge,2420.0,982.162
+Cognizant,2022-11,fold1,2023,12-step,2,Ridge,848.0,557.444
+Tata Consultancy Services,2022-11,fold1,2023,12-step,2,Ridge,547.0,207.595
+Wipro,2022-11,fold1,2023,12-step,2,Ridge,391.0,136.434
+Mastech Digital,2022-11,fold1,2023,12-step,2,Ridge,336.0,306.26
+HCL America,2022-11,fold1,2023,12-step,2,Ridge,219.0,152.726
+Capgemini America,2022-11,fold1,2023,12-step,2,Ridge,163.0,160.09
+Accenture,2022-11,fold1,2023,12-step,2,Ridge,181.0,122.448
+Compunnel Software,2022-11,fold1,2023,12-step,2,Ridge,125.0,160.283
+Tech Mahindra,2022-11,fold1,2023,12-step,2,Ridge,50.0,49.173
+Infosys,2022-12,fold1,2023,12-step,3,Ridge,2370.0,4344.142
+Cognizant,2022-12,fold1,2023,12-step,3,Ridge,592.0,666.179
+Tata Consultancy Services,2022-12,fold1,2023,12-step,3,Ridge,553.0,417.411
+Wipro,2022-12,fold1,2023,12-step,3,Ridge,481.0,380.045
+Mastech Digital,2022-12,fold1,2023,12-step,3,Ridge,228.0,411.056
+HCL America,2022-12,fold1,2023,12-step,3,Ridge,207.0,157.104
+Capgemini America,2022-12,fold1,2023,12-step,3,Ridge,182.0,251.589
+Accenture,2022-12,fold1,2023,12-step,3,Ridge,142.0,165.859
+Compunnel Software,2022-12,fold1,2023,12-step,3,Ridge,130.0,191.944
+Tech Mahindra,2022-12,fold1,2023,12-step,3,Ridge,55.0,44.241
+Infosys,2023-01,fold1,2023,12-step,4,Ridge,427.0,12291.452
+Cognizant,2023-01,fold1,2023,12-step,4,Ridge,844.0,496.608
+Tata Consultancy Services,2023-01,fold1,2023,12-step,4,Ridge,496.0,783.072
+Wipro,2023-01,fold1,2023,12-step,4,Ridge,648.0,270.775
+Mastech Digital,2023-01,fold1,2023,12-step,4,Ridge,366.0,372.155
+HCL America,2023-01,fold1,2023,12-step,4,Ridge,246.0,126.018
+Capgemini America,2023-01,fold1,2023,12-step,4,Ridge,172.0,211.017
+Accenture,2023-01,fold1,2023,12-step,4,Ridge,117.0,127.721
+Compunnel Software,2023-01,fold1,2023,12-step,4,Ridge,123.0,159.98
+Tech Mahindra,2023-01,fold1,2023,12-step,4,Ridge,50.0,44.592
+Infosys,2023-02,fold1,2023,12-step,5,Ridge,2213.0,8935.181
+Cognizant,2023-02,fold1,2023,12-step,5,Ridge,895.0,519.915
+Tata Consultancy Services,2023-02,fold1,2023,12-step,5,Ridge,619.0,1007.934
+Wipro,2023-02,fold1,2023,12-step,5,Ridge,636.0,343.686
+Mastech Digital,2023-02,fold1,2023,12-step,5,Ridge,354.0,360.968
+HCL America,2023-02,fold1,2023,12-step,5,Ridge,218.0,122.471
+Capgemini America,2023-02,fold1,2023,12-step,5,Ridge,148.0,203.583
+Accenture,2023-02,fold1,2023,12-step,5,Ridge,168.0,138.991
+Compunnel Software,2023-02,fold1,2023,12-step,5,Ridge,193.0,170.376
+Tech Mahindra,2023-02,fold1,2023,12-step,5,Ridge,75.0,43.482
+Infosys,2023-03,fold1,2023,12-step,6,Ridge,3881.0,7233.699
+Cognizant,2023-03,fold1,2023,12-step,6,Ridge,1148.0,654.575
+Tata Consultancy Services,2023-03,fold1,2023,12-step,6,Ridge,888.0,1111.819
+Wipro,2023-03,fold1,2023,12-step,6,Ridge,486.0,420.101
+Mastech Digital,2023-03,fold1,2023,12-step,6,Ridge,258.0,372.46
+HCL America,2023-03,fold1,2023,12-step,6,Ridge,308.0,163.147
+Capgemini America,2023-03,fold1,2023,12-step,6,Ridge,317.0,233.584
+Accenture,2023-03,fold1,2023,12-step,6,Ridge,227.0,147.053
+Compunnel Software,2023-03,fold1,2023,12-step,6,Ridge,203.0,177.096
+Tech Mahindra,2023-03,fold1,2023,12-step,6,Ridge,68.0,55.509
+Infosys,2023-04,fold1,2023,12-step,7,Ridge,8561.0,12096.581
+Cognizant,2023-04,fold1,2023,12-step,7,Ridge,884.0,916.783
+Tata Consultancy Services,2023-04,fold1,2023,12-step,7,Ridge,873.0,1233.002
+Wipro,2023-04,fold1,2023,12-step,7,Ridge,2763.0,873.806
+Mastech Digital,2023-04,fold1,2023,12-step,7,Ridge,168.0,421.109
+HCL America,2023-04,fold1,2023,12-step,7,Ridge,271.0,231.096
+Capgemini America,2023-04,fold1,2023,12-step,7,Ridge,335.0,280.602
+Accenture,2023-04,fold1,2023,12-step,7,Ridge,677.0,189.798
+Compunnel Software,2023-04,fold1,2023,12-step,7,Ridge,165.0,180.838
+Tech Mahindra,2023-04,fold1,2023,12-step,7,Ridge,93.0,73.655
+Infosys,2023-05,fold1,2023,12-step,8,Ridge,6066.0,5237.739
+Cognizant,2023-05,fold1,2023,12-step,8,Ridge,2063.0,1323.153
+Tata Consultancy Services,2023-05,fold1,2023,12-step,8,Ridge,1396.0,974.46
+Wipro,2023-05,fold1,2023,12-step,8,Ridge,1218.0,590.706
+Mastech Digital,2023-05,fold1,2023,12-step,8,Ridge,204.0,375.908
+HCL America,2023-05,fold1,2023,12-step,8,Ridge,603.0,397.397
+Capgemini America,2023-05,fold1,2023,12-step,8,Ridge,287.0,346.824
+Accenture,2023-05,fold1,2023,12-step,8,Ridge,212.0,202.936
+Compunnel Software,2023-05,fold1,2023,12-step,8,Ridge,221.0,176.996
+Tech Mahindra,2023-05,fold1,2023,12-step,8,Ridge,273.0,119.842
+Infosys,2023-06,fold1,2023,12-step,9,Ridge,1694.0,2810.202
+Cognizant,2023-06,fold1,2023,12-step,9,Ridge,1126.0,1336.365
+Tata Consultancy Services,2023-06,fold1,2023,12-step,9,Ridge,1050.0,1122.287
+Wipro,2023-06,fold1,2023,12-step,9,Ridge,351.0,485.088
+Mastech Digital,2023-06,fold1,2023,12-step,9,Ridge,210.0,377.396
+HCL America,2023-06,fold1,2023,12-step,9,Ridge,262.0,440.339
+Capgemini America,2023-06,fold1,2023,12-step,9,Ridge,731.0,516.824
+Accenture,2023-06,fold1,2023,12-step,9,Ridge,186.0,184.378
+Compunnel Software,2023-06,fold1,2023,12-step,9,Ridge,170.0,196.047
+Tech Mahindra,2023-06,fold1,2023,12-step,9,Ridge,141.0,111.742
+Infosys,2023-07,fold1,2023,12-step,10,Ridge,1200.0,1452.255
+Cognizant,2023-07,fold1,2023,12-step,10,Ridge,784.0,835.105
+Tata Consultancy Services,2023-07,fold1,2023,12-step,10,Ridge,423.0,653.341
+Wipro,2023-07,fold1,2023,12-step,10,Ridge,353.0,407.644
+Mastech Digital,2023-07,fold1,2023,12-step,10,Ridge,186.0,288.56
+HCL America,2023-07,fold1,2023,12-step,10,Ridge,201.0,301.149
+Capgemini America,2023-07,fold1,2023,12-step,10,Ridge,163.0,244.304
+Accenture,2023-07,fold1,2023,12-step,10,Ridge,147.0,139.834
+Compunnel Software,2023-07,fold1,2023,12-step,10,Ridge,174.0,150.866
+Tech Mahindra,2023-07,fold1,2023,12-step,10,Ridge,86.0,71.58
+Infosys,2023-08,fold1,2023,12-step,11,Ridge,3274.0,2687.888
+Cognizant,2023-08,fold1,2023,12-step,11,Ridge,982.0,719.436
+Tata Consultancy Services,2023-08,fold1,2023,12-step,11,Ridge,393.0,656.724
+Wipro,2023-08,fold1,2023,12-step,11,Ridge,974.0,344.745
+Mastech Digital,2023-08,fold1,2023,12-step,11,Ridge,462.0,226.603
+HCL America,2023-08,fold1,2023,12-step,11,Ridge,269.0,137.15
+Capgemini America,2023-08,fold1,2023,12-step,11,Ridge,210.0,238.178
+Accenture,2023-08,fold1,2023,12-step,11,Ridge,463.0,108.566
+Compunnel Software,2023-08,fold1,2023,12-step,11,Ridge,170.0,136.329
+Tech Mahindra,2023-08,fold1,2023,12-step,11,Ridge,82.0,60.974
+Infosys,2023-09,fold1,2023,12-step,12,Ridge,1814.0,2461.806
+Cognizant,2023-09,fold1,2023,12-step,12,Ridge,1384.0,576.984
+Tata Consultancy Services,2023-09,fold1,2023,12-step,12,Ridge,641.0,585.693
+Wipro,2023-09,fold1,2023,12-step,12,Ridge,1620.0,249.731
+Mastech Digital,2023-09,fold1,2023,12-step,12,Ridge,360.0,177.208
+HCL America,2023-09,fold1,2023,12-step,12,Ridge,405.0,140.504
+Capgemini America,2023-09,fold1,2023,12-step,12,Ridge,346.0,201.17
+Accenture,2023-09,fold1,2023,12-step,12,Ridge,256.0,81.931
+Compunnel Software,2023-09,fold1,2023,12-step,12,Ridge,151.0,115.305
+Tech Mahindra,2023-09,fold1,2023,12-step,12,Ridge,213.0,42.97
+Infosys,2023-10,fold2,2024,12-step,1,Ridge,1198.0,1283.234
+Cognizant,2023-10,fold2,2024,12-step,1,Ridge,624.0,727.883
+Tata Consultancy Services,2023-10,fold2,2024,12-step,1,Ridge,447.0,303.196
+Wipro,2023-10,fold2,2024,12-step,1,Ridge,387.0,464.045
+Mastech Digital,2023-10,fold2,2024,12-step,1,Ridge,570.0,261.364
+HCL America,2023-10,fold2,2024,12-step,1,Ridge,178.0,241.875
+Capgemini America,2023-10,fold2,2024,12-step,1,Ridge,284.0,171.521
+Accenture,2023-10,fold2,2024,12-step,1,Ridge,110.0,181.835
+Compunnel Software,2023-10,fold2,2024,12-step,1,Ridge,143.0,134.837
+Tech Mahindra,2023-10,fold2,2024,12-step,1,Ridge,83.0,81.612
+Infosys,2023-10,fold2,2024,1-step,1,Ridge,1198.0,1283.234
+Cognizant,2023-10,fold2,2024,1-step,1,Ridge,624.0,727.883
+Tata Consultancy Services,2023-10,fold2,2024,1-step,1,Ridge,447.0,303.196
+Wipro,2023-10,fold2,2024,1-step,1,Ridge,387.0,464.045
+Mastech Digital,2023-10,fold2,2024,1-step,1,Ridge,570.0,261.364
+HCL America,2023-10,fold2,2024,1-step,1,Ridge,178.0,241.875
+Capgemini America,2023-10,fold2,2024,1-step,1,Ridge,284.0,171.521
+Accenture,2023-10,fold2,2024,1-step,1,Ridge,110.0,181.835
+Compunnel Software,2023-10,fold2,2024,1-step,1,Ridge,143.0,134.837
+Tech Mahindra,2023-10,fold2,2024,1-step,1,Ridge,83.0,81.612
+Infosys,2023-11,fold2,2024,1-step,1,Ridge,1003.0,1433.057
+Cognizant,2023-11,fold2,2024,1-step,1,Ridge,502.0,567.752
+Tata Consultancy Services,2023-11,fold2,2024,1-step,1,Ridge,381.0,311.236
+Wipro,2023-11,fold2,2024,1-step,1,Ridge,423.0,453.781
+Mastech Digital,2023-11,fold2,2024,1-step,1,Ridge,222.0,338.939
+HCL America,2023-11,fold2,2024,1-step,1,Ridge,243.0,185.228
+Capgemini America,2023-11,fold2,2024,1-step,1,Ridge,163.0,179.126
+Accenture,2023-11,fold2,2024,1-step,1,Ridge,124.0,146.969
+Compunnel Software,2023-11,fold2,2024,1-step,1,Ridge,102.0,131.142
+Tech Mahindra,2023-11,fold2,2024,1-step,1,Ridge,49.0,61.982
+Infosys,2023-12,fold2,2024,1-step,1,Ridge,508.0,1702.078
+Cognizant,2023-12,fold2,2024,1-step,1,Ridge,376.0,511.267
+Tata Consultancy Services,2023-12,fold2,2024,1-step,1,Ridge,375.0,376.832
+Wipro,2023-12,fold2,2024,1-step,1,Ridge,215.0,555.763
+Mastech Digital,2023-12,fold2,2024,1-step,1,Ridge,144.0,243.758
+HCL America,2023-12,fold2,2024,1-step,1,Ridge,151.0,191.765
+Capgemini America,2023-12,fold2,2024,1-step,1,Ridge,152.0,171.869
+Accenture,2023-12,fold2,2024,1-step,1,Ridge,139.0,139.29
+Compunnel Software,2023-12,fold2,2024,1-step,1,Ridge,105.0,123.243
+Tech Mahindra,2023-12,fold2,2024,1-step,1,Ridge,43.0,53.915
+Infosys,2024-01,fold2,2024,1-step,1,Ridge,698.0,1674.307
+Cognizant,2024-01,fold2,2024,1-step,1,Ridge,409.0,513.118
+Tata Consultancy Services,2024-01,fold2,2024,1-step,1,Ridge,642.0,489.39
+Wipro,2024-01,fold2,2024,1-step,1,Ridge,191.0,573.373
+Mastech Digital,2024-01,fold2,2024,1-step,1,Ridge,144.0,218.519
+HCL America,2024-01,fold2,2024,1-step,1,Ridge,177.0,175.677
+Capgemini America,2024-01,fold2,2024,1-step,1,Ridge,114.0,182.399
+Accenture,2024-01,fold2,2024,1-step,1,Ridge,163.0,155.459
+Compunnel Software,2024-01,fold2,2024,1-step,1,Ridge,113.0,131.181
+Tech Mahindra,2024-01,fold2,2024,1-step,1,Ridge,55.0,50.556
+Infosys,2024-02,fold2,2024,1-step,1,Ridge,826.0,2402.869
+Cognizant,2024-02,fold2,2024,1-step,1,Ridge,532.0,591.052
+Tata Consultancy Services,2024-02,fold2,2024,1-step,1,Ridge,851.0,768.848
+Wipro,2024-02,fold2,2024,1-step,1,Ridge,332.0,628.251
+Mastech Digital,2024-02,fold2,2024,1-step,1,Ridge,186.0,193.019
+HCL America,2024-02,fold2,2024,1-step,1,Ridge,156.0,201.455
+Capgemini America,2024-02,fold2,2024,1-step,1,Ridge,202.0,180.171
+Accenture,2024-02,fold2,2024,1-step,1,Ridge,193.0,195.9
+Compunnel Software,2024-02,fold2,2024,1-step,1,Ridge,136.0,149.333
+Tech Mahindra,2024-02,fold2,2024,1-step,1,Ridge,57.0,63.662
+Infosys,2024-03,fold2,2024,1-step,1,Ridge,1224.0,2798.718
+Cognizant,2024-03,fold2,2024,1-step,1,Ridge,747.0,747.716
+Tata Consultancy Services,2024-03,fold2,2024,1-step,1,Ridge,1947.0,1124.938
+Wipro,2024-03,fold2,2024,1-step,1,Ridge,320.0,719.807
+Mastech Digital,2024-03,fold2,2024,1-step,1,Ridge,156.0,193.122
+HCL America,2024-03,fold2,2024,1-step,1,Ridge,210.0,220.957
+Capgemini America,2024-03,fold2,2024,1-step,1,Ridge,77.0,259.518
+Accenture,2024-03,fold2,2024,1-step,1,Ridge,164.0,239.1
+Compunnel Software,2024-03,fold2,2024,1-step,1,Ridge,134.0,167.974
+Tech Mahindra,2024-03,fold2,2024,1-step,1,Ridge,78.0,74.211
+Infosys,2024-04,fold2,2024,1-step,1,Ridge,3448.0,3151.869
+Cognizant,2024-04,fold2,2024,1-step,1,Ridge,1006.0,929.194
+Tata Consultancy Services,2024-04,fold2,2024,1-step,1,Ridge,560.0,1716.213
+Wipro,2024-04,fold2,2024,1-step,1,Ridge,1244.0,940.172
+Mastech Digital,2024-04,fold2,2024,1-step,1,Ridge,204.0,176.888
+HCL America,2024-04,fold2,2024,1-step,1,Ridge,166.0,269.256
+Capgemini America,2024-04,fold2,2024,1-step,1,Ridge,56.0,206.473
+Accenture,2024-04,fold2,2024,1-step,1,Ridge,896.0,260.132
+Compunnel Software,2024-04,fold2,2024,1-step,1,Ridge,136.0,165.671
+Tech Mahindra,2024-04,fold2,2024,1-step,1,Ridge,103.0,98.983
+Infosys,2024-05,fold2,2024,1-step,1,Ridge,3622.0,3361.848
+Cognizant,2024-05,fold2,2024,1-step,1,Ridge,2449.0,1196.715
+Tata Consultancy Services,2024-05,fold2,2024,1-step,1,Ridge,1997.0,1215.522
+Wipro,2024-05,fold2,2024,1-step,1,Ridge,640.0,1032.021
+Mastech Digital,2024-05,fold2,2024,1-step,1,Ridge,276.0,200.411
+HCL America,2024-05,fold2,2024,1-step,1,Ridge,1304.0,288.195
+Capgemini America,2024-05,fold2,2024,1-step,1,Ridge,278.0,163.603
+Accenture,2024-05,fold2,2024,1-step,1,Ridge,344.0,375.83
+Compunnel Software,2024-05,fold2,2024,1-step,1,Ridge,201.0,170.914
+Tech Mahindra,2024-05,fold2,2024,1-step,1,Ridge,405.0,142.858
+Infosys,2024-06,fold2,2024,1-step,1,Ridge,1249.0,2667.788
+Cognizant,2024-06,fold2,2024,1-step,1,Ridge,1631.0,1491.024
+Tata Consultancy Services,2024-06,fold2,2024,1-step,1,Ridge,1084.0,1325.9
+Wipro,2024-06,fold2,2024,1-step,1,Ridge,351.0,596.801
+Mastech Digital,2024-06,fold2,2024,1-step,1,Ridge,240.0,218.798
+HCL America,2024-06,fold2,2024,1-step,1,Ridge,225.0,502.242
+Capgemini America,2024-06,fold2,2024,1-step,1,Ridge,665.0,227.264
+Accenture,2024-06,fold2,2024,1-step,1,Ridge,242.0,314.011
+Compunnel Software,2024-06,fold2,2024,1-step,1,Ridge,136.0,171.008
+Tech Mahindra,2024-06,fold2,2024,1-step,1,Ridge,194.0,193.566
+Infosys,2024-07,fold2,2024,1-step,1,Ridge,488.0,1450.724
+Cognizant,2024-07,fold2,2024,1-step,1,Ridge,927.0,1305.329
+Tata Consultancy Services,2024-07,fold2,2024,1-step,1,Ridge,510.0,771.743
+Wipro,2024-07,fold2,2024,1-step,1,Ridge,359.0,395.006
+Mastech Digital,2024-07,fold2,2024,1-step,1,Ridge,318.0,213.823
+HCL America,2024-07,fold2,2024,1-step,1,Ridge,224.0,332.091
+Capgemini America,2024-07,fold2,2024,1-step,1,Ridge,147.0,241.456
+Accenture,2024-07,fold2,2024,1-step,1,Ridge,210.0,267.348
+Compunnel Software,2024-07,fold2,2024,1-step,1,Ridge,160.0,144.626
+Tech Mahindra,2024-07,fold2,2024,1-step,1,Ridge,75.0,159.831
+Infosys,2024-08,fold2,2024,1-step,1,Ridge,373.0,720.043
+Cognizant,2024-08,fold2,2024,1-step,1,Ridge,922.0,982.133
+Tata Consultancy Services,2024-08,fold2,2024,1-step,1,Ridge,454.0,487.727
+Wipro,2024-08,fold2,2024,1-step,1,Ridge,534.0,331.629
+Mastech Digital,2024-08,fold2,2024,1-step,1,Ridge,282.0,267.803
+HCL America,2024-08,fold2,2024,1-step,1,Ridge,285.0,309.856
+Capgemini America,2024-08,fold2,2024,1-step,1,Ridge,276.0,187.552
+Accenture,2024-08,fold2,2024,1-step,1,Ridge,314.0,220.604
+Compunnel Software,2024-08,fold2,2024,1-step,1,Ridge,145.0,140.881
+Tech Mahindra,2024-08,fold2,2024,1-step,1,Ridge,68.0,107.094
+Infosys,2024-09,fold2,2024,1-step,1,Ridge,745.0,452.866
+Cognizant,2024-09,fold2,2024,1-step,1,Ridge,773.0,774.812
+Tata Consultancy Services,2024-09,fold2,2024,1-step,1,Ridge,588.0,347.863
+Wipro,2024-09,fold2,2024,1-step,1,Ridge,295.0,355.613
+Mastech Digital,2024-09,fold2,2024,1-step,1,Ridge,240.0,249.055
+HCL America,2024-09,fold2,2024,1-step,1,Ridge,342.0,268.904
+Capgemini America,2024-09,fold2,2024,1-step,1,Ridge,255.0,198.051
+Accenture,2024-09,fold2,2024,1-step,1,Ridge,246.0,210.556
+Compunnel Software,2024-09,fold2,2024,1-step,1,Ridge,154.0,127.299
+Tech Mahindra,2024-09,fold2,2024,1-step,1,Ridge,99.0,90.084
+Infosys,2023-11,fold2,2024,12-step,2,Ridge,1003.0,1102.887
+Cognizant,2023-11,fold2,2024,12-step,2,Ridge,502.0,621.976
+Tata Consultancy Services,2023-11,fold2,2024,12-step,2,Ridge,381.0,237.144
+Wipro,2023-11,fold2,2024,12-step,2,Ridge,423.0,387.814
+Mastech Digital,2023-11,fold2,2024,12-step,2,Ridge,222.0,249.154
+HCL America,2023-11,fold2,2024,12-step,2,Ridge,243.0,182.041
+Capgemini America,2023-11,fold2,2024,12-step,2,Ridge,163.0,148.874
+Accenture,2023-11,fold2,2024,12-step,2,Ridge,124.0,174.302
+Compunnel Software,2023-11,fold2,2024,12-step,2,Ridge,102.0,130.356
+Tech Mahindra,2023-11,fold2,2024,12-step,2,Ridge,49.0,55.479
+Infosys,2023-12,fold2,2024,12-step,3,Ridge,508.0,2875.809
+Cognizant,2023-12,fold2,2024,12-step,3,Ridge,376.0,683.174
+Tata Consultancy Services,2023-12,fold2,2024,12-step,3,Ridge,375.0,355.244
+Wipro,2023-12,fold2,2024,12-step,3,Ridge,215.0,762.579
+Mastech Digital,2023-12,fold2,2024,12-step,3,Ridge,144.0,269.589
+HCL America,2023-12,fold2,2024,12-step,3,Ridge,151.0,185.334
+Capgemini America,2023-12,fold2,2024,12-step,3,Ridge,152.0,181.092
+Accenture,2023-12,fold2,2024,12-step,3,Ridge,139.0,205.727
+Compunnel Software,2023-12,fold2,2024,12-step,3,Ridge,105.0,145.411
+Tech Mahindra,2023-12,fold2,2024,12-step,3,Ridge,43.0,54.466
+Infosys,2024-01,fold2,2024,12-step,4,Ridge,698.0,5376.558
+Cognizant,2024-01,fold2,2024,12-step,4,Ridge,409.0,710.209
+Tata Consultancy Services,2024-01,fold2,2024,12-step,4,Ridge,642.0,542.665
+Wipro,2024-01,fold2,2024,12-step,4,Ridge,191.0,948.317
+Mastech Digital,2024-01,fold2,2024,12-step,4,Ridge,144.0,296.649
+HCL America,2024-01,fold2,2024,12-step,4,Ridge,177.0,194.686
+Capgemini America,2024-01,fold2,2024,12-step,4,Ridge,114.0,200.299
+Accenture,2024-01,fold2,2024,12-step,4,Ridge,163.0,227.769
+Compunnel Software,2024-01,fold2,2024,12-step,4,Ridge,113.0,157.913
+Tech Mahindra,2024-01,fold2,2024,12-step,4,Ridge,55.0,61.054
+Infosys,2024-02,fold2,2024,12-step,5,Ridge,826.0,5705.999
+Cognizant,2024-02,fold2,2024,12-step,5,Ridge,532.0,865.821
+Tata Consultancy Services,2024-02,fold2,2024,12-step,5,Ridge,851.0,793.209
+Wipro,2024-02,fold2,2024,12-step,5,Ridge,332.0,1309.563
+Mastech Digital,2024-02,fold2,2024,12-step,5,Ridge,186.0,302.169
+HCL America,2024-02,fold2,2024,12-step,5,Ridge,156.0,235.215
+Capgemini America,2024-02,fold2,2024,12-step,5,Ridge,202.0,225.419
+Accenture,2024-02,fold2,2024,12-step,5,Ridge,193.0,273.206
+Compunnel Software,2024-02,fold2,2024,12-step,5,Ridge,136.0,200.246
+Tech Mahindra,2024-02,fold2,2024,12-step,5,Ridge,57.0,80.029
+Infosys,2024-03,fold2,2024,12-step,6,Ridge,1224.0,6826.338
+Cognizant,2024-03,fold2,2024,12-step,6,Ridge,747.0,1074.455
+Tata Consultancy Services,2024-03,fold2,2024,12-step,6,Ridge,1947.0,1050.655
+Wipro,2024-03,fold2,2024,12-step,6,Ridge,320.0,1289.712
+Mastech Digital,2024-03,fold2,2024,12-step,6,Ridge,156.0,286.549
+HCL America,2024-03,fold2,2024,12-step,6,Ridge,210.0,303.188
+Capgemini America,2024-03,fold2,2024,12-step,6,Ridge,77.0,301.303
+Accenture,2024-03,fold2,2024,12-step,6,Ridge,164.0,308.643
+Compunnel Software,2024-03,fold2,2024,12-step,6,Ridge,134.0,219.095
+Tech Mahindra,2024-03,fold2,2024,12-step,6,Ridge,78.0,94.979
+Infosys,2024-04,fold2,2024,12-step,7,Ridge,3448.0,6494.704
+Cognizant,2024-04,fold2,2024,12-step,7,Ridge,1006.0,1183.932
+Tata Consultancy Services,2024-04,fold2,2024,12-step,7,Ridge,560.0,939.499
+Wipro,2024-04,fold2,2024,12-step,7,Ridge,1244.0,1892.091
+Mastech Digital,2024-04,fold2,2024,12-step,7,Ridge,204.0,229.434
+HCL America,2024-04,fold2,2024,12-step,7,Ridge,166.0,368.317
+Capgemini America,2024-04,fold2,2024,12-step,7,Ridge,56.0,342.56
+Accenture,2024-04,fold2,2024,12-step,7,Ridge,896.0,362.102
+Compunnel Software,2024-04,fold2,2024,12-step,7,Ridge,136.0,207.398
+Tech Mahindra,2024-04,fold2,2024,12-step,7,Ridge,103.0,121.015
+Infosys,2024-05,fold2,2024,12-step,8,Ridge,3622.0,6123.115
+Cognizant,2024-05,fold2,2024,12-step,8,Ridge,2449.0,1649.97
+Tata Consultancy Services,2024-05,fold2,2024,12-step,8,Ridge,1997.0,1015.093
+Wipro,2024-05,fold2,2024,12-step,8,Ridge,640.0,1508.546
+Mastech Digital,2024-05,fold2,2024,12-step,8,Ridge,276.0,249.83
+HCL America,2024-05,fold2,2024,12-step,8,Ridge,1304.0,487.932
+Capgemini America,2024-05,fold2,2024,12-step,8,Ridge,278.0,373.075
+Accenture,2024-05,fold2,2024,12-step,8,Ridge,344.0,345.782
+Compunnel Software,2024-05,fold2,2024,12-step,8,Ridge,201.0,228.597
+Tech Mahindra,2024-05,fold2,2024,12-step,8,Ridge,405.0,189.656
+Infosys,2024-06,fold2,2024,12-step,9,Ridge,1249.0,4536.777
+Cognizant,2024-06,fold2,2024,12-step,9,Ridge,1631.0,1337.902
+Tata Consultancy Services,2024-06,fold2,2024,12-step,9,Ridge,1084.0,934.582
+Wipro,2024-06,fold2,2024,12-step,9,Ridge,351.0,1053.46
+Mastech Digital,2024-06,fold2,2024,12-step,9,Ridge,240.0,248.432
+HCL America,2024-06,fold2,2024,12-step,9,Ridge,225.0,516.769
+Capgemini America,2024-06,fold2,2024,12-step,9,Ridge,665.0,464.992
+Accenture,2024-06,fold2,2024,12-step,9,Ridge,242.0,327.989
+Compunnel Software,2024-06,fold2,2024,12-step,9,Ridge,136.0,212.629
+Tech Mahindra,2024-06,fold2,2024,12-step,9,Ridge,194.0,157.019
+Infosys,2024-07,fold2,2024,12-step,10,Ridge,488.0,4299.351
+Cognizant,2024-07,fold2,2024,12-step,10,Ridge,927.0,1172.827
+Tata Consultancy Services,2024-07,fold2,2024,12-step,10,Ridge,510.0,813.819
+Wipro,2024-07,fold2,2024,12-step,10,Ridge,359.0,1193.27
+Mastech Digital,2024-07,fold2,2024,12-step,10,Ridge,318.0,254.235
+HCL America,2024-07,fold2,2024,12-step,10,Ridge,224.0,478.637
+Capgemini America,2024-07,fold2,2024,12-step,10,Ridge,147.0,307.128
+Accenture,2024-07,fold2,2024,12-step,10,Ridge,210.0,323.299
+Compunnel Software,2024-07,fold2,2024,12-step,10,Ridge,160.0,199.741
+Tech Mahindra,2024-07,fold2,2024,12-step,10,Ridge,75.0,126.188
+Infosys,2024-08,fold2,2024,12-step,11,Ridge,373.0,2911.125
+Cognizant,2024-08,fold2,2024,12-step,11,Ridge,922.0,1160.393
+Tata Consultancy Services,2024-08,fold2,2024,12-step,11,Ridge,454.0,744.821
+Wipro,2024-08,fold2,2024,12-step,11,Ridge,534.0,1025.849
+Mastech Digital,2024-08,fold2,2024,12-step,11,Ridge,282.0,284.147
+HCL America,2024-08,fold2,2024,12-step,11,Ridge,285.0,287.787
+Capgemini America,2024-08,fold2,2024,12-step,11,Ridge,276.0,303.157
+Accenture,2024-08,fold2,2024,12-step,11,Ridge,314.0,250.708
+Compunnel Software,2024-08,fold2,2024,12-step,11,Ridge,145.0,189.107
+Tech Mahindra,2024-08,fold2,2024,12-step,11,Ridge,68.0,123.525
+Infosys,2024-09,fold2,2024,12-step,12,Ridge,745.0,2733.087
+Cognizant,2024-09,fold2,2024,12-step,12,Ridge,773.0,1092.491
+Tata Consultancy Services,2024-09,fold2,2024,12-step,12,Ridge,588.0,566.023
+Wipro,2024-09,fold2,2024,12-step,12,Ridge,295.0,641.052
+Mastech Digital,2024-09,fold2,2024,12-step,12,Ridge,240.0,276.891
+HCL America,2024-09,fold2,2024,12-step,12,Ridge,342.0,249.382
+Capgemini America,2024-09,fold2,2024,12-step,12,Ridge,255.0,288.385
+Accenture,2024-09,fold2,2024,12-step,12,Ridge,246.0,221.383
+Compunnel Software,2024-09,fold2,2024,12-step,12,Ridge,154.0,173.156
+Tech Mahindra,2024-09,fold2,2024,12-step,12,Ridge,99.0,117.169
+Infosys,2024-10,fold3,2025,12-step,1,Ridge,520.0,463.507
+Cognizant,2024-10,fold3,2025,12-step,1,Ridge,858.0,525.064
+Tata Consultancy Services,2024-10,fold3,2025,12-step,1,Ridge,462.0,342.039
+Wipro,2024-10,fold3,2025,12-step,1,Ridge,271.0,229.265
+Mastech Digital,2024-10,fold3,2025,12-step,1,Ridge,342.0,248.935
+HCL America,2024-10,fold3,2025,12-step,1,Ridge,180.0,228.677
+Capgemini America,2024-10,fold3,2025,12-step,1,Ridge,237.0,175.315
+Accenture,2024-10,fold3,2025,12-step,1,Ridge,217.0,169.539
+Compunnel Software,2024-10,fold3,2025,12-step,1,Ridge,156.0,127.194
+Tech Mahindra,2024-10,fold3,2025,12-step,1,Ridge,110.0,63.937
+Infosys,2024-10,fold3,2025,1-step,1,Ridge,520.0,463.507
+Cognizant,2024-10,fold3,2025,1-step,1,Ridge,858.0,525.064
+Tata Consultancy Services,2024-10,fold3,2025,1-step,1,Ridge,462.0,342.039
+Wipro,2024-10,fold3,2025,1-step,1,Ridge,271.0,229.265
+Mastech Digital,2024-10,fold3,2025,1-step,1,Ridge,342.0,248.935
+HCL America,2024-10,fold3,2025,1-step,1,Ridge,180.0,228.677
+Capgemini America,2024-10,fold3,2025,1-step,1,Ridge,237.0,175.315
+Accenture,2024-10,fold3,2025,1-step,1,Ridge,217.0,169.539
+Compunnel Software,2024-10,fold3,2025,1-step,1,Ridge,156.0,127.194
+Tech Mahindra,2024-10,fold3,2025,1-step,1,Ridge,110.0,63.937
+Infosys,2024-11,fold3,2025,1-step,1,Ridge,335.0,519.474
+Cognizant,2024-11,fold3,2025,1-step,1,Ridge,570.0,494.489
+Tata Consultancy Services,2024-11,fold3,2025,1-step,1,Ridge,351.0,351.247
+Wipro,2024-11,fold3,2025,1-step,1,Ridge,200.0,244.151
+Mastech Digital,2024-11,fold3,2025,1-step,1,Ridge,234.0,211.09
+HCL America,2024-11,fold3,2025,1-step,1,Ridge,171.0,189.452
+Capgemini America,2024-11,fold3,2025,1-step,1,Ridge,133.0,158.673
+Accenture,2024-11,fold3,2025,1-step,1,Ridge,107.0,173.424
+Compunnel Software,2024-11,fold3,2025,1-step,1,Ridge,145.0,120.705
+Tech Mahindra,2024-11,fold3,2025,1-step,1,Ridge,61.0,60.167
+Infosys,2024-12,fold3,2025,1-step,1,Ridge,399.0,564.208
+Cognizant,2024-12,fold3,2025,1-step,1,Ridge,610.0,449.771
+Tata Consultancy Services,2024-12,fold3,2025,1-step,1,Ridge,415.0,397.447
+Wipro,2024-12,fold3,2025,1-step,1,Ridge,245.0,227.655
+Mastech Digital,2024-12,fold3,2025,1-step,1,Ridge,186.0,176.56
+HCL America,2024-12,fold3,2025,1-step,1,Ridge,117.0,162.002
+Capgemini America,2024-12,fold3,2025,1-step,1,Ridge,170.0,130.353
+Accenture,2024-12,fold3,2025,1-step,1,Ridge,165.0,147.603
+Compunnel Software,2024-12,fold3,2025,1-step,1,Ridge,134.0,125.916
+Tech Mahindra,2024-12,fold3,2025,1-step,1,Ridge,68.0,55.167
+Infosys,2025-01,fold3,2025,1-step,1,Ridge,258.0,761.4
+Cognizant,2025-01,fold3,2025,1-step,1,Ridge,691.0,523.554
+Tata Consultancy Services,2025-01,fold3,2025,1-step,1,Ridge,386.0,548.778
+Wipro,2025-01,fold3,2025,1-step,1,Ridge,265.0,291.162
+Mastech Digital,2025-01,fold3,2025,1-step,1,Ridge,156.0,164.71
+HCL America,2025-01,fold3,2025,1-step,1,Ridge,119.0,146.352
+Capgemini America,2025-01,fold3,2025,1-step,1,Ridge,132.0,135.451
+Accenture,2025-01,fold3,2025,1-step,1,Ridge,159.0,176.81
+Compunnel Software,2025-01,fold3,2025,1-step,1,Ridge,141.0,131.818
+Tech Mahindra,2025-01,fold3,2025,1-step,1,Ridge,59.0,63.61
+Infosys,2025-02,fold3,2025,1-step,1,Ridge,382.0,825.412
+Cognizant,2025-02,fold3,2025,1-step,1,Ridge,560.0,673.431
+Tata Consultancy Services,2025-02,fold3,2025,1-step,1,Ridge,444.0,695.093
+Wipro,2025-02,fold3,2025,1-step,1,Ridge,272.0,409.169
+Mastech Digital,2025-02,fold3,2025,1-step,1,Ridge,168.0,159.219
+HCL America,2025-02,fold3,2025,1-step,1,Ridge,153.0,154.335
+Capgemini America,2025-02,fold3,2025,1-step,1,Ridge,146.0,151.406
+Accenture,2025-02,fold3,2025,1-step,1,Ridge,183.0,200.825
+Compunnel Software,2025-02,fold3,2025,1-step,1,Ridge,211.0,146.375
+Tech Mahindra,2025-02,fold3,2025,1-step,1,Ridge,53.0,70.155
+Infosys,2025-03,fold3,2025,1-step,1,Ridge,697.0,1028.142
+Cognizant,2025-03,fold3,2025,1-step,1,Ridge,764.0,816.476
+Tata Consultancy Services,2025-03,fold3,2025,1-step,1,Ridge,493.0,933.291
+Wipro,2025-03,fold3,2025,1-step,1,Ridge,278.0,478.974
+Mastech Digital,2025-03,fold3,2025,1-step,1,Ridge,168.0,159.01
+HCL America,2025-03,fold3,2025,1-step,1,Ridge,165.0,191.444
+Capgemini America,2025-03,fold3,2025,1-step,1,Ridge,184.0,154.818
+Accenture,2025-03,fold3,2025,1-step,1,Ridge,179.0,236.036
+Compunnel Software,2025-03,fold3,2025,1-step,1,Ridge,192.0,174.603
+Tech Mahindra,2025-03,fold3,2025,1-step,1,Ridge,69.0,83.609
+Infosys,2025-04,fold3,2025,1-step,1,Ridge,774.0,1298.858
+Cognizant,2025-04,fold3,2025,1-step,1,Ridge,1193.0,1033.863
+Tata Consultancy Services,2025-04,fold3,2025,1-step,1,Ridge,712.0,775.838
+Wipro,2025-04,fold3,2025,1-step,1,Ridge,985.0,601.388
+Mastech Digital,2025-04,fold3,2025,1-step,1,Ridge,210.0,172.589
+HCL America,2025-04,fold3,2025,1-step,1,Ridge,176.0,217.802
+Capgemini America,2025-04,fold3,2025,1-step,1,Ridge,191.0,174.759
+Accenture,2025-04,fold3,2025,1-step,1,Ridge,441.0,306.074
+Compunnel Software,2025-04,fold3,2025,1-step,1,Ridge,218.0,184.517
+Tech Mahindra,2025-04,fold3,2025,1-step,1,Ridge,86.0,101.848
+Infosys,2025-05,fold3,2025,1-step,1,Ridge,1381.0,1174.504
+Cognizant,2025-05,fold3,2025,1-step,1,Ridge,1692.0,1375.314
+Tata Consultancy Services,2025-05,fold3,2025,1-step,1,Ridge,2440.0,949.416
+Wipro,2025-05,fold3,2025,1-step,1,Ridge,1177.0,672.446
+Mastech Digital,2025-05,fold3,2025,1-step,1,Ridge,282.0,203.033
+HCL America,2025-05,fold3,2025,1-step,1,Ridge,438.0,331.913
+Capgemini America,2025-05,fold3,2025,1-step,1,Ridge,348.0,244.632
+Accenture,2025-05,fold3,2025,1-step,1,Ridge,413.0,326.311
+Compunnel Software,2025-05,fold3,2025,1-step,1,Ridge,225.0,210.256
+Tech Mahindra,2025-05,fold3,2025,1-step,1,Ridge,90.0,141.563
+Infosys,2025-06,fold3,2025,1-step,1,Ridge,4414.0,907.127
+Cognizant,2025-06,fold3,2025,1-step,1,Ridge,1667.0,1432.649
+Tata Consultancy Services,2025-06,fold3,2025,1-step,1,Ridge,1070.0,1031.343
+Wipro,2025-06,fold3,2025,1-step,1,Ridge,408.0,610.546
+Mastech Digital,2025-06,fold3,2025,1-step,1,Ridge,216.0,223.059
+HCL America,2025-06,fold3,2025,1-step,1,Ridge,576.0,306.062
+Capgemini America,2025-06,fold3,2025,1-step,1,Ridge,415.0,329.013
+Accenture,2025-06,fold3,2025,1-step,1,Ridge,289.0,307.843
+Compunnel Software,2025-06,fold3,2025,1-step,1,Ridge,196.0,189.673
+Tech Mahindra,2025-06,fold3,2025,1-step,1,Ridge,337.0,117.148
+Infosys,2025-07,fold3,2025,1-step,1,Ridge,866.0,927.934
+Cognizant,2025-07,fold3,2025,1-step,1,Ridge,961.0,1249.539
+Tata Consultancy Services,2025-07,fold3,2025,1-step,1,Ridge,593.0,691.569
+Wipro,2025-07,fold3,2025,1-step,1,Ridge,400.0,407.692
+Mastech Digital,2025-07,fold3,2025,1-step,1,Ridge,204.0,225.261
+HCL America,2025-07,fold3,2025,1-step,1,Ridge,180.0,361.854
+Capgemini America,2025-07,fold3,2025,1-step,1,Ridge,169.0,271.239
+Accenture,2025-07,fold3,2025,1-step,1,Ridge,218.0,263.781
+Compunnel Software,2025-07,fold3,2025,1-step,1,Ridge,198.0,178.187
+Tech Mahindra,2025-07,fold3,2025,1-step,1,Ridge,78.0,133.107
+Infosys,2025-08,fold3,2025,1-step,1,Ridge,1198.0,548.369
+Cognizant,2025-08,fold3,2025,1-step,1,Ridge,792.0,896.263
+Tata Consultancy Services,2025-08,fold3,2025,1-step,1,Ridge,347.0,467.868
+Wipro,2025-08,fold3,2025,1-step,1,Ridge,433.0,309.551
+Mastech Digital,2025-08,fold3,2025,1-step,1,Ridge,102.0,207.381
+HCL America,2025-08,fold3,2025,1-step,1,Ridge,203.0,269.991
+Capgemini America,2025-08,fold3,2025,1-step,1,Ridge,185.0,217.873
+Accenture,2025-08,fold3,2025,1-step,1,Ridge,154.0,213.23
+Compunnel Software,2025-08,fold3,2025,1-step,1,Ridge,206.0,163.968
+Tech Mahindra,2025-08,fold3,2025,1-step,1,Ridge,70.0,84.497
+Infosys,2025-09,fold3,2025,1-step,1,Ridge,2973.0,583.396
+Cognizant,2025-09,fold3,2025,1-step,1,Ridge,675.0,639.683
+Tata Consultancy Services,2025-09,fold3,2025,1-step,1,Ridge,355.0,310.097
+Wipro,2025-09,fold3,2025,1-step,1,Ridge,319.0,233.332
+Mastech Digital,2025-09,fold3,2025,1-step,1,Ridge,132.0,146.943
+HCL America,2025-09,fold3,2025,1-step,1,Ridge,200.0,222.566
+Capgemini America,2025-09,fold3,2025,1-step,1,Ridge,209.0,175.384
+Accenture,2025-09,fold3,2025,1-step,1,Ridge,171.0,156.447
+Compunnel Software,2025-09,fold3,2025,1-step,1,Ridge,234.0,160.444
+Tech Mahindra,2025-09,fold3,2025,1-step,1,Ridge,69.0,71.081
+Infosys,2024-11,fold3,2025,12-step,2,Ridge,335.0,396.065
+Cognizant,2024-11,fold3,2025,12-step,2,Ridge,570.0,427.15
+Tata Consultancy Services,2024-11,fold3,2025,12-step,2,Ridge,351.0,303.523
+Wipro,2024-11,fold3,2025,12-step,2,Ridge,200.0,208.233
+Mastech Digital,2024-11,fold3,2025,12-step,2,Ridge,234.0,188.886
+HCL America,2024-11,fold3,2025,12-step,2,Ridge,171.0,185.971
+Capgemini America,2024-11,fold3,2025,12-step,2,Ridge,133.0,136.89
+Accenture,2024-11,fold3,2025,12-step,2,Ridge,107.0,157.25
+Compunnel Software,2024-11,fold3,2025,12-step,2,Ridge,145.0,111.644
+Tech Mahindra,2024-11,fold3,2025,12-step,2,Ridge,61.0,47.487
+Infosys,2024-12,fold3,2025,12-step,3,Ridge,399.0,683.354
+Cognizant,2024-12,fold3,2025,12-step,3,Ridge,610.0,441.628
+Tata Consultancy Services,2024-12,fold3,2025,12-step,3,Ridge,415.0,427.358
+Wipro,2024-12,fold3,2025,12-step,3,Ridge,245.0,300.213
+Mastech Digital,2024-12,fold3,2025,12-step,3,Ridge,186.0,182.07
+HCL America,2024-12,fold3,2025,12-step,3,Ridge,117.0,176.613
+Capgemini America,2024-12,fold3,2025,12-step,3,Ridge,170.0,152.506
+Accenture,2024-12,fold3,2025,12-step,3,Ridge,165.0,185.044
+Compunnel Software,2024-12,fold3,2025,12-step,3,Ridge,134.0,121.266
+Tech Mahindra,2024-12,fold3,2025,12-step,3,Ridge,68.0,43.487
+Infosys,2025-01,fold3,2025,12-step,4,Ridge,258.0,992.762
+Cognizant,2025-01,fold3,2025,12-step,4,Ridge,691.0,469.029
+Tata Consultancy Services,2025-01,fold3,2025,12-step,4,Ridge,386.0,661.801
+Wipro,2025-01,fold3,2025,12-step,4,Ridge,265.0,323.827
+Mastech Digital,2025-01,fold3,2025,12-step,4,Ridge,156.0,174.653
+HCL America,2025-01,fold3,2025,12-step,4,Ridge,119.0,189.731
+Capgemini America,2025-01,fold3,2025,12-step,4,Ridge,132.0,145.172
+Accenture,2025-01,fold3,2025,12-step,4,Ridge,159.0,207.077
+Compunnel Software,2025-01,fold3,2025,12-step,4,Ridge,141.0,131.722
+Tech Mahindra,2025-01,fold3,2025,12-step,4,Ridge,59.0,52.094
+Infosys,2025-02,fold3,2025,12-step,5,Ridge,382.0,1121.898
+Cognizant,2025-02,fold3,2025,12-step,5,Ridge,560.0,601.238
+Tata Consultancy Services,2025-02,fold3,2025,12-step,5,Ridge,444.0,932.33
+Wipro,2025-02,fold3,2025,12-step,5,Ridge,272.0,444.305
+Mastech Digital,2025-02,fold3,2025,12-step,5,Ridge,168.0,186.755
+HCL America,2025-02,fold3,2025,12-step,5,Ridge,153.0,211.66
+Capgemini America,2025-02,fold3,2025,12-step,5,Ridge,146.0,174.115
+Accenture,2025-02,fold3,2025,12-step,5,Ridge,183.0,258.019
+Compunnel Software,2025-02,fold3,2025,12-step,5,Ridge,211.0,152.729
+Tech Mahindra,2025-02,fold3,2025,12-step,5,Ridge,53.0,64.516
+Infosys,2025-03,fold3,2025,12-step,6,Ridge,697.0,1328.014
+Cognizant,2025-03,fold3,2025,12-step,6,Ridge,764.0,809.965
+Tata Consultancy Services,2025-03,fold3,2025,12-step,6,Ridge,493.0,1399.627
+Wipro,2025-03,fold3,2025,12-step,6,Ridge,278.0,445.415
+Mastech Digital,2025-03,fold3,2025,12-step,6,Ridge,168.0,180.394
+HCL America,2025-03,fold3,2025,12-step,6,Ridge,165.0,278.037
+Capgemini America,2025-03,fold3,2025,12-step,6,Ridge,184.0,155.185
+Accenture,2025-03,fold3,2025,12-step,6,Ridge,179.0,288.29
+Compunnel Software,2025-03,fold3,2025,12-step,6,Ridge,192.0,163.087
+Tech Mahindra,2025-03,fold3,2025,12-step,6,Ridge,69.0,85.873
+Infosys,2025-04,fold3,2025,12-step,7,Ridge,774.0,1842.202
+Cognizant,2025-04,fold3,2025,12-step,7,Ridge,1193.0,1070.961
+Tata Consultancy Services,2025-04,fold3,2025,12-step,7,Ridge,712.0,950.839
+Wipro,2025-04,fold3,2025,12-step,7,Ridge,985.0,738.142
+Mastech Digital,2025-04,fold3,2025,12-step,7,Ridge,210.0,200.109
+HCL America,2025-04,fold3,2025,12-step,7,Ridge,176.0,320.459
+Capgemini America,2025-04,fold3,2025,12-step,7,Ridge,191.0,163.218
+Accenture,2025-04,fold3,2025,12-step,7,Ridge,441.0,491.851
+Compunnel Software,2025-04,fold3,2025,12-step,7,Ridge,218.0,169.488
+Tech Mahindra,2025-04,fold3,2025,12-step,7,Ridge,86.0,112.656
+Infosys,2025-05,fold3,2025,12-step,8,Ridge,1381.0,1821.622
+Cognizant,2025-05,fold3,2025,12-step,8,Ridge,1692.0,1628.551
+Tata Consultancy Services,2025-05,fold3,2025,12-step,8,Ridge,2440.0,1348.637
+Wipro,2025-05,fold3,2025,12-step,8,Ridge,1177.0,603.589
+Mastech Digital,2025-05,fold3,2025,12-step,8,Ridge,282.0,239.803
+HCL America,2025-05,fold3,2025,12-step,8,Ridge,438.0,693.6
+Capgemini America,2025-05,fold3,2025,12-step,8,Ridge,348.0,286.153
+Accenture,2025-05,fold3,2025,12-step,8,Ridge,413.0,400.829
+Compunnel Software,2025-05,fold3,2025,12-step,8,Ridge,225.0,201.404
+Tech Mahindra,2025-05,fold3,2025,12-step,8,Ridge,90.0,199.242
+Infosys,2025-06,fold3,2025,12-step,9,Ridge,4414.0,1210.51
+Cognizant,2025-06,fold3,2025,12-step,9,Ridge,1667.0,1558.801
+Tata Consultancy Services,2025-06,fold3,2025,12-step,9,Ridge,1070.0,1083.6
+Wipro,2025-06,fold3,2025,12-step,9,Ridge,408.0,506.143
+Mastech Digital,2025-06,fold3,2025,12-step,9,Ridge,216.0,266.287
+HCL America,2025-06,fold3,2025,12-step,9,Ridge,576.0,475.636
+Capgemini America,2025-06,fold3,2025,12-step,9,Ridge,415.0,424.328
+Accenture,2025-06,fold3,2025,12-step,9,Ridge,289.0,398.789
+Compunnel Software,2025-06,fold3,2025,12-step,9,Ridge,196.0,194.69
+Tech Mahindra,2025-06,fold3,2025,12-step,9,Ridge,337.0,176.313
+Infosys,2025-07,fold3,2025,12-step,10,Ridge,866.0,874.769
+Cognizant,2025-07,fold3,2025,12-step,10,Ridge,961.0,1266.802
+Tata Consultancy Services,2025-07,fold3,2025,12-step,10,Ridge,593.0,791.756
+Wipro,2025-07,fold3,2025,12-step,10,Ridge,400.0,547.196
+Mastech Digital,2025-07,fold3,2025,12-step,10,Ridge,204.0,297.32
+HCL America,2025-07,fold3,2025,12-step,10,Ridge,180.0,470.551
+Capgemini America,2025-07,fold3,2025,12-step,10,Ridge,169.0,295.716
+Accenture,2025-07,fold3,2025,12-step,10,Ridge,218.0,382.971
+Compunnel Software,2025-07,fold3,2025,12-step,10,Ridge,198.0,203.307
+Tech Mahindra,2025-07,fold3,2025,12-step,10,Ridge,78.0,135.996
+Infosys,2025-08,fold3,2025,12-step,11,Ridge,1198.0,831.807
+Cognizant,2025-08,fold3,2025,12-step,11,Ridge,792.0,1193.918
+Tata Consultancy Services,2025-08,fold3,2025,12-step,11,Ridge,347.0,755.741
+Wipro,2025-08,fold3,2025,12-step,11,Ridge,433.0,602.477
+Mastech Digital,2025-08,fold3,2025,12-step,11,Ridge,102.0,312.205
+HCL America,2025-08,fold3,2025,12-step,11,Ridge,203.0,381.843
+Capgemini America,2025-08,fold3,2025,12-step,11,Ridge,185.0,355.998
+Accenture,2025-08,fold3,2025,12-step,11,Ridge,154.0,382.3
+Compunnel Software,2025-08,fold3,2025,12-step,11,Ridge,206.0,203.117
+Tech Mahindra,2025-08,fold3,2025,12-step,11,Ridge,70.0,124.377
+Infosys,2025-09,fold3,2025,12-step,12,Ridge,2973.0,803.988
+Cognizant,2025-09,fold3,2025,12-step,12,Ridge,675.0,997.686
+Tata Consultancy Services,2025-09,fold3,2025,12-step,12,Ridge,355.0,715.234
+Wipro,2025-09,fold3,2025,12-step,12,Ridge,319.0,466.717
+Mastech Digital,2025-09,fold3,2025,12-step,12,Ridge,132.0,294.714
+HCL America,2025-09,fold3,2025,12-step,12,Ridge,200.0,359.946
+Capgemini America,2025-09,fold3,2025,12-step,12,Ridge,209.0,342.645
+Accenture,2025-09,fold3,2025,12-step,12,Ridge,171.0,320.055
+Compunnel Software,2025-09,fold3,2025,12-step,12,Ridge,234.0,195.586
+Tech Mahindra,2025-09,fold3,2025,12-step,12,Ridge,69.0,108.56
