@@ -25,7 +25,8 @@ CALL_COLOR = {"Rising": BLUE, "Stable": NEUTRAL, "Uncertain": YELLOW, "Declining
 CALL_TINT = {"Rising": "#e3effc", "Stable": "#f1f2f4", "Uncertain": "#fdf1d6", "Declining": "#fde6e6"}
 FONT = "Inter, -apple-system, 'Segoe UI', Roboto, sans-serif"
 
-PAGES = ["Overview", "Company forecast", "Stack calls (Target B)", "Client risk (churn proxy)", "How to read this"]
+PAGES = ["Overview", "Company forecast", "Month, quarter or year?", "Stack calls (Target B)", "Client risk (churn proxy)", "How to read this"]
+MODEL_COLOR = {"Average of 4 (wide-pool Ridge)": BLUE, "Average of Ridge, GBM, ETS, SARIMA": ORANGE, "Ridge": YELLOW, "Naive": NEUTRAL}
 GAP = pd.DataFrame({"start": [pd.Timestamp("2025-10-01")], "end": [pd.Timestamp("2026-06-30")],
                     "mid": [pd.Timestamp("2026-02-15")], "label": ["No data\nOct–Jun"]})
 
@@ -249,6 +250,53 @@ def page_company(d):
     footer()
 
 
+def page_horizon(d):
+    header("Planning level · same forecasts, read at three levels", "Month, quarter or year?",
+           "Forecasting each month is noisy. Adding the same monthly forecasts into quarters and years cancels part of that noise, "
+           "so the error falls. Pick a company and the models to compare.")
+    c1, c2 = st.columns([2, 3])
+    with c1:
+        scope = st.selectbox("Show errors for", ["All ten companies"] + D.companies(d))
+    with c2:
+        models = st.multiselect("Models to compare", D.HORIZON_MODELS, default=[D.ADOPTED, "Naive"])
+    if not models:
+        st.info("Pick at least one model.")
+        footer()
+        return
+    company = None if scope.startswith("All") else scope
+    e = D.horizon_errors(d, company)
+    e = e[e.model.isin(models)]
+    main_model = models[0]
+    em = e[e.model == main_model].set_index("level").error
+    cols = st.columns(len(em))
+    for col, (lvl, val) in zip(cols, em.items()):
+        col.metric(str(lvl), f"{val:.1f}%", None if lvl == D.LEVELS[0] else f"{val - em[D.LEVELS[0]]:+.1f} points vs month", delta_color="inverse")
+    falls = em[D.LEVELS[2]] < em[D.LEVELS[0]]
+    title = (f"{scope}: {main_model} error falls from {em[D.LEVELS[0]]:.0f}% by month to {em[D.LEVELS[1]]:.0f}% by quarter and {em[D.LEVELS[2]]:.0f}% by year"
+             if falls else f"{scope}: {main_model} error does not fall at the yearly level ({em[D.LEVELS[0]]:.0f}% by month, {em[D.LEVELS[2]]:.0f}% by year)")
+    chart_title(title, "Error of the 12-month plan made each September, test years FY2023 to FY2025 (lower is better). Quarter and year are sums of the same monthly forecasts.")
+    ch = e.assign(level=e.level.astype(str), label=e.error.round(1).astype(str) + "%")
+    order = [lv for lv in D.LEVELS if lv in set(ch.level)]
+    base = alt.Chart(ch).encode(x=alt.X("level:N", sort=order, title=None, axis=alt.Axis(labelAngle=0, labelLimit=170)),
+                                xOffset=alt.XOffset("model:N", sort=models),
+                                y=alt.Y("error:Q", title="Error (sMAPE %)"),
+                                color=alt.Color("model:N", scale=alt.Scale(domain=models, range=[MODEL_COLOR[m] for m in models]), title=None),
+                                tooltip=[alt.Tooltip("model:N", title="Model"), alt.Tooltip("level:N", title="Level"), alt.Tooltip("error:Q", title="Error %", format=".1f")])
+    chart = base.mark_bar() + base.mark_text(dy=-6, fontSize=11, color=TEXT).encode(text="label:N")
+    show_chart(style(chart, 340))
+    tab = ch.pivot(index="model", columns="level", values="error").reindex(models)[order].reset_index().rename(columns={"model": "Model"})
+    show_table(tab.style.format({c: "{:.1f}%" for c in order}))
+    st.markdown("""
+**What this means.** One month of one company is hard to call, because H-1B filings arrive in bursts. A quarter or a year smooths those bursts,
+so the same model looks better. Use monthly numbers as a rough guide only, and use quarterly or yearly numbers for planning.
+
+**Limits.** Quarter and year are the monthly forecasts added together; a model trained directly on quarters or years was not tested.
+Yearly results rest on only three test years (the yearly total for the ten companies was 22% off in FY2025 for Ridge), so treat them as indicative.
+Even at the yearly level the error stays well above 5%.
+""")
+    footer()
+
+
 def page_stacks(d):
     header("Target B · field demand", "Stack calls",
            "Each IT stack is called <b>Rising</b>, <b>Stable</b> or <b>Declining</b> by comparing the forecast of the next 12 months "
@@ -388,10 +436,13 @@ Company selection and tuning use training years only.
 **Models.** Naive baselines, Ridge, Lasso, Gradient Boosting, ETS, SARIMA and an average of four. Parent-company revenue was tested and did not help.
 
 **Accuracy optimization (Phase 9).** Wider training pools and extra features were tested on the same folds. The one change that held up is training the Ridge member of the average on the top 3,000 employers instead of the ten consultancies: **Average of 4 (wide-pool Ridge)**. It lowers next-month error by about 0.6 points and the monthly error of the 12-month plan by about 2 points. Ridge alone did not improve.
+
+**Planning level.** The page "Month, quarter or year?" reads the same 12-month plan at three levels. The error falls from about 32% by month to about 27% by quarter and about 19% by year (each company), and about 16% for the yearly total of the ten companies.
 """)
     with t3:
         st.markdown("""
 - Three test years and 27 Target B labels: indicative only.
+- Quarter and year errors come from adding up monthly forecasts; a model trained directly on quarters or years was not tested.
 - 2026 is a policy-shift quarter; normal-year models over-forecast it, and their 80% ranges are too narrow. The 2026 forecasts shown are still the Phase 5 Ridge ones; the Phase 9 model is scored on the three test years.
 - Stack and level come from keyword rules; most positions have generic titles.
 - Churn is a proxy; name changes count as churn.
@@ -424,7 +475,7 @@ def main():
     st.sidebar.caption("**Coverage** Oct 2019 – Sep 2025, plus Jul – Sep 2026\n\n"
                        "**Test years** FY2023 – FY2025 (walk-forward)\n\n"
                        "Reads saved results from `results/`; nothing is re-trained.")
-    {"Overview": page_overview, "Company forecast": page_company, "Stack calls (Target B)": page_stacks,
+    {"Overview": page_overview, "Company forecast": page_company, "Month, quarter or year?": page_horizon, "Stack calls (Target B)": page_stacks,
      "Client risk (churn proxy)": page_clients, "How to read this": page_help}[page](d)
 
 

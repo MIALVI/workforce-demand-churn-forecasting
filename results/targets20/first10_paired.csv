@@ -1,0 +1,5 @@
+model,task,vs_phase3_delta_sMAPE,vs_phase3_ci_low,vs_phase3_ci_high,vs_phase3_folds_better,vs_adopted_delta_sMAPE,vs_adopted_ci_low,vs_adopted_ci_high,vs_adopted_folds_better
+Ridge,1-step,-0.88,-1.91,0.208,3,,,,
+Ridge,12-step,-2.283,-3.955,-0.599,3,,,,
+"Average of Ridge, GBM, ETS, SARIMA",1-step,-0.149,-0.844,0.511,2,0.465,-0.047,0.987,0.0
+"Average of Ridge, GBM, ETS, SARIMA",12-step,-1.056,-1.654,-0.489,3,0.911,-0.007,1.807,0.0

@@ -19,6 +19,7 @@ Owner: SQA. Keep it current: when a test is added, changed or removed, update se
 | Revenue features (Phase 7) | `tests/test_revenue.py` | Yes |
 | Accuracy optimization (Phase 9) | `tests/test_optimize.py` | Yes |
 | Longer history (Phase 9b) | `tests/test_history.py` | Yes |
+| 20 target companies (Phase 9c) | `tests/test_targets20.py` | Yes |
 | Dashboard (Phase 8) | `tests/test_dashboard.py` + manual checklist (section 6) | Partly |
 | Notebooks (`notebooks/*.ipynb`) | Nobody | **No** (see section 8) |
 
@@ -34,7 +35,7 @@ Out of scope: the accuracy of the DOL source data itself, and the results of the
 ```bash
 python -m pytest tests -q
 ```
-Expected result: `60 passed, 1 xfailed` (the xfail is explained in section 5). Some statsmodels `ConvergenceWarning` / `EstimationWarning` lines are normal; they are warnings, not failures.
+Expected result: `69 passed, 1 xfailed` (the xfail is explained in section 5). Some statsmodels `ConvergenceWarning` / `EstimationWarning` lines are normal; they are warnings, not failures.
 
 One file only, or one test:
 ```bash
@@ -53,7 +54,7 @@ Expected: every line `PASS`, last line `ALL PASS`. The expected values are hand-
 **Order matters when results are rebuilt.** Tests in Phases 5, 6 and 8 read saved files. After changing a model, re-run in this order before testing:
 `python -m src.panels` → `python -m src.run_models` → notebook 03 → `python -m src.run_stress` → notebook 04 → `python -m src.run_phase6`.
 
-## 3. Test inventory (61 tests)
+## 3. Test inventory (70 tests)
 
 ### `tests/test_panels.py` (Phase 1, 9 tests)
 | Test | Checks |
@@ -128,6 +129,15 @@ Expected: every line `PASS`, last line `ALL PASS`. The expected values are hand-
 | `test_ensemble_is_the_log_mean_of_its_four_members` | "Average of 4" equals the log-space mean of Ridge, GBM, ETS, SARIMA |
 | `test_adopted_outputs_are_complete` | Adopted forecasts cover every company, month and fold, and beat the Phase 3 average on next-month and monthly planning sMAPE |
 
+### `tests/test_targets20.py` (Phase 9c, 5 tests)
+| Test | Checks |
+|---|---|
+| `test_twenty_distinct_companies_and_first_ten_series_are_unchanged` | 20 different companies; the first ten series equal the Phase 3 input; 72 months, no negatives |
+| `test_no_client_key_belongs_to_two_companies` | No employer name is counted for two companies |
+| `test_extra_companies_were_active_in_the_training_years` | Each extra company has 1,000+ positions in FY2020-FY2022 (selection uses training years only) |
+| `test_pooled_twelve_step_forecasts_ignore_test_year_data_for_20_companies` | Perturbing test-year data leaves the 20-company 12-step forecasts unchanged |
+| `test_saved_forecasts_are_complete_and_the_average_has_four_members` | 20 companies x 36 months for each task; every forecast has all four average members |
+
 ### `tests/test_history.py` (Phase 9b, 7 tests)
 | Test | Checks |
 |---|---|
@@ -139,13 +149,16 @@ Expected: every line `PASS`, last line `ALL PASS`. The expected values are hand-
 | `test_twelve_step_forecasts_ignore_test_year_data_with_long_history` | Perturbing test-year data leaves 12-step forecasts unchanged, and does change next-month forecasts (mutation-checked) |
 | `test_saved_comparison_reproduces_phase_3_for_start_fy2020` | Saved comparison shows zero difference for the FY2020 start |
 
-### `tests/test_dashboard.py` (Phase 8, 9 tests)
+### `tests/test_dashboard.py` (Phases 8-9, 13 tests)
 | Test | Checks |
 |---|---|
 | `test_headline_matches_saved_results` | Overview numbers equal the saved results (12,894 / 5,730 / 52,250); the best next-month model is the adopted Phase 9 model (sMAPE 28 to 29.5) |
 | `test_every_company_has_history_forecasts_and_a_scenario` | Each company: 72 + 3 months of history, 36 next-month forecasts for each model (including the adopted one), 12 yearly rows (3 years x 4 models) and 3 stress forecasts |
 | `test_calls_cover_nine_stacks_with_valid_labels` | 9 stack calls with valid labels; exposure shares add to 1 |
-| `test_each_page_runs_without_error` (x5) | Every page opens without an exception |
+| `test_each_page_runs_without_error` (x6) | Every page opens without an exception |
+| `test_horizon_errors_match_the_saved_adopted_summary_and_fall_with_the_level` | Month / quarter / year errors equal the saved adopted summary, and fall from month to quarter to year |
+| `test_horizon_errors_work_for_every_company` | Every company has the three levels for every model, no missing values |
+| `test_horizon_page_works_for_every_company_and_model_choice` | The "Month, quarter or year?" page renders for every company, all models and no model chosen |
 | `test_company_page_works_for_every_company_and_model` | Every company and every model option renders |
 
 ## 4. Traceability: project rule → test
@@ -184,6 +197,7 @@ Java combiner synthetic test (section 2): on 2026-12-06, in a Linux VM with Java
 Automated tests prove the pages load; they cannot judge how the pages look. Run `streamlit run dashboard/app.py` from the project root and tick each line before a release or demo.
 
 - [ ] Every page in the sidebar opens with no red error box
+- [ ] Month, quarter or year?: pick a company and 1 to 4 models; bars, labels and the table agree; the title matches the numbers
 - [ ] Overview: four KPI cards show numbers; both charts render; the four finding cards read correctly
 - [ ] Company forecast: try at least 3 companies, each of the 3 models, and both time ranges
 - [ ] Hovering a month shows one tooltip with actual, forecast and (for 2026) the 80% range
@@ -200,7 +214,7 @@ Add one line per run that matters (before a merge, a demo or the submission).
 | Date | Branch / commit | Environment | Result | By |
 |---|---|---|---|---|
 | 2026-12-03 | `umair` / `5a990c5` | Python 3.13, pandas 3.1.2, Streamlit 1.68.0, Altair 6.3.0 | 43 passed, 1 xfailed, 9 warnings (statsmodels convergence), 2 m 42 s | UmairKhan9 |
-| 2026-12-06 | `main` / `14c6d50` + Phase 9 and 9b changes | Linux VM, Python 3.10, pandas 2.3.3 (run in three groups) | 60 passed, 1 xfailed | MIALVI |
+| 2026-12-06 | `main` / `14c6d50` + Phase 9 to 9d changes | Linux VM, Python 3.10, pandas 2.3.3 (run in groups) | 69 passed, 1 xfailed | MIALVI |
 
 ## 8. Known gaps (not tested yet)
 

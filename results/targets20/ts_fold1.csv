@@ -1,0 +1,1201 @@
+Company,Month,fold,test_fy,task,horizon,model,y,yhat
+Deloitte,2022-10,fold1,2023,1-step,1,Naive,529.0,553.0
+Deloitte,2022-10,fold1,2023,1-step,1,Seasonal naive,529.0,616.0
+Deloitte,2022-10,fold1,2023,1-step,1,3-month average,529.0,692.333
+Deloitte,2022-10,fold1,2023,12-step,1,Naive,529.0,553.0
+Deloitte,2022-10,fold1,2023,12-step,1,Seasonal naive,529.0,616.0
+Deloitte,2022-10,fold1,2023,12-step,1,3-month average,529.0,692.333
+Deloitte,2022-11,fold1,2023,1-step,1,Naive,582.0,529.0
+Deloitte,2022-11,fold1,2023,1-step,1,Seasonal naive,582.0,644.0
+Deloitte,2022-11,fold1,2023,1-step,1,3-month average,582.0,644.333
+Deloitte,2022-11,fold1,2023,12-step,2,Naive,582.0,553.0
+Deloitte,2022-11,fold1,2023,12-step,2,Seasonal naive,582.0,644.0
+Deloitte,2022-11,fold1,2023,12-step,2,3-month average,582.0,692.333
+Deloitte,2022-12,fold1,2023,1-step,1,Naive,486.0,582.0
+Deloitte,2022-12,fold1,2023,1-step,1,Seasonal naive,486.0,802.0
+Deloitte,2022-12,fold1,2023,1-step,1,3-month average,486.0,554.667
+Deloitte,2022-12,fold1,2023,12-step,3,Naive,486.0,553.0
+Deloitte,2022-12,fold1,2023,12-step,3,Seasonal naive,486.0,802.0
+Deloitte,2022-12,fold1,2023,12-step,3,3-month average,486.0,692.333
+Deloitte,2023-01,fold1,2023,1-step,1,Naive,455.0,486.0
+Deloitte,2023-01,fold1,2023,1-step,1,Seasonal naive,455.0,696.0
+Deloitte,2023-01,fold1,2023,1-step,1,3-month average,455.0,532.333
+Deloitte,2023-01,fold1,2023,12-step,4,Naive,455.0,553.0
+Deloitte,2023-01,fold1,2023,12-step,4,Seasonal naive,455.0,696.0
+Deloitte,2023-01,fold1,2023,12-step,4,3-month average,455.0,692.333
+Deloitte,2023-02,fold1,2023,1-step,1,Naive,532.0,455.0
+Deloitte,2023-02,fold1,2023,1-step,1,Seasonal naive,532.0,808.0
+Deloitte,2023-02,fold1,2023,1-step,1,3-month average,532.0,507.667
+Deloitte,2023-02,fold1,2023,12-step,5,Naive,532.0,553.0
+Deloitte,2023-02,fold1,2023,12-step,5,Seasonal naive,532.0,808.0
+Deloitte,2023-02,fold1,2023,12-step,5,3-month average,532.0,692.333
+Deloitte,2023-03,fold1,2023,1-step,1,Naive,566.0,532.0
+Deloitte,2023-03,fold1,2023,1-step,1,Seasonal naive,566.0,930.0
+Deloitte,2023-03,fold1,2023,1-step,1,3-month average,566.0,491.0
+Deloitte,2023-03,fold1,2023,12-step,6,Naive,566.0,553.0
+Deloitte,2023-03,fold1,2023,12-step,6,Seasonal naive,566.0,930.0
+Deloitte,2023-03,fold1,2023,12-step,6,3-month average,566.0,692.333
+Deloitte,2023-04,fold1,2023,1-step,1,Naive,493.0,566.0
+Deloitte,2023-04,fold1,2023,1-step,1,Seasonal naive,493.0,923.0
+Deloitte,2023-04,fold1,2023,1-step,1,3-month average,493.0,517.667
+Deloitte,2023-04,fold1,2023,12-step,7,Naive,493.0,553.0
+Deloitte,2023-04,fold1,2023,12-step,7,Seasonal naive,493.0,923.0
+Deloitte,2023-04,fold1,2023,12-step,7,3-month average,493.0,692.333
+Deloitte,2023-05,fold1,2023,1-step,1,Naive,795.0,493.0
+Deloitte,2023-05,fold1,2023,1-step,1,Seasonal naive,795.0,1414.0
+Deloitte,2023-05,fold1,2023,1-step,1,3-month average,795.0,530.333
+Deloitte,2023-05,fold1,2023,12-step,8,Naive,795.0,553.0
+Deloitte,2023-05,fold1,2023,12-step,8,Seasonal naive,795.0,1414.0
+Deloitte,2023-05,fold1,2023,12-step,8,3-month average,795.0,692.333
+Deloitte,2023-06,fold1,2023,1-step,1,Naive,435.0,795.0
+Deloitte,2023-06,fold1,2023,1-step,1,Seasonal naive,435.0,917.0
+Deloitte,2023-06,fold1,2023,1-step,1,3-month average,435.0,618.0
+Deloitte,2023-06,fold1,2023,12-step,9,Naive,435.0,553.0
+Deloitte,2023-06,fold1,2023,12-step,9,Seasonal naive,435.0,917.0
+Deloitte,2023-06,fold1,2023,12-step,9,3-month average,435.0,692.333
+Deloitte,2023-07,fold1,2023,1-step,1,Naive,435.0,435.0
+Deloitte,2023-07,fold1,2023,1-step,1,Seasonal naive,435.0,673.0
+Deloitte,2023-07,fold1,2023,1-step,1,3-month average,435.0,574.333
+Deloitte,2023-07,fold1,2023,12-step,10,Naive,435.0,553.0
+Deloitte,2023-07,fold1,2023,12-step,10,Seasonal naive,435.0,673.0
+Deloitte,2023-07,fold1,2023,12-step,10,3-month average,435.0,692.333
+Deloitte,2023-08,fold1,2023,1-step,1,Naive,544.0,435.0
+Deloitte,2023-08,fold1,2023,1-step,1,Seasonal naive,544.0,851.0
+Deloitte,2023-08,fold1,2023,1-step,1,3-month average,544.0,555.0
+Deloitte,2023-08,fold1,2023,12-step,11,Naive,544.0,553.0
+Deloitte,2023-08,fold1,2023,12-step,11,Seasonal naive,544.0,851.0
+Deloitte,2023-08,fold1,2023,12-step,11,3-month average,544.0,692.333
+Deloitte,2023-09,fold1,2023,1-step,1,Naive,770.0,544.0
+Deloitte,2023-09,fold1,2023,1-step,1,Seasonal naive,770.0,553.0
+Deloitte,2023-09,fold1,2023,1-step,1,3-month average,770.0,471.333
+Deloitte,2023-09,fold1,2023,12-step,12,Naive,770.0,553.0
+Deloitte,2023-09,fold1,2023,12-step,12,Seasonal naive,770.0,553.0
+Deloitte,2023-09,fold1,2023,12-step,12,3-month average,770.0,692.333
+Kforce,2022-10,fold1,2023,1-step,1,Naive,450.0,500.0
+Kforce,2022-10,fold1,2023,1-step,1,Seasonal naive,450.0,650.0
+Kforce,2022-10,fold1,2023,1-step,1,3-month average,450.0,616.667
+Kforce,2022-10,fold1,2023,12-step,1,Naive,450.0,500.0
+Kforce,2022-10,fold1,2023,12-step,1,Seasonal naive,450.0,650.0
+Kforce,2022-10,fold1,2023,12-step,1,3-month average,450.0,616.667
+Kforce,2022-11,fold1,2023,1-step,1,Naive,370.0,450.0
+Kforce,2022-11,fold1,2023,1-step,1,Seasonal naive,370.0,590.0
+Kforce,2022-11,fold1,2023,1-step,1,3-month average,370.0,513.333
+Kforce,2022-11,fold1,2023,12-step,2,Naive,370.0,500.0
+Kforce,2022-11,fold1,2023,12-step,2,Seasonal naive,370.0,590.0
+Kforce,2022-11,fold1,2023,12-step,2,3-month average,370.0,616.667
+Kforce,2022-12,fold1,2023,1-step,1,Naive,440.0,370.0
+Kforce,2022-12,fold1,2023,1-step,1,Seasonal naive,440.0,620.0
+Kforce,2022-12,fold1,2023,1-step,1,3-month average,440.0,440.0
+Kforce,2022-12,fold1,2023,12-step,3,Naive,440.0,500.0
+Kforce,2022-12,fold1,2023,12-step,3,Seasonal naive,440.0,620.0
+Kforce,2022-12,fold1,2023,12-step,3,3-month average,440.0,616.667
+Kforce,2023-01,fold1,2023,1-step,1,Naive,410.0,440.0
+Kforce,2023-01,fold1,2023,1-step,1,Seasonal naive,410.0,330.0
+Kforce,2023-01,fold1,2023,1-step,1,3-month average,410.0,420.0
+Kforce,2023-01,fold1,2023,12-step,4,Naive,410.0,500.0
+Kforce,2023-01,fold1,2023,12-step,4,Seasonal naive,410.0,330.0
+Kforce,2023-01,fold1,2023,12-step,4,3-month average,410.0,616.667
+Kforce,2023-02,fold1,2023,1-step,1,Naive,640.0,410.0
+Kforce,2023-02,fold1,2023,1-step,1,Seasonal naive,640.0,700.0
+Kforce,2023-02,fold1,2023,1-step,1,3-month average,640.0,406.667
+Kforce,2023-02,fold1,2023,12-step,5,Naive,640.0,500.0
+Kforce,2023-02,fold1,2023,12-step,5,Seasonal naive,640.0,700.0
+Kforce,2023-02,fold1,2023,12-step,5,3-month average,640.0,616.667
+Kforce,2023-03,fold1,2023,1-step,1,Naive,680.0,640.0
+Kforce,2023-03,fold1,2023,1-step,1,Seasonal naive,680.0,680.0
+Kforce,2023-03,fold1,2023,1-step,1,3-month average,680.0,496.667
+Kforce,2023-03,fold1,2023,12-step,6,Naive,680.0,500.0
+Kforce,2023-03,fold1,2023,12-step,6,Seasonal naive,680.0,680.0
+Kforce,2023-03,fold1,2023,12-step,6,3-month average,680.0,616.667
+Kforce,2023-04,fold1,2023,1-step,1,Naive,740.0,680.0
+Kforce,2023-04,fold1,2023,1-step,1,Seasonal naive,740.0,910.0
+Kforce,2023-04,fold1,2023,1-step,1,3-month average,740.0,576.667
+Kforce,2023-04,fold1,2023,12-step,7,Naive,740.0,500.0
+Kforce,2023-04,fold1,2023,12-step,7,Seasonal naive,740.0,910.0
+Kforce,2023-04,fold1,2023,12-step,7,3-month average,740.0,616.667
+Kforce,2023-05,fold1,2023,1-step,1,Naive,600.0,740.0
+Kforce,2023-05,fold1,2023,1-step,1,Seasonal naive,600.0,980.0
+Kforce,2023-05,fold1,2023,1-step,1,3-month average,600.0,686.667
+Kforce,2023-05,fold1,2023,12-step,8,Naive,600.0,500.0
+Kforce,2023-05,fold1,2023,12-step,8,Seasonal naive,600.0,980.0
+Kforce,2023-05,fold1,2023,12-step,8,3-month average,600.0,616.667
+Kforce,2023-06,fold1,2023,1-step,1,Naive,450.0,600.0
+Kforce,2023-06,fold1,2023,1-step,1,Seasonal naive,450.0,730.0
+Kforce,2023-06,fold1,2023,1-step,1,3-month average,450.0,673.333
+Kforce,2023-06,fold1,2023,12-step,9,Naive,450.0,500.0
+Kforce,2023-06,fold1,2023,12-step,9,Seasonal naive,450.0,730.0
+Kforce,2023-06,fold1,2023,12-step,9,3-month average,450.0,616.667
+Kforce,2023-07,fold1,2023,1-step,1,Naive,670.0,450.0
+Kforce,2023-07,fold1,2023,1-step,1,Seasonal naive,670.0,760.0
+Kforce,2023-07,fold1,2023,1-step,1,3-month average,670.0,596.667
+Kforce,2023-07,fold1,2023,12-step,10,Naive,670.0,500.0
+Kforce,2023-07,fold1,2023,12-step,10,Seasonal naive,670.0,760.0
+Kforce,2023-07,fold1,2023,12-step,10,3-month average,670.0,616.667
+Kforce,2023-08,fold1,2023,1-step,1,Naive,600.0,670.0
+Kforce,2023-08,fold1,2023,1-step,1,Seasonal naive,600.0,590.0
+Kforce,2023-08,fold1,2023,1-step,1,3-month average,600.0,573.333
+Kforce,2023-08,fold1,2023,12-step,11,Naive,600.0,500.0
+Kforce,2023-08,fold1,2023,12-step,11,Seasonal naive,600.0,590.0
+Kforce,2023-08,fold1,2023,12-step,11,3-month average,600.0,616.667
+Kforce,2023-09,fold1,2023,1-step,1,Naive,1030.0,600.0
+Kforce,2023-09,fold1,2023,1-step,1,Seasonal naive,1030.0,500.0
+Kforce,2023-09,fold1,2023,1-step,1,3-month average,1030.0,573.333
+Kforce,2023-09,fold1,2023,12-step,12,Naive,1030.0,500.0
+Kforce,2023-09,fold1,2023,12-step,12,Seasonal naive,1030.0,500.0
+Kforce,2023-09,fold1,2023,12-step,12,3-month average,1030.0,616.667
+Ernst & Young,2022-10,fold1,2023,1-step,1,Naive,296.0,460.0
+Ernst & Young,2022-10,fold1,2023,1-step,1,Seasonal naive,296.0,359.0
+Ernst & Young,2022-10,fold1,2023,1-step,1,3-month average,296.0,391.667
+Ernst & Young,2022-10,fold1,2023,12-step,1,Naive,296.0,460.0
+Ernst & Young,2022-10,fold1,2023,12-step,1,Seasonal naive,296.0,359.0
+Ernst & Young,2022-10,fold1,2023,12-step,1,3-month average,296.0,391.667
+Ernst & Young,2022-11,fold1,2023,1-step,1,Naive,365.0,296.0
+Ernst & Young,2022-11,fold1,2023,1-step,1,Seasonal naive,365.0,420.0
+Ernst & Young,2022-11,fold1,2023,1-step,1,3-month average,365.0,363.667
+Ernst & Young,2022-11,fold1,2023,12-step,2,Naive,365.0,460.0
+Ernst & Young,2022-11,fold1,2023,12-step,2,Seasonal naive,365.0,420.0
+Ernst & Young,2022-11,fold1,2023,12-step,2,3-month average,365.0,391.667
+Ernst & Young,2022-12,fold1,2023,1-step,1,Naive,538.0,365.0
+Ernst & Young,2022-12,fold1,2023,1-step,1,Seasonal naive,538.0,418.0
+Ernst & Young,2022-12,fold1,2023,1-step,1,3-month average,538.0,373.667
+Ernst & Young,2022-12,fold1,2023,12-step,3,Naive,538.0,460.0
+Ernst & Young,2022-12,fold1,2023,12-step,3,Seasonal naive,538.0,418.0
+Ernst & Young,2022-12,fold1,2023,12-step,3,3-month average,538.0,391.667
+Ernst & Young,2023-01,fold1,2023,1-step,1,Naive,734.0,538.0
+Ernst & Young,2023-01,fold1,2023,1-step,1,Seasonal naive,734.0,356.0
+Ernst & Young,2023-01,fold1,2023,1-step,1,3-month average,734.0,399.667
+Ernst & Young,2023-01,fold1,2023,12-step,4,Naive,734.0,460.0
+Ernst & Young,2023-01,fold1,2023,12-step,4,Seasonal naive,734.0,356.0
+Ernst & Young,2023-01,fold1,2023,12-step,4,3-month average,734.0,391.667
+Ernst & Young,2023-02,fold1,2023,1-step,1,Naive,1077.0,734.0
+Ernst & Young,2023-02,fold1,2023,1-step,1,Seasonal naive,1077.0,550.0
+Ernst & Young,2023-02,fold1,2023,1-step,1,3-month average,1077.0,545.667
+Ernst & Young,2023-02,fold1,2023,12-step,5,Naive,1077.0,460.0
+Ernst & Young,2023-02,fold1,2023,12-step,5,Seasonal naive,1077.0,550.0
+Ernst & Young,2023-02,fold1,2023,12-step,5,3-month average,1077.0,391.667
+Ernst & Young,2023-03,fold1,2023,1-step,1,Naive,823.0,1077.0
+Ernst & Young,2023-03,fold1,2023,1-step,1,Seasonal naive,823.0,956.0
+Ernst & Young,2023-03,fold1,2023,1-step,1,3-month average,823.0,783.0
+Ernst & Young,2023-03,fold1,2023,12-step,6,Naive,823.0,460.0
+Ernst & Young,2023-03,fold1,2023,12-step,6,Seasonal naive,823.0,956.0
+Ernst & Young,2023-03,fold1,2023,12-step,6,3-month average,823.0,391.667
+Ernst & Young,2023-04,fold1,2023,1-step,1,Naive,228.0,823.0
+Ernst & Young,2023-04,fold1,2023,1-step,1,Seasonal naive,228.0,477.0
+Ernst & Young,2023-04,fold1,2023,1-step,1,3-month average,228.0,878.0
+Ernst & Young,2023-04,fold1,2023,12-step,7,Naive,228.0,460.0
+Ernst & Young,2023-04,fold1,2023,12-step,7,Seasonal naive,228.0,477.0
+Ernst & Young,2023-04,fold1,2023,12-step,7,3-month average,228.0,391.667
+Ernst & Young,2023-05,fold1,2023,1-step,1,Naive,276.0,228.0
+Ernst & Young,2023-05,fold1,2023,1-step,1,Seasonal naive,276.0,293.0
+Ernst & Young,2023-05,fold1,2023,1-step,1,3-month average,276.0,709.333
+Ernst & Young,2023-05,fold1,2023,12-step,8,Naive,276.0,460.0
+Ernst & Young,2023-05,fold1,2023,12-step,8,Seasonal naive,276.0,293.0
+Ernst & Young,2023-05,fold1,2023,12-step,8,3-month average,276.0,391.667
+Ernst & Young,2023-06,fold1,2023,1-step,1,Naive,260.0,276.0
+Ernst & Young,2023-06,fold1,2023,1-step,1,Seasonal naive,260.0,458.0
+Ernst & Young,2023-06,fold1,2023,1-step,1,3-month average,260.0,442.333
+Ernst & Young,2023-06,fold1,2023,12-step,9,Naive,260.0,460.0
+Ernst & Young,2023-06,fold1,2023,12-step,9,Seasonal naive,260.0,458.0
+Ernst & Young,2023-06,fold1,2023,12-step,9,3-month average,260.0,391.667
+Ernst & Young,2023-07,fold1,2023,1-step,1,Naive,230.0,260.0
+Ernst & Young,2023-07,fold1,2023,1-step,1,Seasonal naive,230.0,380.0
+Ernst & Young,2023-07,fold1,2023,1-step,1,3-month average,230.0,254.667
+Ernst & Young,2023-07,fold1,2023,12-step,10,Naive,230.0,460.0
+Ernst & Young,2023-07,fold1,2023,12-step,10,Seasonal naive,230.0,380.0
+Ernst & Young,2023-07,fold1,2023,12-step,10,3-month average,230.0,391.667
+Ernst & Young,2023-08,fold1,2023,1-step,1,Naive,258.0,230.0
+Ernst & Young,2023-08,fold1,2023,1-step,1,Seasonal naive,258.0,335.0
+Ernst & Young,2023-08,fold1,2023,1-step,1,3-month average,258.0,255.333
+Ernst & Young,2023-08,fold1,2023,12-step,11,Naive,258.0,460.0
+Ernst & Young,2023-08,fold1,2023,12-step,11,Seasonal naive,258.0,335.0
+Ernst & Young,2023-08,fold1,2023,12-step,11,3-month average,258.0,391.667
+Ernst & Young,2023-09,fold1,2023,1-step,1,Naive,303.0,258.0
+Ernst & Young,2023-09,fold1,2023,1-step,1,Seasonal naive,303.0,460.0
+Ernst & Young,2023-09,fold1,2023,1-step,1,3-month average,303.0,249.333
+Ernst & Young,2023-09,fold1,2023,12-step,12,Naive,303.0,460.0
+Ernst & Young,2023-09,fold1,2023,12-step,12,Seasonal naive,303.0,460.0
+Ernst & Young,2023-09,fold1,2023,12-step,12,3-month average,303.0,391.667
+CGI,2022-10,fold1,2023,1-step,1,Naive,59.0,46.0
+CGI,2022-10,fold1,2023,1-step,1,Seasonal naive,59.0,164.0
+CGI,2022-10,fold1,2023,1-step,1,3-month average,59.0,54.333
+CGI,2022-10,fold1,2023,12-step,1,Naive,59.0,46.0
+CGI,2022-10,fold1,2023,12-step,1,Seasonal naive,59.0,164.0
+CGI,2022-10,fold1,2023,12-step,1,3-month average,59.0,54.333
+CGI,2022-11,fold1,2023,1-step,1,Naive,65.0,59.0
+CGI,2022-11,fold1,2023,1-step,1,Seasonal naive,65.0,60.0
+CGI,2022-11,fold1,2023,1-step,1,3-month average,65.0,58.667
+CGI,2022-11,fold1,2023,12-step,2,Naive,65.0,46.0
+CGI,2022-11,fold1,2023,12-step,2,Seasonal naive,65.0,60.0
+CGI,2022-11,fold1,2023,12-step,2,3-month average,65.0,54.333
+CGI,2022-12,fold1,2023,1-step,1,Naive,45.0,65.0
+CGI,2022-12,fold1,2023,1-step,1,Seasonal naive,45.0,40.0
+CGI,2022-12,fold1,2023,1-step,1,3-month average,45.0,56.667
+CGI,2022-12,fold1,2023,12-step,3,Naive,45.0,46.0
+CGI,2022-12,fold1,2023,12-step,3,Seasonal naive,45.0,40.0
+CGI,2022-12,fold1,2023,12-step,3,3-month average,45.0,54.333
+CGI,2023-01,fold1,2023,1-step,1,Naive,57.0,45.0
+CGI,2023-01,fold1,2023,1-step,1,Seasonal naive,57.0,71.0
+CGI,2023-01,fold1,2023,1-step,1,3-month average,57.0,56.333
+CGI,2023-01,fold1,2023,12-step,4,Naive,57.0,46.0
+CGI,2023-01,fold1,2023,12-step,4,Seasonal naive,57.0,71.0
+CGI,2023-01,fold1,2023,12-step,4,3-month average,57.0,54.333
+CGI,2023-02,fold1,2023,1-step,1,Naive,53.0,57.0
+CGI,2023-02,fold1,2023,1-step,1,Seasonal naive,53.0,75.0
+CGI,2023-02,fold1,2023,1-step,1,3-month average,53.0,55.667
+CGI,2023-02,fold1,2023,12-step,5,Naive,53.0,46.0
+CGI,2023-02,fold1,2023,12-step,5,Seasonal naive,53.0,75.0
+CGI,2023-02,fold1,2023,12-step,5,3-month average,53.0,54.333
+CGI,2023-03,fold1,2023,1-step,1,Naive,73.0,53.0
+CGI,2023-03,fold1,2023,1-step,1,Seasonal naive,73.0,82.0
+CGI,2023-03,fold1,2023,1-step,1,3-month average,73.0,51.667
+CGI,2023-03,fold1,2023,12-step,6,Naive,73.0,46.0
+CGI,2023-03,fold1,2023,12-step,6,Seasonal naive,73.0,82.0
+CGI,2023-03,fold1,2023,12-step,6,3-month average,73.0,54.333
+CGI,2023-04,fold1,2023,1-step,1,Naive,91.0,73.0
+CGI,2023-04,fold1,2023,1-step,1,Seasonal naive,91.0,98.0
+CGI,2023-04,fold1,2023,1-step,1,3-month average,91.0,61.0
+CGI,2023-04,fold1,2023,12-step,7,Naive,91.0,46.0
+CGI,2023-04,fold1,2023,12-step,7,Seasonal naive,91.0,98.0
+CGI,2023-04,fold1,2023,12-step,7,3-month average,91.0,54.333
+CGI,2023-05,fold1,2023,1-step,1,Naive,1045.0,91.0
+CGI,2023-05,fold1,2023,1-step,1,Seasonal naive,1045.0,385.0
+CGI,2023-05,fold1,2023,1-step,1,3-month average,1045.0,72.333
+CGI,2023-05,fold1,2023,12-step,8,Naive,1045.0,46.0
+CGI,2023-05,fold1,2023,12-step,8,Seasonal naive,1045.0,385.0
+CGI,2023-05,fold1,2023,12-step,8,3-month average,1045.0,54.333
+CGI,2023-06,fold1,2023,1-step,1,Naive,240.0,1045.0
+CGI,2023-06,fold1,2023,1-step,1,Seasonal naive,240.0,215.0
+CGI,2023-06,fold1,2023,1-step,1,3-month average,240.0,403.0
+CGI,2023-06,fold1,2023,12-step,9,Naive,240.0,46.0
+CGI,2023-06,fold1,2023,12-step,9,Seasonal naive,240.0,215.0
+CGI,2023-06,fold1,2023,12-step,9,3-month average,240.0,54.333
+CGI,2023-07,fold1,2023,1-step,1,Naive,54.0,240.0
+CGI,2023-07,fold1,2023,1-step,1,Seasonal naive,54.0,46.0
+CGI,2023-07,fold1,2023,1-step,1,3-month average,54.0,458.667
+CGI,2023-07,fold1,2023,12-step,10,Naive,54.0,46.0
+CGI,2023-07,fold1,2023,12-step,10,Seasonal naive,54.0,46.0
+CGI,2023-07,fold1,2023,12-step,10,3-month average,54.0,54.333
+CGI,2023-08,fold1,2023,1-step,1,Naive,62.0,54.0
+CGI,2023-08,fold1,2023,1-step,1,Seasonal naive,62.0,71.0
+CGI,2023-08,fold1,2023,1-step,1,3-month average,62.0,446.333
+CGI,2023-08,fold1,2023,12-step,11,Naive,62.0,46.0
+CGI,2023-08,fold1,2023,12-step,11,Seasonal naive,62.0,71.0
+CGI,2023-08,fold1,2023,12-step,11,3-month average,62.0,54.333
+CGI,2023-09,fold1,2023,1-step,1,Naive,314.0,62.0
+CGI,2023-09,fold1,2023,1-step,1,Seasonal naive,314.0,46.0
+CGI,2023-09,fold1,2023,1-step,1,3-month average,314.0,118.667
+CGI,2023-09,fold1,2023,12-step,12,Naive,314.0,46.0
+CGI,2023-09,fold1,2023,12-step,12,Seasonal naive,314.0,46.0
+CGI,2023-09,fold1,2023,12-step,12,3-month average,314.0,54.333
+Zensar,2022-10,fold1,2023,1-step,1,Naive,9.0,8.0
+Zensar,2022-10,fold1,2023,1-step,1,Seasonal naive,9.0,18.0
+Zensar,2022-10,fold1,2023,1-step,1,3-month average,9.0,24.0
+Zensar,2022-10,fold1,2023,12-step,1,Naive,9.0,8.0
+Zensar,2022-10,fold1,2023,12-step,1,Seasonal naive,9.0,18.0
+Zensar,2022-10,fold1,2023,12-step,1,3-month average,9.0,24.0
+Zensar,2022-11,fold1,2023,1-step,1,Naive,3.0,9.0
+Zensar,2022-11,fold1,2023,1-step,1,Seasonal naive,3.0,7.0
+Zensar,2022-11,fold1,2023,1-step,1,3-month average,3.0,15.333
+Zensar,2022-11,fold1,2023,12-step,2,Naive,3.0,8.0
+Zensar,2022-11,fold1,2023,12-step,2,Seasonal naive,3.0,7.0
+Zensar,2022-11,fold1,2023,12-step,2,3-month average,3.0,24.0
+Zensar,2022-12,fold1,2023,1-step,1,Naive,9.0,3.0
+Zensar,2022-12,fold1,2023,1-step,1,Seasonal naive,9.0,1.0
+Zensar,2022-12,fold1,2023,1-step,1,3-month average,9.0,6.667
+Zensar,2022-12,fold1,2023,12-step,3,Naive,9.0,8.0
+Zensar,2022-12,fold1,2023,12-step,3,Seasonal naive,9.0,1.0
+Zensar,2022-12,fold1,2023,12-step,3,3-month average,9.0,24.0
+Zensar,2023-01,fold1,2023,1-step,1,Naive,5.0,9.0
+Zensar,2023-01,fold1,2023,1-step,1,Seasonal naive,5.0,17.0
+Zensar,2023-01,fold1,2023,1-step,1,3-month average,5.0,7.0
+Zensar,2023-01,fold1,2023,12-step,4,Naive,5.0,8.0
+Zensar,2023-01,fold1,2023,12-step,4,Seasonal naive,5.0,17.0
+Zensar,2023-01,fold1,2023,12-step,4,3-month average,5.0,24.0
+Zensar,2023-02,fold1,2023,1-step,1,Naive,19.0,5.0
+Zensar,2023-02,fold1,2023,1-step,1,Seasonal naive,19.0,32.0
+Zensar,2023-02,fold1,2023,1-step,1,3-month average,19.0,5.667
+Zensar,2023-02,fold1,2023,12-step,5,Naive,19.0,8.0
+Zensar,2023-02,fold1,2023,12-step,5,Seasonal naive,19.0,32.0
+Zensar,2023-02,fold1,2023,12-step,5,3-month average,19.0,24.0
+Zensar,2023-03,fold1,2023,1-step,1,Naive,13.0,19.0
+Zensar,2023-03,fold1,2023,1-step,1,Seasonal naive,13.0,34.0
+Zensar,2023-03,fold1,2023,1-step,1,3-month average,13.0,11.0
+Zensar,2023-03,fold1,2023,12-step,6,Naive,13.0,8.0
+Zensar,2023-03,fold1,2023,12-step,6,Seasonal naive,13.0,34.0
+Zensar,2023-03,fold1,2023,12-step,6,3-month average,13.0,24.0
+Zensar,2023-04,fold1,2023,1-step,1,Naive,555.0,13.0
+Zensar,2023-04,fold1,2023,1-step,1,Seasonal naive,555.0,37.0
+Zensar,2023-04,fold1,2023,1-step,1,3-month average,555.0,12.333
+Zensar,2023-04,fold1,2023,12-step,7,Naive,555.0,8.0
+Zensar,2023-04,fold1,2023,12-step,7,Seasonal naive,555.0,37.0
+Zensar,2023-04,fold1,2023,12-step,7,3-month average,555.0,24.0
+Zensar,2023-05,fold1,2023,1-step,1,Naive,25.0,555.0
+Zensar,2023-05,fold1,2023,1-step,1,Seasonal naive,25.0,32.0
+Zensar,2023-05,fold1,2023,1-step,1,3-month average,25.0,195.667
+Zensar,2023-05,fold1,2023,12-step,8,Naive,25.0,8.0
+Zensar,2023-05,fold1,2023,12-step,8,Seasonal naive,25.0,32.0
+Zensar,2023-05,fold1,2023,12-step,8,3-month average,25.0,24.0
+Zensar,2023-06,fold1,2023,1-step,1,Naive,12.0,25.0
+Zensar,2023-06,fold1,2023,1-step,1,Seasonal naive,12.0,627.0
+Zensar,2023-06,fold1,2023,1-step,1,3-month average,12.0,197.667
+Zensar,2023-06,fold1,2023,12-step,9,Naive,12.0,8.0
+Zensar,2023-06,fold1,2023,12-step,9,Seasonal naive,12.0,627.0
+Zensar,2023-06,fold1,2023,12-step,9,3-month average,12.0,24.0
+Zensar,2023-07,fold1,2023,1-step,1,Naive,0.0,12.0
+Zensar,2023-07,fold1,2023,1-step,1,Seasonal naive,0.0,35.0
+Zensar,2023-07,fold1,2023,1-step,1,3-month average,0.0,197.333
+Zensar,2023-07,fold1,2023,12-step,10,Naive,0.0,8.0
+Zensar,2023-07,fold1,2023,12-step,10,Seasonal naive,0.0,35.0
+Zensar,2023-07,fold1,2023,12-step,10,3-month average,0.0,24.0
+Zensar,2023-08,fold1,2023,1-step,1,Naive,4.0,0.0
+Zensar,2023-08,fold1,2023,1-step,1,Seasonal naive,4.0,29.0
+Zensar,2023-08,fold1,2023,1-step,1,3-month average,4.0,12.333
+Zensar,2023-08,fold1,2023,12-step,11,Naive,4.0,8.0
+Zensar,2023-08,fold1,2023,12-step,11,Seasonal naive,4.0,29.0
+Zensar,2023-08,fold1,2023,12-step,11,3-month average,4.0,24.0
+Zensar,2023-09,fold1,2023,1-step,1,Naive,10.0,4.0
+Zensar,2023-09,fold1,2023,1-step,1,Seasonal naive,10.0,8.0
+Zensar,2023-09,fold1,2023,1-step,1,3-month average,10.0,5.333
+Zensar,2023-09,fold1,2023,12-step,12,Naive,10.0,8.0
+Zensar,2023-09,fold1,2023,12-step,12,Seasonal naive,10.0,8.0
+Zensar,2023-09,fold1,2023,12-step,12,3-month average,10.0,24.0
+DXC Technology (CSC),2022-10,fold1,2023,1-step,1,Naive,18.0,16.0
+DXC Technology (CSC),2022-10,fold1,2023,1-step,1,Seasonal naive,18.0,19.0
+DXC Technology (CSC),2022-10,fold1,2023,1-step,1,3-month average,18.0,21.333
+DXC Technology (CSC),2022-10,fold1,2023,12-step,1,Naive,18.0,16.0
+DXC Technology (CSC),2022-10,fold1,2023,12-step,1,Seasonal naive,18.0,19.0
+DXC Technology (CSC),2022-10,fold1,2023,12-step,1,3-month average,18.0,21.333
+DXC Technology (CSC),2022-11,fold1,2023,1-step,1,Naive,15.0,18.0
+DXC Technology (CSC),2022-11,fold1,2023,1-step,1,Seasonal naive,15.0,18.0
+DXC Technology (CSC),2022-11,fold1,2023,1-step,1,3-month average,15.0,20.333
+DXC Technology (CSC),2022-11,fold1,2023,12-step,2,Naive,15.0,16.0
+DXC Technology (CSC),2022-11,fold1,2023,12-step,2,Seasonal naive,15.0,18.0
+DXC Technology (CSC),2022-11,fold1,2023,12-step,2,3-month average,15.0,21.333
+DXC Technology (CSC),2022-12,fold1,2023,1-step,1,Naive,10.0,15.0
+DXC Technology (CSC),2022-12,fold1,2023,1-step,1,Seasonal naive,10.0,24.0
+DXC Technology (CSC),2022-12,fold1,2023,1-step,1,3-month average,10.0,16.333
+DXC Technology (CSC),2022-12,fold1,2023,12-step,3,Naive,10.0,16.0
+DXC Technology (CSC),2022-12,fold1,2023,12-step,3,Seasonal naive,10.0,24.0
+DXC Technology (CSC),2022-12,fold1,2023,12-step,3,3-month average,10.0,21.333
+DXC Technology (CSC),2023-01,fold1,2023,1-step,1,Naive,13.0,10.0
+DXC Technology (CSC),2023-01,fold1,2023,1-step,1,Seasonal naive,13.0,16.0
+DXC Technology (CSC),2023-01,fold1,2023,1-step,1,3-month average,13.0,14.333
+DXC Technology (CSC),2023-01,fold1,2023,12-step,4,Naive,13.0,16.0
+DXC Technology (CSC),2023-01,fold1,2023,12-step,4,Seasonal naive,13.0,16.0
+DXC Technology (CSC),2023-01,fold1,2023,12-step,4,3-month average,13.0,21.333
+DXC Technology (CSC),2023-02,fold1,2023,1-step,1,Naive,9.0,13.0
+DXC Technology (CSC),2023-02,fold1,2023,1-step,1,Seasonal naive,9.0,132.0
+DXC Technology (CSC),2023-02,fold1,2023,1-step,1,3-month average,9.0,12.667
+DXC Technology (CSC),2023-02,fold1,2023,12-step,5,Naive,9.0,16.0
+DXC Technology (CSC),2023-02,fold1,2023,12-step,5,Seasonal naive,9.0,132.0
+DXC Technology (CSC),2023-02,fold1,2023,12-step,5,3-month average,9.0,21.333
+DXC Technology (CSC),2023-03,fold1,2023,1-step,1,Naive,17.0,9.0
+DXC Technology (CSC),2023-03,fold1,2023,1-step,1,Seasonal naive,17.0,244.0
+DXC Technology (CSC),2023-03,fold1,2023,1-step,1,3-month average,17.0,10.667
+DXC Technology (CSC),2023-03,fold1,2023,12-step,6,Naive,17.0,16.0
+DXC Technology (CSC),2023-03,fold1,2023,12-step,6,Seasonal naive,17.0,244.0
+DXC Technology (CSC),2023-03,fold1,2023,12-step,6,3-month average,17.0,21.333
+DXC Technology (CSC),2023-04,fold1,2023,1-step,1,Naive,37.0,17.0
+DXC Technology (CSC),2023-04,fold1,2023,1-step,1,Seasonal naive,37.0,108.0
+DXC Technology (CSC),2023-04,fold1,2023,1-step,1,3-month average,37.0,13.0
+DXC Technology (CSC),2023-04,fold1,2023,12-step,7,Naive,37.0,16.0
+DXC Technology (CSC),2023-04,fold1,2023,12-step,7,Seasonal naive,37.0,108.0
+DXC Technology (CSC),2023-04,fold1,2023,12-step,7,3-month average,37.0,21.333
+DXC Technology (CSC),2023-05,fold1,2023,1-step,1,Naive,260.0,37.0
+DXC Technology (CSC),2023-05,fold1,2023,1-step,1,Seasonal naive,260.0,18.0
+DXC Technology (CSC),2023-05,fold1,2023,1-step,1,3-month average,260.0,21.0
+DXC Technology (CSC),2023-05,fold1,2023,12-step,8,Naive,260.0,16.0
+DXC Technology (CSC),2023-05,fold1,2023,12-step,8,Seasonal naive,260.0,18.0
+DXC Technology (CSC),2023-05,fold1,2023,12-step,8,3-month average,260.0,21.333
+DXC Technology (CSC),2023-06,fold1,2023,1-step,1,Naive,56.0,260.0
+DXC Technology (CSC),2023-06,fold1,2023,1-step,1,Seasonal naive,56.0,591.0
+DXC Technology (CSC),2023-06,fold1,2023,1-step,1,3-month average,56.0,104.667
+DXC Technology (CSC),2023-06,fold1,2023,12-step,9,Naive,56.0,16.0
+DXC Technology (CSC),2023-06,fold1,2023,12-step,9,Seasonal naive,56.0,591.0
+DXC Technology (CSC),2023-06,fold1,2023,12-step,9,3-month average,56.0,21.333
+DXC Technology (CSC),2023-07,fold1,2023,1-step,1,Naive,28.0,56.0
+DXC Technology (CSC),2023-07,fold1,2023,1-step,1,Seasonal naive,28.0,21.0
+DXC Technology (CSC),2023-07,fold1,2023,1-step,1,3-month average,28.0,117.667
+DXC Technology (CSC),2023-07,fold1,2023,12-step,10,Naive,28.0,16.0
+DXC Technology (CSC),2023-07,fold1,2023,12-step,10,Seasonal naive,28.0,21.0
+DXC Technology (CSC),2023-07,fold1,2023,12-step,10,3-month average,28.0,21.333
+DXC Technology (CSC),2023-08,fold1,2023,1-step,1,Naive,20.0,28.0
+DXC Technology (CSC),2023-08,fold1,2023,1-step,1,Seasonal naive,20.0,27.0
+DXC Technology (CSC),2023-08,fold1,2023,1-step,1,3-month average,20.0,114.667
+DXC Technology (CSC),2023-08,fold1,2023,12-step,11,Naive,20.0,16.0
+DXC Technology (CSC),2023-08,fold1,2023,12-step,11,Seasonal naive,20.0,27.0
+DXC Technology (CSC),2023-08,fold1,2023,12-step,11,3-month average,20.0,21.333
+DXC Technology (CSC),2023-09,fold1,2023,1-step,1,Naive,24.0,20.0
+DXC Technology (CSC),2023-09,fold1,2023,1-step,1,Seasonal naive,24.0,16.0
+DXC Technology (CSC),2023-09,fold1,2023,1-step,1,3-month average,24.0,34.667
+DXC Technology (CSC),2023-09,fold1,2023,12-step,12,Naive,24.0,16.0
+DXC Technology (CSC),2023-09,fold1,2023,12-step,12,Seasonal naive,24.0,16.0
+DXC Technology (CSC),2023-09,fold1,2023,12-step,12,3-month average,24.0,21.333
+IBM,2022-10,fold1,2023,1-step,1,Naive,124.0,151.0
+IBM,2022-10,fold1,2023,1-step,1,Seasonal naive,124.0,182.0
+IBM,2022-10,fold1,2023,1-step,1,3-month average,124.0,172.333
+IBM,2022-10,fold1,2023,12-step,1,Naive,124.0,151.0
+IBM,2022-10,fold1,2023,12-step,1,Seasonal naive,124.0,182.0
+IBM,2022-10,fold1,2023,12-step,1,3-month average,124.0,172.333
+IBM,2022-11,fold1,2023,1-step,1,Naive,134.0,124.0
+IBM,2022-11,fold1,2023,1-step,1,Seasonal naive,134.0,202.0
+IBM,2022-11,fold1,2023,1-step,1,3-month average,134.0,158.667
+IBM,2022-11,fold1,2023,12-step,2,Naive,134.0,151.0
+IBM,2022-11,fold1,2023,12-step,2,Seasonal naive,134.0,202.0
+IBM,2022-11,fold1,2023,12-step,2,3-month average,134.0,172.333
+IBM,2022-12,fold1,2023,1-step,1,Naive,110.0,134.0
+IBM,2022-12,fold1,2023,1-step,1,Seasonal naive,110.0,248.0
+IBM,2022-12,fold1,2023,1-step,1,3-month average,110.0,136.333
+IBM,2022-12,fold1,2023,12-step,3,Naive,110.0,151.0
+IBM,2022-12,fold1,2023,12-step,3,Seasonal naive,110.0,248.0
+IBM,2022-12,fold1,2023,12-step,3,3-month average,110.0,172.333
+IBM,2023-01,fold1,2023,1-step,1,Naive,117.0,110.0
+IBM,2023-01,fold1,2023,1-step,1,Seasonal naive,117.0,186.0
+IBM,2023-01,fold1,2023,1-step,1,3-month average,117.0,122.667
+IBM,2023-01,fold1,2023,12-step,4,Naive,117.0,151.0
+IBM,2023-01,fold1,2023,12-step,4,Seasonal naive,117.0,186.0
+IBM,2023-01,fold1,2023,12-step,4,3-month average,117.0,172.333
+IBM,2023-02,fold1,2023,1-step,1,Naive,154.0,117.0
+IBM,2023-02,fold1,2023,1-step,1,Seasonal naive,154.0,167.0
+IBM,2023-02,fold1,2023,1-step,1,3-month average,154.0,120.333
+IBM,2023-02,fold1,2023,12-step,5,Naive,154.0,151.0
+IBM,2023-02,fold1,2023,12-step,5,Seasonal naive,154.0,167.0
+IBM,2023-02,fold1,2023,12-step,5,3-month average,154.0,172.333
+IBM,2023-03,fold1,2023,1-step,1,Naive,158.0,154.0
+IBM,2023-03,fold1,2023,1-step,1,Seasonal naive,158.0,195.0
+IBM,2023-03,fold1,2023,1-step,1,3-month average,158.0,127.0
+IBM,2023-03,fold1,2023,12-step,6,Naive,158.0,151.0
+IBM,2023-03,fold1,2023,12-step,6,Seasonal naive,158.0,195.0
+IBM,2023-03,fold1,2023,12-step,6,3-month average,158.0,172.333
+IBM,2023-04,fold1,2023,1-step,1,Naive,157.0,158.0
+IBM,2023-04,fold1,2023,1-step,1,Seasonal naive,157.0,228.0
+IBM,2023-04,fold1,2023,1-step,1,3-month average,157.0,143.0
+IBM,2023-04,fold1,2023,12-step,7,Naive,157.0,151.0
+IBM,2023-04,fold1,2023,12-step,7,Seasonal naive,157.0,228.0
+IBM,2023-04,fold1,2023,12-step,7,3-month average,157.0,172.333
+IBM,2023-05,fold1,2023,1-step,1,Naive,575.0,157.0
+IBM,2023-05,fold1,2023,1-step,1,Seasonal naive,575.0,484.0
+IBM,2023-05,fold1,2023,1-step,1,3-month average,575.0,156.333
+IBM,2023-05,fold1,2023,12-step,8,Naive,575.0,151.0
+IBM,2023-05,fold1,2023,12-step,8,Seasonal naive,575.0,484.0
+IBM,2023-05,fold1,2023,12-step,8,3-month average,575.0,172.333
+IBM,2023-06,fold1,2023,1-step,1,Naive,264.0,575.0
+IBM,2023-06,fold1,2023,1-step,1,Seasonal naive,264.0,723.0
+IBM,2023-06,fold1,2023,1-step,1,3-month average,264.0,296.667
+IBM,2023-06,fold1,2023,12-step,9,Naive,264.0,151.0
+IBM,2023-06,fold1,2023,12-step,9,Seasonal naive,264.0,723.0
+IBM,2023-06,fold1,2023,12-step,9,3-month average,264.0,172.333
+IBM,2023-07,fold1,2023,1-step,1,Naive,97.0,264.0
+IBM,2023-07,fold1,2023,1-step,1,Seasonal naive,97.0,165.0
+IBM,2023-07,fold1,2023,1-step,1,3-month average,97.0,332.0
+IBM,2023-07,fold1,2023,12-step,10,Naive,97.0,151.0
+IBM,2023-07,fold1,2023,12-step,10,Seasonal naive,97.0,165.0
+IBM,2023-07,fold1,2023,12-step,10,3-month average,97.0,172.333
+IBM,2023-08,fold1,2023,1-step,1,Naive,164.0,97.0
+IBM,2023-08,fold1,2023,1-step,1,Seasonal naive,164.0,201.0
+IBM,2023-08,fold1,2023,1-step,1,3-month average,164.0,312.0
+IBM,2023-08,fold1,2023,12-step,11,Naive,164.0,151.0
+IBM,2023-08,fold1,2023,12-step,11,Seasonal naive,164.0,201.0
+IBM,2023-08,fold1,2023,12-step,11,3-month average,164.0,172.333
+IBM,2023-09,fold1,2023,1-step,1,Naive,229.0,164.0
+IBM,2023-09,fold1,2023,1-step,1,Seasonal naive,229.0,151.0
+IBM,2023-09,fold1,2023,1-step,1,3-month average,229.0,175.0
+IBM,2023-09,fold1,2023,12-step,12,Naive,229.0,151.0
+IBM,2023-09,fold1,2023,12-step,12,Seasonal naive,229.0,151.0
+IBM,2023-09,fold1,2023,12-step,12,3-month average,229.0,172.333
+LTIMindtree,2022-10,fold1,2023,1-step,1,Naive,165.0,167.0
+LTIMindtree,2022-10,fold1,2023,1-step,1,Seasonal naive,165.0,206.0
+LTIMindtree,2022-10,fold1,2023,1-step,1,3-month average,165.0,162.333
+LTIMindtree,2022-10,fold1,2023,12-step,1,Naive,165.0,167.0
+LTIMindtree,2022-10,fold1,2023,12-step,1,Seasonal naive,165.0,206.0
+LTIMindtree,2022-10,fold1,2023,12-step,1,3-month average,165.0,162.333
+LTIMindtree,2022-11,fold1,2023,1-step,1,Naive,126.0,165.0
+LTIMindtree,2022-11,fold1,2023,1-step,1,Seasonal naive,126.0,142.0
+LTIMindtree,2022-11,fold1,2023,1-step,1,3-month average,126.0,163.667
+LTIMindtree,2022-11,fold1,2023,12-step,2,Naive,126.0,167.0
+LTIMindtree,2022-11,fold1,2023,12-step,2,Seasonal naive,126.0,142.0
+LTIMindtree,2022-11,fold1,2023,12-step,2,3-month average,126.0,162.333
+LTIMindtree,2022-12,fold1,2023,1-step,1,Naive,138.0,126.0
+LTIMindtree,2022-12,fold1,2023,1-step,1,Seasonal naive,138.0,216.0
+LTIMindtree,2022-12,fold1,2023,1-step,1,3-month average,138.0,152.667
+LTIMindtree,2022-12,fold1,2023,12-step,3,Naive,138.0,167.0
+LTIMindtree,2022-12,fold1,2023,12-step,3,Seasonal naive,138.0,216.0
+LTIMindtree,2022-12,fold1,2023,12-step,3,3-month average,138.0,162.333
+LTIMindtree,2023-01,fold1,2023,1-step,1,Naive,139.0,138.0
+LTIMindtree,2023-01,fold1,2023,1-step,1,Seasonal naive,139.0,164.0
+LTIMindtree,2023-01,fold1,2023,1-step,1,3-month average,139.0,143.0
+LTIMindtree,2023-01,fold1,2023,12-step,4,Naive,139.0,167.0
+LTIMindtree,2023-01,fold1,2023,12-step,4,Seasonal naive,139.0,164.0
+LTIMindtree,2023-01,fold1,2023,12-step,4,3-month average,139.0,162.333
+LTIMindtree,2023-02,fold1,2023,1-step,1,Naive,172.0,139.0
+LTIMindtree,2023-02,fold1,2023,1-step,1,Seasonal naive,172.0,236.0
+LTIMindtree,2023-02,fold1,2023,1-step,1,3-month average,172.0,134.333
+LTIMindtree,2023-02,fold1,2023,12-step,5,Naive,172.0,167.0
+LTIMindtree,2023-02,fold1,2023,12-step,5,Seasonal naive,172.0,236.0
+LTIMindtree,2023-02,fold1,2023,12-step,5,3-month average,172.0,162.333
+LTIMindtree,2023-03,fold1,2023,1-step,1,Naive,187.0,172.0
+LTIMindtree,2023-03,fold1,2023,1-step,1,Seasonal naive,187.0,218.0
+LTIMindtree,2023-03,fold1,2023,1-step,1,3-month average,187.0,149.667
+LTIMindtree,2023-03,fold1,2023,12-step,6,Naive,187.0,167.0
+LTIMindtree,2023-03,fold1,2023,12-step,6,Seasonal naive,187.0,218.0
+LTIMindtree,2023-03,fold1,2023,12-step,6,3-month average,187.0,162.333
+LTIMindtree,2023-04,fold1,2023,1-step,1,Naive,113.0,187.0
+LTIMindtree,2023-04,fold1,2023,1-step,1,Seasonal naive,113.0,202.0
+LTIMindtree,2023-04,fold1,2023,1-step,1,3-month average,113.0,166.0
+LTIMindtree,2023-04,fold1,2023,12-step,7,Naive,113.0,167.0
+LTIMindtree,2023-04,fold1,2023,12-step,7,Seasonal naive,113.0,202.0
+LTIMindtree,2023-04,fold1,2023,12-step,7,3-month average,113.0,162.333
+LTIMindtree,2023-05,fold1,2023,1-step,1,Naive,494.0,113.0
+LTIMindtree,2023-05,fold1,2023,1-step,1,Seasonal naive,494.0,739.0
+LTIMindtree,2023-05,fold1,2023,1-step,1,3-month average,494.0,157.333
+LTIMindtree,2023-05,fold1,2023,12-step,8,Naive,494.0,167.0
+LTIMindtree,2023-05,fold1,2023,12-step,8,Seasonal naive,494.0,739.0
+LTIMindtree,2023-05,fold1,2023,12-step,8,3-month average,494.0,162.333
+LTIMindtree,2023-06,fold1,2023,1-step,1,Naive,309.0,494.0
+LTIMindtree,2023-06,fold1,2023,1-step,1,Seasonal naive,309.0,293.0
+LTIMindtree,2023-06,fold1,2023,1-step,1,3-month average,309.0,264.667
+LTIMindtree,2023-06,fold1,2023,12-step,9,Naive,309.0,167.0
+LTIMindtree,2023-06,fold1,2023,12-step,9,Seasonal naive,309.0,293.0
+LTIMindtree,2023-06,fold1,2023,12-step,9,3-month average,309.0,162.333
+LTIMindtree,2023-07,fold1,2023,1-step,1,Naive,139.0,309.0
+LTIMindtree,2023-07,fold1,2023,1-step,1,Seasonal naive,139.0,161.0
+LTIMindtree,2023-07,fold1,2023,1-step,1,3-month average,139.0,305.333
+LTIMindtree,2023-07,fold1,2023,12-step,10,Naive,139.0,167.0
+LTIMindtree,2023-07,fold1,2023,12-step,10,Seasonal naive,139.0,161.0
+LTIMindtree,2023-07,fold1,2023,12-step,10,3-month average,139.0,162.333
+LTIMindtree,2023-08,fold1,2023,1-step,1,Naive,177.0,139.0
+LTIMindtree,2023-08,fold1,2023,1-step,1,Seasonal naive,177.0,159.0
+LTIMindtree,2023-08,fold1,2023,1-step,1,3-month average,177.0,314.0
+LTIMindtree,2023-08,fold1,2023,12-step,11,Naive,177.0,167.0
+LTIMindtree,2023-08,fold1,2023,12-step,11,Seasonal naive,177.0,159.0
+LTIMindtree,2023-08,fold1,2023,12-step,11,3-month average,177.0,162.333
+LTIMindtree,2023-09,fold1,2023,1-step,1,Naive,428.0,177.0
+LTIMindtree,2023-09,fold1,2023,1-step,1,Seasonal naive,428.0,167.0
+LTIMindtree,2023-09,fold1,2023,1-step,1,3-month average,428.0,208.333
+LTIMindtree,2023-09,fold1,2023,12-step,12,Naive,428.0,167.0
+LTIMindtree,2023-09,fold1,2023,12-step,12,Seasonal naive,428.0,167.0
+LTIMindtree,2023-09,fold1,2023,12-step,12,3-month average,428.0,162.333
+Mphasis,2022-10,fold1,2023,1-step,1,Naive,62.0,110.0
+Mphasis,2022-10,fold1,2023,1-step,1,Seasonal naive,62.0,140.0
+Mphasis,2022-10,fold1,2023,1-step,1,3-month average,62.0,130.333
+Mphasis,2022-10,fold1,2023,12-step,1,Naive,62.0,110.0
+Mphasis,2022-10,fold1,2023,12-step,1,Seasonal naive,62.0,140.0
+Mphasis,2022-10,fold1,2023,12-step,1,3-month average,62.0,130.333
+Mphasis,2022-11,fold1,2023,1-step,1,Naive,76.0,62.0
+Mphasis,2022-11,fold1,2023,1-step,1,Seasonal naive,76.0,105.0
+Mphasis,2022-11,fold1,2023,1-step,1,3-month average,76.0,113.333
+Mphasis,2022-11,fold1,2023,12-step,2,Naive,76.0,110.0
+Mphasis,2022-11,fold1,2023,12-step,2,Seasonal naive,76.0,105.0
+Mphasis,2022-11,fold1,2023,12-step,2,3-month average,76.0,130.333
+Mphasis,2022-12,fold1,2023,1-step,1,Naive,88.0,76.0
+Mphasis,2022-12,fold1,2023,1-step,1,Seasonal naive,88.0,85.0
+Mphasis,2022-12,fold1,2023,1-step,1,3-month average,88.0,82.667
+Mphasis,2022-12,fold1,2023,12-step,3,Naive,88.0,110.0
+Mphasis,2022-12,fold1,2023,12-step,3,Seasonal naive,88.0,85.0
+Mphasis,2022-12,fold1,2023,12-step,3,3-month average,88.0,130.333
+Mphasis,2023-01,fold1,2023,1-step,1,Naive,75.0,88.0
+Mphasis,2023-01,fold1,2023,1-step,1,Seasonal naive,75.0,144.0
+Mphasis,2023-01,fold1,2023,1-step,1,3-month average,75.0,75.333
+Mphasis,2023-01,fold1,2023,12-step,4,Naive,75.0,110.0
+Mphasis,2023-01,fold1,2023,12-step,4,Seasonal naive,75.0,144.0
+Mphasis,2023-01,fold1,2023,12-step,4,3-month average,75.0,130.333
+Mphasis,2023-02,fold1,2023,1-step,1,Naive,92.0,75.0
+Mphasis,2023-02,fold1,2023,1-step,1,Seasonal naive,92.0,133.0
+Mphasis,2023-02,fold1,2023,1-step,1,3-month average,92.0,79.667
+Mphasis,2023-02,fold1,2023,12-step,5,Naive,92.0,110.0
+Mphasis,2023-02,fold1,2023,12-step,5,Seasonal naive,92.0,133.0
+Mphasis,2023-02,fold1,2023,12-step,5,3-month average,92.0,130.333
+Mphasis,2023-03,fold1,2023,1-step,1,Naive,145.0,92.0
+Mphasis,2023-03,fold1,2023,1-step,1,Seasonal naive,145.0,123.0
+Mphasis,2023-03,fold1,2023,1-step,1,3-month average,145.0,85.0
+Mphasis,2023-03,fold1,2023,12-step,6,Naive,145.0,110.0
+Mphasis,2023-03,fold1,2023,12-step,6,Seasonal naive,145.0,123.0
+Mphasis,2023-03,fold1,2023,12-step,6,3-month average,145.0,130.333
+Mphasis,2023-04,fold1,2023,1-step,1,Naive,99.0,145.0
+Mphasis,2023-04,fold1,2023,1-step,1,Seasonal naive,99.0,121.0
+Mphasis,2023-04,fold1,2023,1-step,1,3-month average,99.0,104.0
+Mphasis,2023-04,fold1,2023,12-step,7,Naive,99.0,110.0
+Mphasis,2023-04,fold1,2023,12-step,7,Seasonal naive,99.0,121.0
+Mphasis,2023-04,fold1,2023,12-step,7,3-month average,99.0,130.333
+Mphasis,2023-05,fold1,2023,1-step,1,Naive,205.0,99.0
+Mphasis,2023-05,fold1,2023,1-step,1,Seasonal naive,205.0,166.0
+Mphasis,2023-05,fold1,2023,1-step,1,3-month average,205.0,112.0
+Mphasis,2023-05,fold1,2023,12-step,8,Naive,205.0,110.0
+Mphasis,2023-05,fold1,2023,12-step,8,Seasonal naive,205.0,166.0
+Mphasis,2023-05,fold1,2023,12-step,8,3-month average,205.0,130.333
+Mphasis,2023-06,fold1,2023,1-step,1,Naive,117.0,205.0
+Mphasis,2023-06,fold1,2023,1-step,1,Seasonal naive,117.0,166.0
+Mphasis,2023-06,fold1,2023,1-step,1,3-month average,117.0,149.667
+Mphasis,2023-06,fold1,2023,12-step,9,Naive,117.0,110.0
+Mphasis,2023-06,fold1,2023,12-step,9,Seasonal naive,117.0,166.0
+Mphasis,2023-06,fold1,2023,12-step,9,3-month average,117.0,130.333
+Mphasis,2023-07,fold1,2023,1-step,1,Naive,50.0,117.0
+Mphasis,2023-07,fold1,2023,1-step,1,Seasonal naive,50.0,113.0
+Mphasis,2023-07,fold1,2023,1-step,1,3-month average,50.0,140.333
+Mphasis,2023-07,fold1,2023,12-step,10,Naive,50.0,110.0
+Mphasis,2023-07,fold1,2023,12-step,10,Seasonal naive,50.0,113.0
+Mphasis,2023-07,fold1,2023,12-step,10,3-month average,50.0,130.333
+Mphasis,2023-08,fold1,2023,1-step,1,Naive,113.0,50.0
+Mphasis,2023-08,fold1,2023,1-step,1,Seasonal naive,113.0,168.0
+Mphasis,2023-08,fold1,2023,1-step,1,3-month average,113.0,124.0
+Mphasis,2023-08,fold1,2023,12-step,11,Naive,113.0,110.0
+Mphasis,2023-08,fold1,2023,12-step,11,Seasonal naive,113.0,168.0
+Mphasis,2023-08,fold1,2023,12-step,11,3-month average,113.0,130.333
+Mphasis,2023-09,fold1,2023,1-step,1,Naive,121.0,113.0
+Mphasis,2023-09,fold1,2023,1-step,1,Seasonal naive,121.0,110.0
+Mphasis,2023-09,fold1,2023,1-step,1,3-month average,121.0,93.333
+Mphasis,2023-09,fold1,2023,12-step,12,Naive,121.0,110.0
+Mphasis,2023-09,fold1,2023,12-step,12,Seasonal naive,121.0,110.0
+Mphasis,2023-09,fold1,2023,12-step,12,3-month average,121.0,130.333
+Atos Syntel,2022-10,fold1,2023,1-step,1,Naive,38.0,35.0
+Atos Syntel,2022-10,fold1,2023,1-step,1,Seasonal naive,38.0,86.0
+Atos Syntel,2022-10,fold1,2023,1-step,1,3-month average,38.0,37.333
+Atos Syntel,2022-10,fold1,2023,12-step,1,Naive,38.0,35.0
+Atos Syntel,2022-10,fold1,2023,12-step,1,Seasonal naive,38.0,86.0
+Atos Syntel,2022-10,fold1,2023,12-step,1,3-month average,38.0,37.333
+Atos Syntel,2022-11,fold1,2023,1-step,1,Naive,30.0,38.0
+Atos Syntel,2022-11,fold1,2023,1-step,1,Seasonal naive,30.0,74.0
+Atos Syntel,2022-11,fold1,2023,1-step,1,3-month average,30.0,35.667
+Atos Syntel,2022-11,fold1,2023,12-step,2,Naive,30.0,35.0
+Atos Syntel,2022-11,fold1,2023,12-step,2,Seasonal naive,30.0,74.0
+Atos Syntel,2022-11,fold1,2023,12-step,2,3-month average,30.0,37.333
+Atos Syntel,2022-12,fold1,2023,1-step,1,Naive,33.0,30.0
+Atos Syntel,2022-12,fold1,2023,1-step,1,Seasonal naive,33.0,75.0
+Atos Syntel,2022-12,fold1,2023,1-step,1,3-month average,33.0,34.333
+Atos Syntel,2022-12,fold1,2023,12-step,3,Naive,33.0,35.0
+Atos Syntel,2022-12,fold1,2023,12-step,3,Seasonal naive,33.0,75.0
+Atos Syntel,2022-12,fold1,2023,12-step,3,3-month average,33.0,37.333
+Atos Syntel,2023-01,fold1,2023,1-step,1,Naive,37.0,33.0
+Atos Syntel,2023-01,fold1,2023,1-step,1,Seasonal naive,37.0,50.0
+Atos Syntel,2023-01,fold1,2023,1-step,1,3-month average,37.0,33.667
+Atos Syntel,2023-01,fold1,2023,12-step,4,Naive,37.0,35.0
+Atos Syntel,2023-01,fold1,2023,12-step,4,Seasonal naive,37.0,50.0
+Atos Syntel,2023-01,fold1,2023,12-step,4,3-month average,37.0,37.333
+Atos Syntel,2023-02,fold1,2023,1-step,1,Naive,52.0,37.0
+Atos Syntel,2023-02,fold1,2023,1-step,1,Seasonal naive,52.0,70.0
+Atos Syntel,2023-02,fold1,2023,1-step,1,3-month average,52.0,33.333
+Atos Syntel,2023-02,fold1,2023,12-step,5,Naive,52.0,35.0
+Atos Syntel,2023-02,fold1,2023,12-step,5,Seasonal naive,52.0,70.0
+Atos Syntel,2023-02,fold1,2023,12-step,5,3-month average,52.0,37.333
+Atos Syntel,2023-03,fold1,2023,1-step,1,Naive,39.0,52.0
+Atos Syntel,2023-03,fold1,2023,1-step,1,Seasonal naive,39.0,56.0
+Atos Syntel,2023-03,fold1,2023,1-step,1,3-month average,39.0,40.667
+Atos Syntel,2023-03,fold1,2023,12-step,6,Naive,39.0,35.0
+Atos Syntel,2023-03,fold1,2023,12-step,6,Seasonal naive,39.0,56.0
+Atos Syntel,2023-03,fold1,2023,12-step,6,3-month average,39.0,37.333
+Atos Syntel,2023-04,fold1,2023,1-step,1,Naive,31.0,39.0
+Atos Syntel,2023-04,fold1,2023,1-step,1,Seasonal naive,31.0,37.0
+Atos Syntel,2023-04,fold1,2023,1-step,1,3-month average,31.0,42.667
+Atos Syntel,2023-04,fold1,2023,12-step,7,Naive,31.0,35.0
+Atos Syntel,2023-04,fold1,2023,12-step,7,Seasonal naive,31.0,37.0
+Atos Syntel,2023-04,fold1,2023,12-step,7,3-month average,31.0,37.333
+Atos Syntel,2023-05,fold1,2023,1-step,1,Naive,50.0,31.0
+Atos Syntel,2023-05,fold1,2023,1-step,1,Seasonal naive,50.0,155.0
+Atos Syntel,2023-05,fold1,2023,1-step,1,3-month average,50.0,40.667
+Atos Syntel,2023-05,fold1,2023,12-step,8,Naive,50.0,35.0
+Atos Syntel,2023-05,fold1,2023,12-step,8,Seasonal naive,50.0,155.0
+Atos Syntel,2023-05,fold1,2023,12-step,8,3-month average,50.0,37.333
+Atos Syntel,2023-06,fold1,2023,1-step,1,Naive,55.0,50.0
+Atos Syntel,2023-06,fold1,2023,1-step,1,Seasonal naive,55.0,183.0
+Atos Syntel,2023-06,fold1,2023,1-step,1,3-month average,55.0,40.0
+Atos Syntel,2023-06,fold1,2023,12-step,9,Naive,55.0,35.0
+Atos Syntel,2023-06,fold1,2023,12-step,9,Seasonal naive,55.0,183.0
+Atos Syntel,2023-06,fold1,2023,12-step,9,3-month average,55.0,37.333
+Atos Syntel,2023-07,fold1,2023,1-step,1,Naive,59.0,55.0
+Atos Syntel,2023-07,fold1,2023,1-step,1,Seasonal naive,59.0,43.0
+Atos Syntel,2023-07,fold1,2023,1-step,1,3-month average,59.0,45.333
+Atos Syntel,2023-07,fold1,2023,12-step,10,Naive,59.0,35.0
+Atos Syntel,2023-07,fold1,2023,12-step,10,Seasonal naive,59.0,43.0
+Atos Syntel,2023-07,fold1,2023,12-step,10,3-month average,59.0,37.333
+Atos Syntel,2023-08,fold1,2023,1-step,1,Naive,61.0,59.0
+Atos Syntel,2023-08,fold1,2023,1-step,1,Seasonal naive,61.0,34.0
+Atos Syntel,2023-08,fold1,2023,1-step,1,3-month average,61.0,54.667
+Atos Syntel,2023-08,fold1,2023,12-step,11,Naive,61.0,35.0
+Atos Syntel,2023-08,fold1,2023,12-step,11,Seasonal naive,61.0,34.0
+Atos Syntel,2023-08,fold1,2023,12-step,11,3-month average,61.0,37.333
+Atos Syntel,2023-09,fold1,2023,1-step,1,Naive,51.0,61.0
+Atos Syntel,2023-09,fold1,2023,1-step,1,Seasonal naive,51.0,35.0
+Atos Syntel,2023-09,fold1,2023,1-step,1,3-month average,51.0,58.333
+Atos Syntel,2023-09,fold1,2023,12-step,12,Naive,51.0,35.0
+Atos Syntel,2023-09,fold1,2023,12-step,12,Seasonal naive,51.0,35.0
+Atos Syntel,2023-09,fold1,2023,12-step,12,3-month average,51.0,37.333
+Deloitte,2022-10,fold1,2023,12-step,1,ETS,529.0,519.205
+Deloitte,2022-10,fold1,2023,1-step,1,ETS,529.0,519.205
+Deloitte,2022-11,fold1,2023,12-step,2,ETS,582.0,557.233
+Deloitte,2022-11,fold1,2023,1-step,1,ETS,582.0,562.506
+Deloitte,2022-12,fold1,2023,12-step,3,ETS,486.0,672.726
+Deloitte,2022-12,fold1,2023,1-step,1,ETS,486.0,693.395
+Deloitte,2023-01,fold1,2023,12-step,4,ETS,455.0,605.665
+Deloitte,2023-01,fold1,2023,1-step,1,ETS,455.0,527.07
+Deloitte,2023-02,fold1,2023,12-step,5,ETS,532.0,838.79
+Deloitte,2023-02,fold1,2023,1-step,1,ETS,532.0,637.35
+Deloitte,2023-03,fold1,2023,12-step,6,ETS,566.0,1282.377
+Deloitte,2023-03,fold1,2023,1-step,1,ETS,566.0,820.208
+Deloitte,2023-04,fold1,2023,12-step,7,ETS,493.0,832.447
+Deloitte,2023-04,fold1,2023,1-step,1,ETS,493.0,397.489
+Deloitte,2023-05,fold1,2023,12-step,8,ETS,795.0,982.262
+Deloitte,2023-05,fold1,2023,1-step,1,ETS,795.0,444.474
+Deloitte,2023-06,fold1,2023,12-step,9,ETS,435.0,1030.102
+Deloitte,2023-06,fold1,2023,1-step,1,ETS,435.0,567.832
+Deloitte,2023-07,fold1,2023,12-step,10,ETS,435.0,640.278
+Deloitte,2023-07,fold1,2023,1-step,1,ETS,435.0,318.807
+Deloitte,2023-08,fold1,2023,12-step,11,ETS,544.0,654.61
+Deloitte,2023-08,fold1,2023,1-step,1,ETS,544.0,372.06
+Deloitte,2023-09,fold1,2023,12-step,12,ETS,770.0,625.79
+Deloitte,2023-09,fold1,2023,1-step,1,ETS,770.0,448.551
+Kforce,2022-10,fold1,2023,12-step,1,ETS,450.0,834.634
+Kforce,2022-10,fold1,2023,1-step,1,ETS,450.0,834.634
+Kforce,2022-11,fold1,2023,12-step,2,ETS,370.0,275.734
+Kforce,2022-11,fold1,2023,1-step,1,ETS,370.0,275.717
+Kforce,2022-12,fold1,2023,12-step,3,ETS,440.0,593.31
+Kforce,2022-12,fold1,2023,1-step,1,ETS,440.0,593.291
+Kforce,2023-01,fold1,2023,12-step,4,ETS,410.0,497.226
+Kforce,2023-01,fold1,2023,1-step,1,ETS,410.0,497.195
+Kforce,2023-02,fold1,2023,12-step,5,ETS,640.0,677.791
+Kforce,2023-02,fold1,2023,1-step,1,ETS,640.0,677.736
+Kforce,2023-03,fold1,2023,12-step,6,ETS,680.0,825.887
+Kforce,2023-03,fold1,2023,1-step,1,ETS,680.0,825.815
+Kforce,2023-04,fold1,2023,12-step,7,ETS,740.0,1276.214
+Kforce,2023-04,fold1,2023,1-step,1,ETS,740.0,1276.077
+Kforce,2023-05,fold1,2023,12-step,8,ETS,600.0,1015.412
+Kforce,2023-05,fold1,2023,1-step,1,ETS,600.0,1015.248
+Kforce,2023-06,fold1,2023,12-step,9,ETS,450.0,855.196
+Kforce,2023-06,fold1,2023,1-step,1,ETS,450.0,855.013
+Kforce,2023-07,fold1,2023,12-step,10,ETS,670.0,833.346
+Kforce,2023-07,fold1,2023,1-step,1,ETS,670.0,833.115
+Kforce,2023-08,fold1,2023,12-step,11,ETS,600.0,862.194
+Kforce,2023-08,fold1,2023,1-step,1,ETS,600.0,861.936
+Kforce,2023-09,fold1,2023,12-step,12,ETS,1030.0,836.513
+Kforce,2023-09,fold1,2023,1-step,1,ETS,1030.0,836.232
+Ernst & Young,2022-10,fold1,2023,12-step,1,ETS,296.0,503.893
+Ernst & Young,2022-10,fold1,2023,1-step,1,ETS,296.0,503.893
+Ernst & Young,2022-11,fold1,2023,12-step,2,ETS,365.0,757.181
+Ernst & Young,2022-11,fold1,2023,1-step,1,ETS,365.0,598.047
+Ernst & Young,2022-12,fold1,2023,12-step,3,ETS,538.0,639.817
+Ernst & Young,2022-12,fold1,2023,1-step,1,ETS,538.0,389.56
+Ernst & Young,2023-01,fold1,2023,12-step,4,ETS,734.0,645.102
+Ernst & Young,2023-01,fold1,2023,1-step,1,ETS,734.0,421.064
+Ernst & Young,2023-02,fold1,2023,12-step,5,ETS,1077.0,1107.5
+Ernst & Young,2023-02,fold1,2023,1-step,1,ETS,1077.0,889.289
+Ernst & Young,2023-03,fold1,2023,12-step,6,ETS,823.0,1501.296
+Ernst & Young,2023-03,fold1,2023,1-step,1,ETS,823.0,1322.99
+Ernst & Young,2023-04,fold1,2023,12-step,7,ETS,228.0,705.101
+Ernst & Young,2023-04,fold1,2023,1-step,1,ETS,228.0,514.186
+Ernst & Young,2023-05,fold1,2023,12-step,8,ETS,276.0,447.814
+Ernst & Young,2023-05,fold1,2023,1-step,1,ETS,276.0,223.5
+Ernst & Young,2023-06,fold1,2023,12-step,9,ETS,260.0,630.076
+Ernst & Young,2023-06,fold1,2023,1-step,1,ETS,260.0,319.62
+Ernst & Young,2023-07,fold1,2023,12-step,10,ETS,230.0,561.379
+Ernst & Young,2023-07,fold1,2023,1-step,1,ETS,230.0,246.592
+Ernst & Young,2023-08,fold1,2023,12-step,11,ETS,258.0,441.719
+Ernst & Young,2023-08,fold1,2023,1-step,1,ETS,258.0,176.771
+Ernst & Young,2023-09,fold1,2023,12-step,12,ETS,303.0,546.795
+Ernst & Young,2023-09,fold1,2023,1-step,1,ETS,303.0,244.08
+CGI,2022-10,fold1,2023,12-step,1,ETS,59.0,98.871
+CGI,2022-10,fold1,2023,1-step,1,ETS,59.0,98.871
+CGI,2022-11,fold1,2023,12-step,2,ETS,65.0,22.854
+CGI,2022-11,fold1,2023,1-step,1,ETS,65.0,22.853
+CGI,2022-12,fold1,2023,12-step,3,ETS,45.0,25.275
+CGI,2022-12,fold1,2023,1-step,1,ETS,45.0,25.276
+CGI,2023-01,fold1,2023,12-step,4,ETS,57.0,37.562
+CGI,2023-01,fold1,2023,1-step,1,ETS,57.0,37.566
+CGI,2023-02,fold1,2023,12-step,5,ETS,53.0,55.087
+CGI,2023-02,fold1,2023,1-step,1,ETS,53.0,55.095
+CGI,2023-03,fold1,2023,12-step,6,ETS,73.0,53.244
+CGI,2023-03,fold1,2023,1-step,1,ETS,73.0,53.252
+CGI,2023-04,fold1,2023,12-step,7,ETS,91.0,74.015
+CGI,2023-04,fold1,2023,1-step,1,ETS,91.0,74.028
+CGI,2023-05,fold1,2023,12-step,8,ETS,1045.0,295.102
+CGI,2023-05,fold1,2023,1-step,1,ETS,1045.0,295.161
+CGI,2023-06,fold1,2023,12-step,9,ETS,240.0,100.975
+CGI,2023-06,fold1,2023,1-step,1,ETS,240.0,101.008
+CGI,2023-07,fold1,2023,12-step,10,ETS,54.0,35.593
+CGI,2023-07,fold1,2023,1-step,1,ETS,54.0,35.608
+CGI,2023-08,fold1,2023,12-step,11,ETS,62.0,39.157
+CGI,2023-08,fold1,2023,1-step,1,ETS,62.0,39.176
+CGI,2023-09,fold1,2023,12-step,12,ETS,314.0,56.106
+CGI,2023-09,fold1,2023,1-step,1,ETS,314.0,56.135
+Zensar,2022-10,fold1,2023,12-step,1,ETS,9.0,6.172
+Zensar,2022-10,fold1,2023,1-step,1,ETS,9.0,6.172
+Zensar,2022-11,fold1,2023,12-step,2,ETS,3.0,3.515
+Zensar,2022-11,fold1,2023,1-step,1,ETS,3.0,3.515
+Zensar,2022-12,fold1,2023,12-step,3,ETS,9.0,1.923
+Zensar,2022-12,fold1,2023,1-step,1,ETS,9.0,1.923
+Zensar,2023-01,fold1,2023,12-step,4,ETS,5.0,6.643
+Zensar,2023-01,fold1,2023,1-step,1,ETS,5.0,6.644
+Zensar,2023-02,fold1,2023,12-step,5,ETS,19.0,20.428
+Zensar,2023-02,fold1,2023,1-step,1,ETS,19.0,20.43
+Zensar,2023-03,fold1,2023,12-step,6,ETS,13.0,12.824
+Zensar,2023-03,fold1,2023,1-step,1,ETS,13.0,12.826
+Zensar,2023-04,fold1,2023,12-step,7,ETS,555.0,42.791
+Zensar,2023-04,fold1,2023,1-step,1,ETS,555.0,42.796
+Zensar,2023-05,fold1,2023,12-step,8,ETS,25.0,64.336
+Zensar,2023-05,fold1,2023,1-step,1,ETS,25.0,64.36
+Zensar,2023-06,fold1,2023,12-step,9,ETS,12.0,1080.171
+Zensar,2023-06,fold1,2023,1-step,1,ETS,12.0,1080.47
+Zensar,2023-07,fold1,2023,12-step,10,ETS,0.0,19.886
+Zensar,2023-07,fold1,2023,1-step,1,ETS,0.0,19.883
+Zensar,2023-08,fold1,2023,12-step,11,ETS,4.0,15.141
+Zensar,2023-08,fold1,2023,1-step,1,ETS,4.0,15.134
+Zensar,2023-09,fold1,2023,12-step,12,ETS,10.0,10.859
+Zensar,2023-09,fold1,2023,1-step,1,ETS,10.0,10.852
+DXC Technology (CSC),2022-10,fold1,2023,12-step,1,ETS,18.0,12.616
+DXC Technology (CSC),2022-10,fold1,2023,1-step,1,ETS,18.0,12.616
+DXC Technology (CSC),2022-11,fold1,2023,12-step,2,ETS,15.0,16.749
+DXC Technology (CSC),2022-11,fold1,2023,1-step,1,ETS,15.0,16.75
+DXC Technology (CSC),2022-12,fold1,2023,12-step,3,ETS,10.0,13.842
+DXC Technology (CSC),2022-12,fold1,2023,1-step,1,ETS,10.0,13.843
+DXC Technology (CSC),2023-01,fold1,2023,12-step,4,ETS,13.0,10.094
+DXC Technology (CSC),2023-01,fold1,2023,1-step,1,ETS,13.0,10.094
+DXC Technology (CSC),2023-02,fold1,2023,12-step,5,ETS,9.0,30.267
+DXC Technology (CSC),2023-02,fold1,2023,1-step,1,ETS,9.0,30.268
+DXC Technology (CSC),2023-03,fold1,2023,12-step,6,ETS,17.0,64.422
+DXC Technology (CSC),2023-03,fold1,2023,1-step,1,ETS,17.0,64.416
+DXC Technology (CSC),2023-04,fold1,2023,12-step,7,ETS,37.0,27.235
+DXC Technology (CSC),2023-04,fold1,2023,1-step,1,ETS,37.0,27.228
+DXC Technology (CSC),2023-05,fold1,2023,12-step,8,ETS,260.0,10.162
+DXC Technology (CSC),2023-05,fold1,2023,1-step,1,ETS,260.0,10.16
+DXC Technology (CSC),2023-06,fold1,2023,12-step,9,ETS,56.0,44.77
+DXC Technology (CSC),2023-06,fold1,2023,1-step,1,ETS,56.0,44.775
+DXC Technology (CSC),2023-07,fold1,2023,12-step,10,ETS,28.0,11.81
+DXC Technology (CSC),2023-07,fold1,2023,1-step,1,ETS,28.0,11.812
+DXC Technology (CSC),2023-08,fold1,2023,12-step,11,ETS,20.0,11.559
+DXC Technology (CSC),2023-08,fold1,2023,1-step,1,ETS,20.0,11.561
+DXC Technology (CSC),2023-09,fold1,2023,12-step,12,ETS,24.0,8.953
+DXC Technology (CSC),2023-09,fold1,2023,1-step,1,ETS,24.0,8.955
+IBM,2022-10,fold1,2023,12-step,1,ETS,124.0,66.425
+IBM,2022-10,fold1,2023,1-step,1,ETS,124.0,66.425
+IBM,2022-11,fold1,2023,12-step,2,ETS,134.0,91.96
+IBM,2022-11,fold1,2023,1-step,1,ETS,134.0,151.954
+IBM,2022-12,fold1,2023,12-step,3,ETS,110.0,125.226
+IBM,2022-12,fold1,2023,1-step,1,ETS,110.0,186.796
+IBM,2023-01,fold1,2023,12-step,4,ETS,117.0,177.423
+IBM,2023-01,fold1,2023,1-step,1,ETS,117.0,172.694
+IBM,2023-02,fold1,2023,12-step,5,ETS,154.0,142.08
+IBM,2023-02,fold1,2023,1-step,1,ETS,154.0,100.968
+IBM,2023-03,fold1,2023,12-step,6,ETS,158.0,217.607
+IBM,2023-03,fold1,2023,1-step,1,ETS,158.0,217.396
+IBM,2023-04,fold1,2023,12-step,7,ETS,157.0,237.532
+IBM,2023-04,fold1,2023,1-step,1,ETS,157.0,183.47
+IBM,2023-05,fold1,2023,12-step,8,ETS,575.0,363.752
+IBM,2023-05,fold1,2023,1-step,1,ETS,575.0,247.944
+IBM,2023-06,fold1,2023,12-step,9,ETS,264.0,263.683
+IBM,2023-06,fold1,2023,1-step,1,ETS,264.0,354.394
+IBM,2023-07,fold1,2023,12-step,10,ETS,97.0,84.693
+IBM,2023-07,fold1,2023,1-step,1,ETS,97.0,89.806
+IBM,2023-08,fold1,2023,12-step,11,ETS,164.0,116.965
+IBM,2023-08,fold1,2023,1-step,1,ETS,164.0,131.934
+IBM,2023-09,fold1,2023,12-step,12,ETS,229.0,159.598
+IBM,2023-09,fold1,2023,1-step,1,ETS,229.0,214.443
+LTIMindtree,2022-10,fold1,2023,12-step,1,ETS,165.0,174.258
+LTIMindtree,2022-10,fold1,2023,1-step,1,ETS,165.0,174.258
+LTIMindtree,2022-11,fold1,2023,12-step,2,ETS,126.0,82.327
+LTIMindtree,2022-11,fold1,2023,1-step,1,ETS,126.0,82.327
+LTIMindtree,2022-12,fold1,2023,12-step,3,ETS,138.0,198.363
+LTIMindtree,2022-12,fold1,2023,1-step,1,ETS,138.0,198.37
+LTIMindtree,2023-01,fold1,2023,12-step,4,ETS,139.0,165.831
+LTIMindtree,2023-01,fold1,2023,1-step,1,ETS,139.0,165.831
+LTIMindtree,2023-02,fold1,2023,12-step,5,ETS,172.0,202.981
+LTIMindtree,2023-02,fold1,2023,1-step,1,ETS,172.0,202.978
+LTIMindtree,2023-03,fold1,2023,12-step,6,ETS,187.0,202.163
+LTIMindtree,2023-03,fold1,2023,1-step,1,ETS,187.0,202.156
+LTIMindtree,2023-04,fold1,2023,12-step,7,ETS,113.0,169.733
+LTIMindtree,2023-04,fold1,2023,1-step,1,ETS,113.0,169.726
+LTIMindtree,2023-05,fold1,2023,12-step,8,ETS,494.0,316.4
+LTIMindtree,2023-05,fold1,2023,1-step,1,ETS,494.0,316.375
+LTIMindtree,2023-06,fold1,2023,12-step,9,ETS,309.0,462.0
+LTIMindtree,2023-06,fold1,2023,1-step,1,ETS,309.0,461.982
+LTIMindtree,2023-07,fold1,2023,12-step,10,ETS,139.0,192.407
+LTIMindtree,2023-07,fold1,2023,1-step,1,ETS,139.0,192.392
+LTIMindtree,2023-08,fold1,2023,12-step,11,ETS,177.0,224.033
+LTIMindtree,2023-08,fold1,2023,1-step,1,ETS,177.0,224.008
+LTIMindtree,2023-09,fold1,2023,12-step,12,ETS,428.0,204.755
+LTIMindtree,2023-09,fold1,2023,1-step,1,ETS,428.0,204.728
+Mphasis,2022-10,fold1,2023,12-step,1,ETS,62.0,103.369
+Mphasis,2022-10,fold1,2023,1-step,1,ETS,62.0,103.369
+Mphasis,2022-11,fold1,2023,12-step,2,ETS,76.0,77.03
+Mphasis,2022-11,fold1,2023,1-step,1,ETS,76.0,77.026
+Mphasis,2022-12,fold1,2023,12-step,3,ETS,88.0,178.569
+Mphasis,2022-12,fold1,2023,1-step,1,ETS,88.0,178.56
+Mphasis,2023-01,fold1,2023,12-step,4,ETS,75.0,219.071
+Mphasis,2023-01,fold1,2023,1-step,1,ETS,75.0,219.045
+Mphasis,2023-02,fold1,2023,12-step,5,ETS,92.0,162.356
+Mphasis,2023-02,fold1,2023,1-step,1,ETS,92.0,162.319
+Mphasis,2023-03,fold1,2023,12-step,6,ETS,145.0,142.774
+Mphasis,2023-03,fold1,2023,1-step,1,ETS,145.0,142.733
+Mphasis,2023-04,fold1,2023,12-step,7,ETS,99.0,96.654
+Mphasis,2023-04,fold1,2023,1-step,1,ETS,99.0,96.627
+Mphasis,2023-05,fold1,2023,12-step,8,ETS,205.0,140.323
+Mphasis,2023-05,fold1,2023,1-step,1,ETS,205.0,140.284
+Mphasis,2023-06,fold1,2023,12-step,9,ETS,117.0,243.405
+Mphasis,2023-06,fold1,2023,1-step,1,ETS,117.0,243.346
+Mphasis,2023-07,fold1,2023,12-step,10,ETS,50.0,145.363
+Mphasis,2023-07,fold1,2023,1-step,1,ETS,50.0,145.316
+Mphasis,2023-08,fold1,2023,12-step,11,ETS,113.0,160.348
+Mphasis,2023-08,fold1,2023,1-step,1,ETS,113.0,160.28
+Mphasis,2023-09,fold1,2023,12-step,12,ETS,121.0,123.873
+Mphasis,2023-09,fold1,2023,1-step,1,ETS,121.0,123.816
+Atos Syntel,2022-10,fold1,2023,12-step,1,ETS,38.0,50.964
+Atos Syntel,2022-10,fold1,2023,1-step,1,ETS,38.0,50.964
+Atos Syntel,2022-11,fold1,2023,12-step,2,ETS,30.0,46.565
+Atos Syntel,2022-11,fold1,2023,1-step,1,ETS,30.0,46.563
+Atos Syntel,2022-12,fold1,2023,12-step,3,ETS,33.0,63.956
+Atos Syntel,2022-12,fold1,2023,1-step,1,ETS,33.0,63.952
+Atos Syntel,2023-01,fold1,2023,12-step,4,ETS,37.0,44.274
+Atos Syntel,2023-01,fold1,2023,1-step,1,ETS,37.0,44.268
+Atos Syntel,2023-02,fold1,2023,12-step,5,ETS,52.0,52.766
+Atos Syntel,2023-02,fold1,2023,1-step,1,ETS,52.0,52.758
+Atos Syntel,2023-03,fold1,2023,12-step,6,ETS,39.0,43.062
+Atos Syntel,2023-03,fold1,2023,1-step,1,ETS,39.0,43.055
+Atos Syntel,2023-04,fold1,2023,12-step,7,ETS,31.0,38.244
+Atos Syntel,2023-04,fold1,2023,1-step,1,ETS,31.0,38.237
+Atos Syntel,2023-05,fold1,2023,12-step,8,ETS,50.0,110.934
+Atos Syntel,2023-05,fold1,2023,1-step,1,ETS,50.0,110.914
+Atos Syntel,2023-06,fold1,2023,12-step,9,ETS,55.0,78.366
+Atos Syntel,2023-06,fold1,2023,1-step,1,ETS,55.0,78.345
+Atos Syntel,2023-07,fold1,2023,12-step,10,ETS,59.0,39.511
+Atos Syntel,2023-07,fold1,2023,1-step,1,ETS,59.0,39.499
+Atos Syntel,2023-08,fold1,2023,12-step,11,ETS,61.0,36.716
+Atos Syntel,2023-08,fold1,2023,1-step,1,ETS,61.0,36.706
+Atos Syntel,2023-09,fold1,2023,12-step,12,ETS,51.0,38.17
+Atos Syntel,2023-09,fold1,2023,1-step,1,ETS,51.0,38.162
+Deloitte,2022-10,fold1,2023,12-step,1,SARIMA,529.0,582.783
+Deloitte,2022-10,fold1,2023,1-step,1,SARIMA,529.0,582.783
+Deloitte,2022-11,fold1,2023,12-step,2,SARIMA,582.0,627.574
+Deloitte,2022-11,fold1,2023,1-step,1,SARIMA,582.0,578.182
+Deloitte,2022-12,fold1,2023,12-step,3,SARIMA,486.0,697.746
+Deloitte,2022-12,fold1,2023,1-step,1,SARIMA,486.0,654.605
+Deloitte,2023-01,fold1,2023,12-step,4,SARIMA,455.0,705.967
+Deloitte,2023-01,fold1,2023,1-step,1,SARIMA,455.0,519.766
+Deloitte,2023-02,fold1,2023,12-step,5,SARIMA,532.0,760.232
+Deloitte,2023-02,fold1,2023,1-step,1,SARIMA,532.0,524.137
+Deloitte,2023-03,fold1,2023,12-step,6,SARIMA,566.0,812.185
+Deloitte,2023-03,fold1,2023,1-step,1,SARIMA,566.0,600.349
+Deloitte,2023-04,fold1,2023,12-step,7,SARIMA,493.0,833.416
+Deloitte,2023-04,fold1,2023,1-step,1,SARIMA,493.0,613.868
+Deloitte,2023-05,fold1,2023,12-step,8,SARIMA,795.0,944.387
+Deloitte,2023-05,fold1,2023,1-step,1,SARIMA,795.0,605.527
+Deloitte,2023-06,fold1,2023,12-step,9,SARIMA,435.0,868.825
+Deloitte,2023-06,fold1,2023,1-step,1,SARIMA,435.0,750.943
+Deloitte,2023-07,fold1,2023,12-step,10,SARIMA,435.0,820.746
+Deloitte,2023-07,fold1,2023,1-step,1,SARIMA,435.0,456.898
+Deloitte,2023-08,fold1,2023,12-step,11,SARIMA,544.0,880.326
+Deloitte,2023-08,fold1,2023,1-step,1,SARIMA,544.0,514.32
+Deloitte,2023-09,fold1,2023,12-step,12,SARIMA,770.0,804.044
+Deloitte,2023-09,fold1,2023,1-step,1,SARIMA,770.0,534.891
+Kforce,2022-10,fold1,2023,12-step,1,SARIMA,450.0,534.721
+Kforce,2022-10,fold1,2023,1-step,1,SARIMA,450.0,534.721
+Kforce,2022-11,fold1,2023,12-step,2,SARIMA,370.0,549.162
+Kforce,2022-11,fold1,2023,1-step,1,SARIMA,370.0,530.528
+Kforce,2022-12,fold1,2023,12-step,3,SARIMA,440.0,579.024
+Kforce,2022-12,fold1,2023,1-step,1,SARIMA,440.0,535.036
+Kforce,2023-01,fold1,2023,12-step,4,SARIMA,410.0,376.113
+Kforce,2023-01,fold1,2023,1-step,1,SARIMA,410.0,355.986
+Kforce,2023-02,fold1,2023,12-step,5,SARIMA,640.0,632.456
+Kforce,2023-02,fold1,2023,1-step,1,SARIMA,640.0,643.461
+Kforce,2023-03,fold1,2023,12-step,6,SARIMA,680.0,620.02
+Kforce,2023-03,fold1,2023,1-step,1,SARIMA,680.0,621.493
+Kforce,2023-04,fold1,2023,12-step,7,SARIMA,740.0,758.165
+Kforce,2023-04,fold1,2023,1-step,1,SARIMA,740.0,772.305
+Kforce,2023-05,fold1,2023,12-step,8,SARIMA,600.0,797.966
+Kforce,2023-05,fold1,2023,1-step,1,SARIMA,600.0,794.102
+Kforce,2023-06,fold1,2023,12-step,9,SARIMA,450.0,651.166
+Kforce,2023-06,fold1,2023,1-step,1,SARIMA,450.0,615.037
+Kforce,2023-07,fold1,2023,12-step,10,SARIMA,670.0,669.523
+Kforce,2023-07,fold1,2023,1-step,1,SARIMA,670.0,621.803
+Kforce,2023-08,fold1,2023,12-step,11,SARIMA,600.0,562.164
+Kforce,2023-08,fold1,2023,1-step,1,SARIMA,600.0,562.244
+Kforce,2023-09,fold1,2023,12-step,12,SARIMA,1030.0,501.476
+Kforce,2023-09,fold1,2023,1-step,1,SARIMA,1030.0,508.059
+Ernst & Young,2022-10,fold1,2023,12-step,1,SARIMA,296.0,468.905
+Ernst & Young,2022-10,fold1,2023,1-step,1,SARIMA,296.0,468.905
+Ernst & Young,2022-11,fold1,2023,12-step,2,SARIMA,365.0,458.301
+Ernst & Young,2022-11,fold1,2023,1-step,1,SARIMA,365.0,325.861
+Ernst & Young,2022-12,fold1,2023,12-step,3,SARIMA,538.0,435.185
+Ernst & Young,2022-12,fold1,2023,1-step,1,SARIMA,538.0,367.598
+Ernst & Young,2023-01,fold1,2023,12-step,4,SARIMA,734.0,400.33
+Ernst & Young,2023-01,fold1,2023,1-step,1,SARIMA,734.0,468.518
+Ernst & Young,2023-02,fold1,2023,12-step,5,SARIMA,1077.0,441.239
+Ernst & Young,2023-02,fold1,2023,1-step,1,SARIMA,1077.0,691.622
+Ernst & Young,2023-03,fold1,2023,12-step,6,SARIMA,823.0,506.75
+Ernst & Young,2023-03,fold1,2023,1-step,1,SARIMA,823.0,982.008
+Ernst & Young,2023-04,fold1,2023,12-step,7,SARIMA,228.0,408.662
+Ernst & Young,2023-04,fold1,2023,1-step,1,SARIMA,228.0,585.588
+Ernst & Young,2023-05,fold1,2023,12-step,8,SARIMA,276.0,351.276
+Ernst & Young,2023-05,fold1,2023,1-step,1,SARIMA,276.0,227.878
+Ernst & Young,2023-06,fold1,2023,12-step,9,SARIMA,260.0,396.05
+Ernst & Young,2023-06,fold1,2023,1-step,1,SARIMA,260.0,331.229
+Ernst & Young,2023-07,fold1,2023,12-step,10,SARIMA,230.0,373.037
+Ernst & Young,2023-07,fold1,2023,1-step,1,SARIMA,230.0,273.045
+Ernst & Young,2023-08,fold1,2023,12-step,11,SARIMA,258.0,358.117
+Ernst & Young,2023-08,fold1,2023,1-step,1,SARIMA,258.0,250.219
+Ernst & Young,2023-09,fold1,2023,12-step,12,SARIMA,303.0,390.947
+Ernst & Young,2023-09,fold1,2023,1-step,1,SARIMA,303.0,306.602
+CGI,2022-10,fold1,2023,12-step,1,SARIMA,59.0,136.412
+CGI,2022-10,fold1,2023,1-step,1,SARIMA,59.0,136.412
+CGI,2022-11,fold1,2023,12-step,2,SARIMA,65.0,122.906
+CGI,2022-11,fold1,2023,1-step,1,SARIMA,65.0,114.753
+CGI,2022-12,fold1,2023,12-step,3,SARIMA,45.0,114.147
+CGI,2022-12,fold1,2023,1-step,1,SARIMA,45.0,108.342
+CGI,2023-01,fold1,2023,12-step,4,SARIMA,57.0,128.352
+CGI,2023-01,fold1,2023,1-step,1,SARIMA,57.0,118.962
+CGI,2023-02,fold1,2023,12-step,5,SARIMA,53.0,129.804
+CGI,2023-02,fold1,2023,1-step,1,SARIMA,53.0,121.464
+CGI,2023-03,fold1,2023,12-step,6,SARIMA,73.0,132.193
+CGI,2023-03,fold1,2023,1-step,1,SARIMA,73.0,122.857
+CGI,2023-04,fold1,2023,12-step,7,SARIMA,91.0,137.103
+CGI,2023-04,fold1,2023,1-step,1,SARIMA,91.0,130.595
+CGI,2023-05,fold1,2023,12-step,8,SARIMA,1045.0,181.628
+CGI,2023-05,fold1,2023,1-step,1,SARIMA,1045.0,175.635
+CGI,2023-06,fold1,2023,12-step,9,SARIMA,240.0,161.101
+CGI,2023-06,fold1,2023,1-step,1,SARIMA,240.0,186.086
+CGI,2023-07,fold1,2023,12-step,10,SARIMA,54.0,117.511
+CGI,2023-07,fold1,2023,1-step,1,SARIMA,54.0,121.435
+CGI,2023-08,fold1,2023,12-step,11,SARIMA,62.0,128.36
+CGI,2023-08,fold1,2023,1-step,1,SARIMA,62.0,120.455
+CGI,2023-09,fold1,2023,12-step,12,SARIMA,314.0,117.511
+CGI,2023-09,fold1,2023,1-step,1,SARIMA,314.0,110.71
+Zensar,2022-10,fold1,2023,12-step,1,SARIMA,9.0,18.347
+Zensar,2022-10,fold1,2023,1-step,1,SARIMA,9.0,18.347
+Zensar,2022-11,fold1,2023,12-step,2,SARIMA,3.0,14.566
+Zensar,2022-11,fold1,2023,1-step,1,SARIMA,3.0,12.23
+Zensar,2022-12,fold1,2023,12-step,3,SARIMA,9.0,7.578
+Zensar,2022-12,fold1,2023,1-step,1,SARIMA,9.0,5.138
+Zensar,2023-01,fold1,2023,12-step,4,SARIMA,5.0,22.949
+Zensar,2023-01,fold1,2023,1-step,1,SARIMA,5.0,23.871
+Zensar,2023-02,fold1,2023,12-step,5,SARIMA,19.0,30.78
+Zensar,2023-02,fold1,2023,1-step,1,SARIMA,19.0,21.598
+Zensar,2023-03,fold1,2023,12-step,6,SARIMA,13.0,31.678
+Zensar,2023-03,fold1,2023,1-step,1,SARIMA,13.0,28.155
+Zensar,2023-04,fold1,2023,12-step,7,SARIMA,555.0,32.949
+Zensar,2023-04,fold1,2023,1-step,1,SARIMA,555.0,26.552
+Zensar,2023-05,fold1,2023,12-step,8,SARIMA,25.0,30.807
+Zensar,2023-05,fold1,2023,1-step,1,SARIMA,25.0,62.336
+Zensar,2023-06,fold1,2023,12-step,9,SARIMA,12.0,123.144
+Zensar,2023-06,fold1,2023,1-step,1,SARIMA,12.0,117.129
+Zensar,2023-07,fold1,2023,12-step,10,SARIMA,0.0,32.113
+Zensar,2023-07,fold1,2023,1-step,1,SARIMA,0.0,17.993
+Zensar,2023-08,fold1,2023,12-step,11,SARIMA,4.0,29.437
+Zensar,2023-08,fold1,2023,1-step,1,SARIMA,4.0,11.852
+Zensar,2023-09,fold1,2023,12-step,12,SARIMA,10.0,16.447
+Zensar,2023-09,fold1,2023,1-step,1,SARIMA,10.0,10.181
+DXC Technology (CSC),2022-10,fold1,2023,12-step,1,SARIMA,18.0,25.478
+DXC Technology (CSC),2022-10,fold1,2023,1-step,1,SARIMA,18.0,25.478
+DXC Technology (CSC),2022-11,fold1,2023,12-step,2,SARIMA,15.0,34.679
+DXC Technology (CSC),2022-11,fold1,2023,1-step,1,SARIMA,15.0,26.577
+DXC Technology (CSC),2022-12,fold1,2023,12-step,3,SARIMA,10.0,46.385
+DXC Technology (CSC),2022-12,fold1,2023,1-step,1,SARIMA,10.0,24.428
+DXC Technology (CSC),2023-01,fold1,2023,12-step,4,SARIMA,13.0,52.462
+DXC Technology (CSC),2023-01,fold1,2023,1-step,1,SARIMA,13.0,16.21
+DXC Technology (CSC),2023-02,fold1,2023,12-step,5,SARIMA,9.0,85.877
+DXC Technology (CSC),2023-02,fold1,2023,1-step,1,SARIMA,9.0,29.707
+DXC Technology (CSC),2023-03,fold1,2023,12-step,6,SARIMA,17.0,106.492
+DXC Technology (CSC),2023-03,fold1,2023,1-step,1,SARIMA,17.0,19.074
+DXC Technology (CSC),2023-04,fold1,2023,12-step,7,SARIMA,37.0,101.428
+DXC Technology (CSC),2023-04,fold1,2023,1-step,1,SARIMA,37.0,24.588
+DXC Technology (CSC),2023-05,fold1,2023,12-step,8,SARIMA,260.0,80.92
+DXC Technology (CSC),2023-05,fold1,2023,1-step,1,SARIMA,260.0,36.944
+DXC Technology (CSC),2023-06,fold1,2023,12-step,9,SARIMA,56.0,151.883
+DXC Technology (CSC),2023-06,fold1,2023,1-step,1,SARIMA,56.0,374.805
+DXC Technology (CSC),2023-07,fold1,2023,12-step,10,SARIMA,28.0,91.074
+DXC Technology (CSC),2023-07,fold1,2023,1-step,1,SARIMA,28.0,41.812
+DXC Technology (CSC),2023-08,fold1,2023,12-step,11,SARIMA,20.0,97.895
+DXC Technology (CSC),2023-08,fold1,2023,1-step,1,SARIMA,20.0,39.341
+DXC Technology (CSC),2023-09,fold1,2023,12-step,12,SARIMA,24.0,92.263
+DXC Technology (CSC),2023-09,fold1,2023,1-step,1,SARIMA,24.0,27.015
+IBM,2022-10,fold1,2023,12-step,1,SARIMA,124.0,154.584
+IBM,2022-10,fold1,2023,1-step,1,SARIMA,124.0,154.584
+IBM,2022-11,fold1,2023,12-step,2,SARIMA,134.0,183.44
+IBM,2022-11,fold1,2023,1-step,1,SARIMA,134.0,160.385
+IBM,2022-12,fold1,2023,12-step,3,SARIMA,110.0,213.471
+IBM,2022-12,fold1,2023,1-step,1,SARIMA,110.0,176.292
+IBM,2023-01,fold1,2023,12-step,4,SARIMA,117.0,204.005
+IBM,2023-01,fold1,2023,1-step,1,SARIMA,117.0,136.168
+IBM,2023-02,fold1,2023,12-step,5,SARIMA,154.0,202.985
+IBM,2023-02,fold1,2023,1-step,1,SARIMA,154.0,144.629
+IBM,2023-03,fold1,2023,12-step,6,SARIMA,158.0,217.825
+IBM,2023-03,fold1,2023,1-step,1,SARIMA,158.0,184.07
+IBM,2023-04,fold1,2023,12-step,7,SARIMA,157.0,232.147
+IBM,2023-04,fold1,2023,1-step,1,SARIMA,157.0,190.871
+IBM,2023-05,fold1,2023,12-step,8,SARIMA,575.0,300.613
+IBM,2023-05,fold1,2023,1-step,1,SARIMA,575.0,236.882
+IBM,2023-06,fold1,2023,12-step,9,SARIMA,264.0,345.243
+IBM,2023-06,fold1,2023,1-step,1,SARIMA,264.0,512.806
+IBM,2023-07,fold1,2023,12-step,10,SARIMA,97.0,211.327
+IBM,2023-07,fold1,2023,1-step,1,SARIMA,97.0,179.365
+IBM,2023-08,fold1,2023,12-step,11,SARIMA,164.0,226.064
+IBM,2023-08,fold1,2023,1-step,1,SARIMA,164.0,140.675
+IBM,2023-09,fold1,2023,12-step,12,SARIMA,229.0,205.701
+IBM,2023-09,fold1,2023,1-step,1,SARIMA,229.0,169.116
+LTIMindtree,2022-10,fold1,2023,12-step,1,SARIMA,165.0,207.418
+LTIMindtree,2022-10,fold1,2023,1-step,1,SARIMA,165.0,207.418
+LTIMindtree,2022-11,fold1,2023,12-step,2,SARIMA,126.0,196.811
+LTIMindtree,2022-11,fold1,2023,1-step,1,SARIMA,126.0,189.656
+LTIMindtree,2022-12,fold1,2023,12-step,3,SARIMA,138.0,219.198
+LTIMindtree,2022-12,fold1,2023,1-step,1,SARIMA,138.0,203.955
+LTIMindtree,2023-01,fold1,2023,12-step,4,SARIMA,139.0,205.245
+LTIMindtree,2023-01,fold1,2023,1-step,1,SARIMA,139.0,190.443
+LTIMindtree,2023-02,fold1,2023,12-step,5,SARIMA,172.0,224.214
+LTIMindtree,2023-02,fold1,2023,1-step,1,SARIMA,172.0,210.522
+LTIMindtree,2023-03,fold1,2023,12-step,6,SARIMA,187.0,219.946
+LTIMindtree,2023-03,fold1,2023,1-step,1,SARIMA,187.0,210.71
+LTIMindtree,2023-04,fold1,2023,12-step,7,SARIMA,113.0,215.919
+LTIMindtree,2023-04,fold1,2023,1-step,1,SARIMA,113.0,210.322
+LTIMindtree,2023-05,fold1,2023,12-step,8,SARIMA,494.0,295.85
+LTIMindtree,2023-05,fold1,2023,1-step,1,SARIMA,494.0,266.49
+LTIMindtree,2023-06,fold1,2023,12-step,9,SARIMA,309.0,236.306
+LTIMindtree,2023-06,fold1,2023,1-step,1,SARIMA,309.0,256.786
+LTIMindtree,2023-07,fold1,2023,12-step,10,SARIMA,139.0,204.368
+LTIMindtree,2023-07,fold1,2023,1-step,1,SARIMA,139.0,213.448
+LTIMindtree,2023-08,fold1,2023,12-step,11,SARIMA,177.0,203.751
+LTIMindtree,2023-08,fold1,2023,1-step,1,SARIMA,177.0,191.436
+LTIMindtree,2023-09,fold1,2023,12-step,12,SARIMA,428.0,206.188
+LTIMindtree,2023-09,fold1,2023,1-step,1,SARIMA,428.0,201.545
+Mphasis,2022-10,fold1,2023,12-step,1,SARIMA,62.0,113.401
+Mphasis,2022-10,fold1,2023,1-step,1,SARIMA,62.0,113.401
+Mphasis,2022-11,fold1,2023,12-step,2,SARIMA,76.0,111.854
+Mphasis,2022-11,fold1,2023,1-step,1,SARIMA,76.0,93.983
+Mphasis,2022-12,fold1,2023,12-step,3,SARIMA,88.0,110.229
+Mphasis,2022-12,fold1,2023,1-step,1,SARIMA,88.0,98.595
+Mphasis,2023-01,fold1,2023,12-step,4,SARIMA,75.0,115.288
+Mphasis,2023-01,fold1,2023,1-step,1,SARIMA,75.0,108.032
+Mphasis,2023-02,fold1,2023,12-step,5,SARIMA,92.0,114.553
+Mphasis,2023-02,fold1,2023,1-step,1,SARIMA,92.0,101.188
+Mphasis,2023-03,fold1,2023,12-step,6,SARIMA,145.0,113.815
+Mphasis,2023-03,fold1,2023,1-step,1,SARIMA,145.0,106.832
+Mphasis,2023-04,fold1,2023,12-step,7,SARIMA,99.0,113.661
+Mphasis,2023-04,fold1,2023,1-step,1,SARIMA,99.0,121.906
+Mphasis,2023-05,fold1,2023,12-step,8,SARIMA,205.0,116.708
+Mphasis,2023-05,fold1,2023,1-step,1,SARIMA,205.0,112.146
+Mphasis,2023-06,fold1,2023,12-step,9,SARIMA,117.0,116.709
+Mphasis,2023-06,fold1,2023,1-step,1,SARIMA,117.0,137.371
+Mphasis,2023-07,fold1,2023,12-step,10,SARIMA,50.0,113.015
+Mphasis,2023-07,fold1,2023,1-step,1,SARIMA,50.0,113.096
+Mphasis,2023-08,fold1,2023,12-step,11,SARIMA,113.0,116.826
+Mphasis,2023-08,fold1,2023,1-step,1,SARIMA,113.0,92.385
+Mphasis,2023-09,fold1,2023,12-step,12,SARIMA,121.0,112.761
+Mphasis,2023-09,fold1,2023,1-step,1,SARIMA,121.0,111.681
+Atos Syntel,2022-10,fold1,2023,12-step,1,SARIMA,38.0,54.817
+Atos Syntel,2022-10,fold1,2023,1-step,1,SARIMA,38.0,54.817
+Atos Syntel,2022-11,fold1,2023,12-step,2,SARIMA,30.0,62.821
+Atos Syntel,2022-11,fold1,2023,1-step,1,SARIMA,30.0,51.519
+Atos Syntel,2022-12,fold1,2023,12-step,3,SARIMA,33.0,71.203
+Atos Syntel,2022-12,fold1,2023,1-step,1,SARIMA,33.0,47.76
+Atos Syntel,2023-01,fold1,2023,12-step,4,SARIMA,37.0,61.055
+Atos Syntel,2023-01,fold1,2023,1-step,1,SARIMA,37.0,40.206
+Atos Syntel,2023-02,fold1,2023,12-step,5,SARIMA,52.0,75.741
+Atos Syntel,2023-02,fold1,2023,1-step,1,SARIMA,52.0,57.781
+Atos Syntel,2023-03,fold1,2023,12-step,6,SARIMA,39.0,68.472
+Atos Syntel,2023-03,fold1,2023,1-step,1,SARIMA,39.0,55.809
+Atos Syntel,2023-04,fold1,2023,12-step,7,SARIMA,31.0,55.423
+Atos Syntel,2023-04,fold1,2023,1-step,1,SARIMA,31.0,40.794
+Atos Syntel,2023-05,fold1,2023,12-step,8,SARIMA,50.0,120.32
+Atos Syntel,2023-05,fold1,2023,1-step,1,SARIMA,50.0,88.131
+Atos Syntel,2023-06,fold1,2023,12-step,9,SARIMA,55.0,131.99
+Atos Syntel,2023-06,fold1,2023,1-step,1,SARIMA,55.0,82.025
+Atos Syntel,2023-07,fold1,2023,12-step,10,SARIMA,59.0,60.678
+Atos Syntel,2023-07,fold1,2023,1-step,1,SARIMA,59.0,37.54
+Atos Syntel,2023-08,fold1,2023,12-step,11,SARIMA,61.0,53.579
+Atos Syntel,2023-08,fold1,2023,1-step,1,SARIMA,61.0,52.767
+Atos Syntel,2023-09,fold1,2023,12-step,12,SARIMA,51.0,54.44
+Atos Syntel,2023-09,fold1,2023,1-step,1,SARIMA,51.0,58.418

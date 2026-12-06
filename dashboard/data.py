@@ -14,6 +14,8 @@ RES = ROOT / "results"
 AVG = "Average of Ridge, GBM, ETS, SARIMA"
 ADOPTED = "Average of 4 (wide-pool Ridge)"      # Phase 9: the average with a Ridge trained on the top-3000 employers
 NEXT_MONTH_MODELS = [ADOPTED, AVG, "Ridge", "Naive"]
+HORIZON_MODELS = NEXT_MONTH_MODELS
+LEVELS = ["Month", "Quarter", "Year (each company)", "Year (10 companies together)"]
 
 FILES = {
     "panel": ROOT / "data/processed/panels/company_panel.csv",
@@ -37,6 +39,7 @@ FILES = {
     "cell_scores": RES / "phase6/cell_scores.csv",
     "adopted": RES / "optimization/adopted_predictions.csv",
     "adopted_summary": RES / "optimization/adopted_summary.csv",
+    "base": RES / "baseline/predictions.csv",
 }
 
 
@@ -53,6 +56,9 @@ def _load(signature):
     y12 = ad[ad.task == "12-step"].groupby(["Company", "fold", "test_fy", "model"]).agg(y=("y", "sum"), yhat=("yhat", "sum"), n=("y", "size")).reset_index()
     y12["error_%"] = (y12.yhat - y12.y) / y12.y * 100
     d["yearly"] = pd.concat([d["yearly"], y12], ignore_index=True)
+    base12 = d.pop("base")
+    base12 = base12[(base12.task == "12-step") & base12.model.isin(HORIZON_MODELS)]
+    d["plan12"] = pd.concat([base12, ad[ad.task == "12-step"]], ignore_index=True)[["Company", "Month", "fold", "horizon", "model", "y", "yhat"]]
     cp = pd.read_csv(FILES["panel"])
     d["history"] = cp[cp.level == "company_total"][["Company", "Month", "positions", "role"]].copy()
     return d
@@ -125,6 +131,30 @@ def next_month_errors(d, company=None, models=("Naive", "Ridge", AVG, ADOPTED)):
              "MAE (positions)": E.mae(g.y.to_numpy(), g.yhat.to_numpy()), "sMAPE %": E.smape(g.y.to_numpy(), g.yhat.to_numpy())}
             for k, g in p.groupby(keys)]
     return pd.DataFrame(rows)
+
+
+def horizon_errors(d, company=None):
+    """Error of the same 12-month plan read at three levels (sMAPE %, test years FY2023-FY2025).
+    Month: each forecast month. Quarter: monthly forecasts summed to 3-month blocks. Year: summed to the fiscal year,
+    for each company, and (all ten only) for the ten together (mean absolute % error of their total).
+    company=None averages over the ten companies."""
+    p = d["plan12"]
+    if company is not None:
+        p = p[p.Company == company]
+    rows = []
+    for model, g in p.groupby("model"):
+        g = g.assign(q=(g.horizon - 1) // 3)
+        q = g.groupby(["Company", "fold", "q"]).agg(y=("y", "sum"), yhat=("yhat", "sum"))
+        y = g.groupby(["Company", "fold"]).agg(y=("y", "sum"), yhat=("yhat", "sum"))
+        rows += [(model, LEVELS[0], E.smape(g.y.to_numpy(), g.yhat.to_numpy())),
+                 (model, LEVELS[1], E.smape(q.y.to_numpy(), q.yhat.to_numpy())),
+                 (model, LEVELS[2], E.smape(y.y.to_numpy(), y.yhat.to_numpy()))]
+        if company is None:
+            t = y.groupby("fold").sum()
+            rows.append((model, LEVELS[3], float((100 * (t.yhat - t.y).abs() / t.y).mean())))
+    out = pd.DataFrame(rows, columns=["model", "level", "error"])
+    out["level"] = pd.Categorical(out.level, LEVELS, ordered=True)
+    return out.sort_values(["model", "level"]).reset_index(drop=True)
 
 
 def hardest_companies(d, model="Ridge", n=2):

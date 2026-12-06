@@ -115,7 +115,14 @@ Longer history (Phase 9b, `src/history.py`, `src/run_history.py`, `results/histo
 - **Result: a longer history does not help; the further back, the worse.** Average of four, sMAPE: next month 29.3% (train from FY2020), 29.8% (FY2016), 30.6% (FY2013), 31.8% (FY2010); 12-month plan 33.7%, 35.1%, 36.7%, 39.8%. FY2010 is clearly worse (paired intervals above zero); FY2016 is not clearly different. The one exception is Gradient Boosting on the 12-month plan with FY2016 start (33.3% against 36.5%, better in 3 of 3 folds), which does not carry over to the average.
 - **Why:** the old years are a different period (recession recovery, different cap conditions, and a very different mix of firms: Wipro and iGate were far larger in 2011 to 2015 than now), so the models learn patterns that no longer apply. Only the ten consultancies were tested with the longer history; down-weighting old years and the wide-pool model with long history were not tried. We keep FY2020 to FY2025 as the training window and the Phase 9 model as the best one.
 
-Dashboard (Phase 8, `dashboard/app.py`): five pages (overview, company forecast with the 2026 range, stack calls with the hire/hold/reskill rule, client risk list, how to read this). It only reads the saved results, so it opens in seconds; run `streamlit run dashboard/app.py`. Charts in `results/phase8/`.
+Twenty companies (Phase 9c, `src/more_targets.py`, `src/run_targets20.py`, `results/targets20/`): we added ten more IT services firms (Deloitte, Kforce, Ernst & Young, CGI, Zensar, DXC (with CSC), IBM, LTIMindtree, Mphasis, Atos Syntel), chosen on FY2020-FY2022 positions only, and trained the pooled models on all 20. Same folds and test years.
+- **The method carries over to the new firms:** for the extra ten, the average of four beats naive (next month 37.7% against 42.9%; 12-month plan 43.4% against 52.4%). Over all 20: 33.5% against 39.6% next month, 38.0% against 49.1% for the plan. The extra ten are harder (smaller, burstier series), so the group error is higher than for the first ten.
+- **Does training on 20 help the first ten?** A little. Ridge: next month 30.8% to 29.9% (better in 3 of 3 folds, interval includes zero), 12-month plan 34.4% to 32.2% (3 of 3, interval below zero). The average of four: next month 29.3% to 29.2% (no real change), plan 33.7% to 32.7% (3 of 3, interval below zero). It does not beat the Phase 9 wide-pool model (29.2% and 32.7% against 28.7% and 31.8%), so the wide-pool model stays the best one.
+- **Takeaway:** adding companies helps the pooled Ridge because it sees more patterns; the gain is the same kind as the wide-pool gain (the wide-pool model already trains on 3,000 employers). We did not test combining the two.
+
+Planning level (Phase 9d, dashboard page "Month, quarter or year?"): the same 12-month plan read at three levels. For the adopted model the error falls from 31.8% by month to 26.9% by quarter and 19.2% by year (each company), and 15.6% for the yearly total of the ten companies (Naive: 45.8%, 42.2%, 28.8%, 26.4%). Quarter and year are the monthly forecasts added together, so the gain comes from smoothing the burst-driven noise of monthly filings. A model trained directly on quarters or years was not tested, only three test years back the yearly numbers, and the error stays far above 5% at every level. The page lets you pick a company and the models to compare.
+
+Dashboard (Phase 8, `dashboard/app.py`): six pages (overview, company forecast with the 2026 range, month/quarter/year error view, stack calls with the hire/hold/reskill rule, client risk list, how to read this). It only reads the saved results, so it opens in seconds; run `streamlit run dashboard/app.py`. Charts in `results/phase8/`.
 
 Revenue (Phase 7, optional, `notebooks/06_revenue.ipynb`, 8 companies with public revenue): adding parent-company annual revenue to Ridge does **not** help (next month MAE 221 to 226, p = 0.21; yearly planning 238 to 284, p = 0.018 worse). Revenue is not used in the final model.
 
@@ -146,10 +153,10 @@ data/processed/h1b/  clean tables + combine_report.txt (audit trail)
 data/processed/panels/ market_panel.csv, company_panel.csv (Phase 1)
 config.yaml          settings for the whole pipeline (top 10, folds, features)
 data/processed/h1b_fy2010_2019/  combined FY2010-FY2019 monthly table + one combine report per year (Phase 9b)
-src/                 history.py + run_history.py (Phase 9b), panels.py, evaluate.py, models.py + run_models.py, stress.py + run_stress.py, targetb.py + split.py + churn.py + run_phase6.py, revenue.py, optimize.py + run_optimize.py; dashboard/ (app.py, data.py)
+src/                 more_targets.py + run_targets20.py (Phase 9c), history.py + run_history.py (Phase 9b), panels.py, evaluate.py, models.py + run_models.py, stress.py + run_stress.py, targetb.py + split.py + churn.py + run_phase6.py, revenue.py, optimize.py + run_optimize.py; dashboard/ (app.py, data.py)
 tests/               integrity and leakage tests
 notebooks/           00_eda ... 03_models_walkforward, 04_stress_test, 05_joint_targets, 06_revenue, 07_accuracy_optimization (.ipynb)
-results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/, phase1/ ... phase3/, phase5/ (stress test), phase6/ (Target B, split, churn), phase7/ (revenue), baseline/ (frozen Phase 3 scores), optimization/ (Phase 9), history/ (Phase 9b)
+results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/, phase1/ ... phase3/, phase5/ (stress test), phase6/ (Target B, split, churn), phase7/ (revenue), baseline/ (frozen Phase 3 scores), optimization/ (Phase 9), history/ (Phase 9b), targets20/ (Phase 9c)
 data/external/       revenue_annual.csv (public revenue figures with source URLs)
 PROJECT_PLAN.md      full plan, phases, decisions
 requirements.txt     Python dependencies
@@ -162,7 +169,8 @@ requirements.txt     Python dependencies
 4. Models and results (about 2 minutes): `python -m src.run_models`, `python -m src.run_stress`, `python -m src.run_phase6`; tests: `python -m pytest tests`.
 5. Accuracy optimization (Phase 9; each step can take several minutes): `python -m src.run_optimize run` (variants), `compare`, `confirm`, `adopt`; the adopted forecasts are in `results/optimization/adopted_predictions.csv`.
 6. Longer history (Phase 9b): `python -m src.run_history run --start-fy 2016 --fold fold1` (one start and fold per call, about 80 s), then `python -m src.run_history compare`.
-7. Dashboard: `streamlit run dashboard/app.py`.
+7. Twenty companies (Phase 9c): `python -m src.run_targets20 run --fold fold1 --part pooled` and `--part ts` for each fold, then `python -m src.run_targets20 compare`.
+8. Dashboard: `streamlit run dashboard/app.py`.
 
 ## 8. Limitations
 - Counts are H-1B certified worker positions, a proxy for hiring demand and not total hiring.

@@ -23,7 +23,9 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 | Phase 8: dashboard (`dashboard/app.py`, `dashboard/data.py`, `tests/test_dashboard.py`, `results/phase8/`) | Done 2026-11-29: Streamlit, 5 pages, reads saved results only; 9 tests (every page and every company runs) |
 | Phase 9a: accuracy optimization (`src/optimize.py`, `src/run_optimize.py`, `notebooks/07_accuracy_optimization.ipynb`, `results/optimization/`, `results/baseline/`, `tests/test_optimize.py`) | Done 2026-12-06: wider training pool, extra features, Huber and ensemble variants compared with a paired bootstrap; adopted "Average of 4 (wide-pool Ridge)" (next month sMAPE 29.3 to 28.7, 12-month plan 33.7 to 31.8); confirmed on an extra FY2022 fold; 10 tests; dashboard shows it |
 | Phase 9b: longer history (`src/history.py`, `src/run_history.py`, `results/history/`, `data/processed/h1b_fy2010_2019/`, `tests/test_history.py`) | Done 2026-12-06: FY2010-FY2019 files combined (12/12 months each, no gap before FY2020), renames merged, same models trained from FY2016, FY2013, FY2010. No gain, older starts are worse (average, next month: 29.3 / 29.8 / 30.6 / 31.8); window stays FY2020-FY2025; 7 tests |
-| **Phase 9c** (final README read-through, submission checklist, contribution documents) | **Not started** |
+| Phase 9c: 20 target companies (`src/more_targets.py`, `src/run_targets20.py`, `results/targets20/`, `tests/test_targets20.py`) | Done 2026-12-06: ten more IT services firms (chosen on FY2020-22 positions), pooled models trained on 20. Method beats naive on the new firms too; first-ten gain is small (Ridge plan 34.4 to 32.2, average plan 33.7 to 32.7) and does not beat the wide-pool model; 5 tests |
+| Phase 9d: planning-level view (dashboard page "Month, quarter or year?", `dashboard/data.py` `horizon_errors`, 3 new dashboard tests) | Done 2026-12-06: same 12-month plan read at month / quarter / year; adopted model 31.8 / 26.9 / 19.2 % (10 together 15.6 %); pick a company and models; limits stated on the page |
+| **Phase 9e** (final README read-through, submission checklist, contribution documents) | **Not started** |
 | GitHub repo | Not created or pushed yet (team lead creates it; repo name: `workforce-demand-churn-forecasting`) |
 | Contribution documents (one per member, named by roll number) | Not written |
 
@@ -64,7 +66,9 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 6. ~~Phase 8: dashboard~~ Done: `streamlit run dashboard/app.py`.
    **Phase 9a done:** accuracy optimization (`python -m src.run_optimize run|compare|confirm|adopt`).
    **Phase 9b done:** longer history tested, no gain (`python -m src.run_history`).
-   **Phase 9c next:** final README read-through, submission checklist, contribution documents.
+   **Phase 9c done:** 20 target companies tested (`python -m src.run_targets20`).
+   **Phase 9d done:** dashboard page "Month, quarter or year?".
+   **Phase 9e next:** final README read-through, submission checklist, contribution documents.
 7. Later: final README and submission (Phase 9), contribution documents.
 8. ~~Fill the README "Key results" and "Challenges" tables~~ Done for Phases 1-8.
 
@@ -73,8 +77,9 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 - Add earlier years (FY2018-19)?
 - How to group small stacks (`Dev-other`)?
 - Threshold for Declining (plan says +/-10%); Phase 6 shows the best model changes with +-5% / +-15%.
-- Quarterly forecasting as its own target: Phase 9 reports quarterly error only as summed monthly forecasts. Add a direct quarterly model?
+- Quarterly forecasting as its own target (the dashboard page "Month, quarter or year?" shows the summed-monthly version): Phase 9 reports quarterly error only as summed monthly forecasts. Add a direct quarterly model?
 - Add earlier years (FY2018-19)? Answered: FY2010-FY2019 were added and tested (Phase 9b); older training data made the models worse, so we do not use it.
+- Target list: 10 companies (plan) or 20 (Phase 9c shows the method works for both; the extra ten are listed in `config.yaml`, `extra_targets`)? Which one is the headline?
 - Phase 9 gain is small and several variants were compared; keep the adopted model as the headline, or keep Phase 3 as the headline and show Phase 9 as an extra?
 - Dashboard tool: Streamlit chosen and built (Phase 8).
 - Proposal items not yet in the plan: survival analysis (discrete-time hazard), MASE/WAPE/AUC/C-index, deep models (LSTM/DeepAR/PatchTST/TFT), layoffs data, organisation client data/bench. Which of these to add?

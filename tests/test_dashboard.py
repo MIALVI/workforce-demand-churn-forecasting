@@ -36,7 +36,7 @@ def test_calls_cover_nine_stacks_with_valid_labels():
     assert ((D10["exposure"][["Declining", "Stable", "Rising", "Uncertain"]].sum(axis=1) - 1).abs() < 0.01).all()
 
 
-@pytest.mark.parametrize("page", ["Overview", "Company forecast", "Stack calls (Target B)", "Client risk (churn proxy)", "How to read this"])
+@pytest.mark.parametrize("page", ["Overview", "Company forecast", "Month, quarter or year?", "Stack calls (Target B)", "Client risk (churn proxy)", "How to read this"])
 def test_each_page_runs_without_error(page):
     from streamlit.testing.v1 import AppTest
     at = AppTest.from_file(APP, default_timeout=60).run()
@@ -56,3 +56,33 @@ def test_company_page_works_for_every_company_and_model():
     for m in D.NEXT_MONTH_MODELS:
         at.main.radio[0].set_value(m).run()
         assert not at.exception
+
+
+def test_horizon_errors_match_the_saved_adopted_summary_and_fall_with_the_level():
+    e = D.horizon_errors(D10)
+    s = D10["adopted_summary"].set_index("model").loc[D.ADOPTED]
+    a = e[e.model == D.ADOPTED].set_index("level").error
+    assert abs(a[D.LEVELS[0]] - s["planning_monthly_sMAPE"]) < 0.05 and abs(a[D.LEVELS[1]] - s["planning_quarterly_sMAPE"]) < 0.05
+    assert abs(a[D.LEVELS[2]] - s["planning_yearly_sMAPE_per_company"]) < 0.05 and abs(a[D.LEVELS[3]] - s["planning_yearly_portfolio_error_%"]) < 0.05
+    assert a[D.LEVELS[0]] > a[D.LEVELS[1]] > a[D.LEVELS[2]]
+    assert set(e.model) == set(D.HORIZON_MODELS) and e.error.notna().all()
+
+
+def test_horizon_errors_work_for_every_company():
+    for c in D.companies(D10):
+        e = D.horizon_errors(D10, c)
+        assert set(e.level.astype(str)) == set(D.LEVELS[:3]) and len(e) == 3 * len(D.HORIZON_MODELS) and e.error.notna().all()
+
+
+def test_horizon_page_works_for_every_company_and_model_choice():
+    from streamlit.testing.v1 import AppTest
+    at = AppTest.from_file(APP, default_timeout=60).run()
+    at.sidebar.radio[0].set_value("Month, quarter or year?").run()
+    assert not at.exception
+    for c in ["All ten companies"] + D.companies(D10):
+        at.selectbox[0].set_value(c).run()
+        assert not at.exception, (c, [x.value for x in at.exception])
+    at.multiselect[0].set_value(D.HORIZON_MODELS).run()
+    assert not at.exception
+    at.multiselect[0].set_value([]).run()
+    assert not at.exception
