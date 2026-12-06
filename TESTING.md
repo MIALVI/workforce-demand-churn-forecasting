@@ -21,6 +21,7 @@ Owner: SQA. Keep it current: when a test is added, changed or removed, update se
 | Longer history (Phase 9b) | `tests/test_history.py` | Yes |
 | 20 target companies (Phase 9c) | `tests/test_targets20.py` | Yes |
 | Planning ideas: direct quarter/year models, top-down, calendar features, forecast ranges (Phase 9f) | `tests/test_planning.py` | Yes |
+| Target B with a longer training history (Phase 9g) | `tests/test_targetb_history.py` | Yes |
 | Dashboard (Phase 8) | `tests/test_dashboard.py` + manual checklist (section 6) | Partly |
 | Notebooks (`notebooks/*.ipynb`) | Nobody | **No** (see section 8) |
 
@@ -37,7 +38,7 @@ Out of scope: the accuracy of the DOL source data itself, and the results of the
 ```bash
 python -m pytest tests -q
 ```
-Expected result: `87 passed, 1 xfailed` (the xfail is explained in section 5). Some statsmodels `ConvergenceWarning` / `EstimationWarning` lines are normal; they are warnings, not failures.
+Expected result: `96 passed, 1 xfailed` (the xfail is explained in section 5). Some statsmodels `ConvergenceWarning` / `EstimationWarning` lines are normal; they are warnings, not failures.
 
 One file only, or one test:
 ```bash
@@ -151,6 +152,19 @@ Expected: every line `PASS`, last line `ALL PASS`. The expected values are hand-
 | `test_twelve_step_forecasts_ignore_test_year_data_with_long_history` | Perturbing test-year data leaves 12-step forecasts unchanged, and does change next-month forecasts (mutation-checked) |
 | `test_saved_comparison_reproduces_phase_3_for_start_fy2020` | Saved comparison shows zero difference for the FY2020 start |
 
+### `tests/test_targetb_history.py` (Phase 9g, 9 tests)
+| Test | Checks |
+|---|---|
+| `test_long_series_has_192_complete_months_ending_sep_2025` | FY2010 start gives 192 contiguous months (Oct 2009 to Sep 2025), offset 120, no negative counts, catch-all group excluded |
+| `test_fy2020_start_has_the_phase_6_window` | FY2020 start gives the 72-month Phase 6 window with the same stack groups |
+| `test_last_72_months_of_the_long_series_equal_the_fy2020_series` | Old and new monthly files join without changing the recent years |
+| `test_shifted_origins_keep_the_phase_6_test_months` | Test origins move by 120 and still fall on Sep 2022 / 2023 / 2024 |
+| `test_classifier_training_rows_and_features_ignore_data_after_the_test_origin` | Changing every value after the test origin leaves training rows, labels and test features unchanged |
+| `test_label_windows_of_every_training_row_end_before_the_test_origin` | Last training label window ends at the origin month; mutation check: changing that month does change labels |
+| `test_longer_history_gives_many_more_training_labels` | 333 labels with the FY2020 start against 1,413 with FY2010 at the last fold |
+| `test_saved_fy2020_start_reproduces_phase_6_scores` | Saved FY2020-start scores equal `results/phase6/scores_b.csv` |
+| `test_saved_comparison_covers_four_starts_with_27_labels_each` | Four starts, 27 labels each, best accuracy 55.6% at every start |
+
 ### `tests/test_planning.py` (Phase 9f, 15 tests)
 | Test | Checks |
 |---|---|
@@ -242,6 +256,7 @@ Add one line per run that matters (before a merge, a demo or the submission).
 | 2026-12-03 | `umair` / `5a990c5` | Python 3.13, pandas 3.1.2, Streamlit 1.68.0, Altair 6.3.0 | 43 passed, 1 xfailed, 9 warnings (statsmodels convergence), 2 m 42 s | UmairKhan9 |
 | 2026-12-06 | `main` / `14c6d50` + Phase 9 to 9d changes | Linux VM, Python 3.10, pandas 2.3.3 (run in groups) | 69 passed, 1 xfailed | MIALVI |
 | 2026-12-06 | `main` / `2a403e3` + Phase 9f changes (uncommitted) | Linux VM, Python 3.10, pandas 2.3.3 (run in three groups) | 87 passed, 1 xfailed | MIALVI |
+| 2026-12-07 | `main` / `5dd200b` + Phase 9g changes (uncommitted) | Linux VM, Python 3.10, pandas 2.3.3 (run in groups) | 96 passed, 1 xfailed (one run, 1 m 56 s) | MIALVI |
 
 ## 8. Known gaps (not tested yet)
 

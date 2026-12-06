@@ -26,6 +26,7 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 | Phase 9c: 20 target companies (`src/more_targets.py`, `src/run_targets20.py`, `results/targets20/`, `tests/test_targets20.py`) | Done 2026-12-06: ten more IT services firms (chosen on FY2020-22 positions), pooled models trained on 20. Method beats naive on the new firms too; first-ten gain is small (Ridge plan 34.4 to 32.2, average plan 33.7 to 32.7) and does not beat the wide-pool model; 5 tests |
 | Phase 9d: planning-level view (dashboard page "Month, quarter or year?", `dashboard/data.py` `horizon_errors`, 3 new dashboard tests) | Done 2026-12-06: same 12-month plan read at month / quarter / year; adopted model 31.8 / 26.9 / 19.2 % (10 together 15.6 %); pick a company and models; limits stated on the page. Pushed to `main` (commit 015f507); local run on a Mac uses a virtual environment (see README step 8); `venv/`, `.agents/` and `.claude/` are git-ignored |
 | Phase 9f: planning ideas (`src/planning.py`, `src/run_planning.py`, `results/planning/`, `tests/test_planning.py`, notebook section 8, dashboard ranges + "tried" table) | Done 2026-12-06: direct quarter/year Ridge, top-down split, calendar / COVID / year-on-year features and 80% ranges tested with a fixed rule; none beats the adopted model (direct Ridge beats the same Ridge summed, not the adopted average); ranges contain 83% / 86% / 87% of actuals (month / quarter / year); 18 new tests (87 passed, 1 xfailed in total) |
+| Phase 9g: Target B with a longer training history (`src/targetb_history.py`, `src/run_targetb_history.py`, `results/targetb_history/`, `tests/test_targetb_history.py`) | Done 2026-12-07: stack series rebuilt from FY2010 (192 months) and Target B retrained with starts FY2020 / FY2016 / FY2013 / FY2010 on the same 27 labels; best accuracy stays 55.6% at every start (macro-F1 0.389 for FY2020 down to 0.362); not adopted; 9 new tests (96 passed, 1 xfailed in total) |
 | **Phase 9e** (final README read-through, submission checklist, contribution documents) | **Not started** |
 | GitHub repo | Not created or pushed yet (team lead creates it; repo name: `workforce-demand-churn-forecasting`) |
 | Contribution documents (one per member, named by roll number) | Not written |
@@ -70,6 +71,7 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
    **Phase 9c done:** 20 target companies tested (`python -m src.run_targets20`).
    **Phase 9d done:** dashboard page "Month, quarter or year?".
    **Phase 9f done:** planning ideas and forecast ranges (`python -m src.run_planning ...`).
+   **Phase 9g done:** Target B with the whole decade of history, no gain (`python -m src.run_targetb_history run|dense|compare`).
    **Phase 9e next:** final README read-through, submission checklist, contribution documents.
 7. Later: final README and submission (Phase 9), contribution documents.
 8. ~~Fill the README "Key results" and "Challenges" tables~~ Done for Phases 1-8.
