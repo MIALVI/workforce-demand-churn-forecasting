@@ -8,7 +8,7 @@
    Put the files in `archive/h1b_data/` and run: `java -Xmx6g H1BCombiner.java <archive>/h1b_data <archive>/h1b_output`.
    `Year` is the US fiscal year (Oct-Sep, FY2024 = Oct 2023-Sep 2024). Add `--year=calendar` for calendar years. Some DOL files overlap (e.g. the FY2023 Q2 file also holds Q1 cases); overlaps are removed by CASE_NUMBER.
 4. Put the files in their own new folder, e.g. `archive/h1b_data/` (do not mix them with the Kaggle files).
-   Legacy `.xls` files are not read - open them in Excel and save as `.xlsx` or `.csv`.
+   FY2010 to FY2019 are one cumulative file per fiscal year (no quarterly split), so run them as they are (the combiner accepts these older column names, for example `LCA_CASE_NUMBER` and `NAIC_CODE`). Legacy `.xls` files are not read - open them in Excel and save as `.xlsx` or `.csv`.
 
 ## 2. Run (Java 11+; check with `java -version`)
 ```

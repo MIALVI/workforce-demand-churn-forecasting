@@ -1,0 +1,201 @@
+Company,fold,test_fy,level,period,model,y,yhat
+Infosys,fold0,2022,quarter,1,Direct Ridge (wide pool),17766.0,17290.372
+Cognizant,fold0,2022,quarter,1,Direct Ridge (wide pool),2442.0,1609.508
+Tata Consultancy Services,fold0,2022,quarter,1,Direct Ridge (wide pool),2122.0,1396.99
+Wipro,fold0,2022,quarter,1,Direct Ridge (wide pool),1567.0,1677.601
+Mastech Digital,fold0,2022,quarter,1,Direct Ridge (wide pool),1146.0,934.784
+HCL America,fold0,2022,quarter,1,Direct Ridge (wide pool),658.0,1161.723
+Capgemini America,fold0,2022,quarter,1,Direct Ridge (wide pool),893.0,404.372
+Accenture,fold0,2022,quarter,1,Direct Ridge (wide pool),609.0,506.419
+Compunnel Software,fold0,2022,quarter,1,Direct Ridge (wide pool),546.0,320.749
+Tech Mahindra,fold0,2022,quarter,1,Direct Ridge (wide pool),254.0,259.275
+Infosys,fold0,2022,quarter,2,Direct Ridge (wide pool),20429.0,33697.408
+Cognizant,fold0,2022,quarter,2,Direct Ridge (wide pool),2596.0,1828.756
+Tata Consultancy Services,fold0,2022,quarter,2,Direct Ridge (wide pool),2800.0,3107.227
+Wipro,fold0,2022,quarter,2,Direct Ridge (wide pool),836.0,3236.54
+Mastech Digital,fold0,2022,quarter,2,Direct Ridge (wide pool),1980.0,1089.475
+HCL America,fold0,2022,quarter,2,Direct Ridge (wide pool),826.0,1292.536
+Capgemini America,fold0,2022,quarter,2,Direct Ridge (wide pool),807.0,538.738
+Accenture,fold0,2022,quarter,2,Direct Ridge (wide pool),611.0,580.672
+Compunnel Software,fold0,2022,quarter,2,Direct Ridge (wide pool),636.0,410.942
+Tech Mahindra,fold0,2022,quarter,2,Direct Ridge (wide pool),225.0,295.462
+Infosys,fold0,2022,quarter,3,Direct Ridge (wide pool),52081.0,32738.428
+Cognizant,fold0,2022,quarter,3,Direct Ridge (wide pool),5062.0,2854.629
+Tata Consultancy Services,fold0,2022,quarter,3,Direct Ridge (wide pool),4801.0,3496.074
+Wipro,fold0,2022,quarter,3,Direct Ridge (wide pool),5261.0,3141.244
+Mastech Digital,fold0,2022,quarter,3,Direct Ridge (wide pool),1542.0,1340.806
+HCL America,fold0,2022,quarter,3,Direct Ridge (wide pool),1346.0,2020.685
+Capgemini America,fold0,2022,quarter,3,Direct Ridge (wide pool),1801.0,822.436
+Accenture,fold0,2022,quarter,3,Direct Ridge (wide pool),1268.0,773.058
+Compunnel Software,fold0,2022,quarter,3,Direct Ridge (wide pool),598.0,510.416
+Tech Mahindra,fold0,2022,quarter,3,Direct Ridge (wide pool),649.0,445.256
+Infosys,fold0,2022,quarter,4,Direct Ridge (wide pool),7910.0,15369.393
+Cognizant,fold0,2022,quarter,4,Direct Ridge (wide pool),2906.0,1973.376
+Tata Consultancy Services,fold0,2022,quarter,4,Direct Ridge (wide pool),2024.0,1910.813
+Wipro,fold0,2022,quarter,4,Direct Ridge (wide pool),1056.0,1524.36
+Mastech Digital,fold0,2022,quarter,4,Direct Ridge (wide pool),1182.0,1105.225
+HCL America,fold0,2022,quarter,4,Direct Ridge (wide pool),709.0,1626.767
+Capgemini America,fold0,2022,quarter,4,Direct Ridge (wide pool),661.0,500.804
+Accenture,fold0,2022,quarter,4,Direct Ridge (wide pool),446.0,586.086
+Compunnel Software,fold0,2022,quarter,4,Direct Ridge (wide pool),490.0,372.429
+Tech Mahindra,fold0,2022,quarter,4,Direct Ridge (wide pool),213.0,294.018
+Infosys,fold0,2022,year,1,Direct Ridge (wide pool),98186.0,138021.634
+Cognizant,fold0,2022,year,1,Direct Ridge (wide pool),13006.0,12911.255
+Tata Consultancy Services,fold0,2022,year,1,Direct Ridge (wide pool),11747.0,13932.093
+Wipro,fold0,2022,year,1,Direct Ridge (wide pool),8720.0,12251.042
+Mastech Digital,fold0,2022,year,1,Direct Ridge (wide pool),5850.0,6611.509
+HCL America,fold0,2022,year,1,Direct Ridge (wide pool),3539.0,10592.578
+Capgemini America,fold0,2022,year,1,Direct Ridge (wide pool),4162.0,2908.979
+Accenture,fold0,2022,year,1,Direct Ridge (wide pool),2934.0,3441.044
+Compunnel Software,fold0,2022,year,1,Direct Ridge (wide pool),2270.0,2009.693
+Tech Mahindra,fold0,2022,year,1,Direct Ridge (wide pool),1341.0,1615.665
+Infosys,fold1,2023,quarter,1,Direct Ridge (wide pool),7981.0,7040.828
+Cognizant,fold1,2023,quarter,1,Direct Ridge (wide pool),2466.0,1880.385
+Tata Consultancy Services,fold1,2023,quarter,1,Direct Ridge (wide pool),1638.0,1509.178
+Wipro,fold1,2023,quarter,1,Direct Ridge (wide pool),1119.0,943.873
+Mastech Digital,fold1,2023,quarter,1,Direct Ridge (wide pool),852.0,803.803
+HCL America,fold1,2023,quarter,1,Direct Ridge (wide pool),631.0,490.71
+Capgemini America,fold1,2023,quarter,1,Direct Ridge (wide pool),508.0,508.772
+Accenture,fold1,2023,quarter,1,Direct Ridge (wide pool),510.0,348.715
+Compunnel Software,fold1,2023,quarter,1,Direct Ridge (wide pool),388.0,340.519
+Tech Mahindra,fold1,2023,quarter,1,Direct Ridge (wide pool),168.0,164.436
+Infosys,fold1,2023,quarter,2,Direct Ridge (wide pool),6521.0,13504.559
+Cognizant,fold1,2023,quarter,2,Direct Ridge (wide pool),2887.0,2432.982
+Tata Consultancy Services,fold1,2023,quarter,2,Direct Ridge (wide pool),2003.0,2639.803
+Wipro,fold1,2023,quarter,2,Direct Ridge (wide pool),1770.0,1311.691
+Mastech Digital,fold1,2023,quarter,2,Direct Ridge (wide pool),978.0,1152.543
+HCL America,fold1,2023,quarter,2,Direct Ridge (wide pool),772.0,747.202
+Capgemini America,fold1,2023,quarter,2,Direct Ridge (wide pool),637.0,713.855
+Accenture,fold1,2023,quarter,2,Direct Ridge (wide pool),512.0,426.51
+Compunnel Software,fold1,2023,quarter,2,Direct Ridge (wide pool),519.0,488.484
+Tech Mahindra,fold1,2023,quarter,2,Direct Ridge (wide pool),193.0,205.982
+Infosys,fold1,2023,quarter,3,Direct Ridge (wide pool),16321.0,20047.946
+Cognizant,fold1,2023,quarter,3,Direct Ridge (wide pool),4073.0,3340.182
+Tata Consultancy Services,fold1,2023,quarter,3,Direct Ridge (wide pool),3319.0,3317.205
+Wipro,fold1,2023,quarter,3,Direct Ridge (wide pool),4332.0,2089.096
+Mastech Digital,fold1,2023,quarter,3,Direct Ridge (wide pool),582.0,1259.144
+HCL America,fold1,2023,quarter,3,Direct Ridge (wide pool),1136.0,1051.03
+Capgemini America,fold1,2023,quarter,3,Direct Ridge (wide pool),1353.0,1065.008
+Accenture,fold1,2023,quarter,3,Direct Ridge (wide pool),1075.0,584.395
+Compunnel Software,fold1,2023,quarter,3,Direct Ridge (wide pool),556.0,553.951
+Tech Mahindra,fold1,2023,quarter,3,Direct Ridge (wide pool),507.0,312.153
+Infosys,fold1,2023,quarter,4,Direct Ridge (wide pool),6288.0,10579.534
+Cognizant,fold1,2023,quarter,4,Direct Ridge (wide pool),3150.0,2376.546
+Tata Consultancy Services,fold1,2023,quarter,4,Direct Ridge (wide pool),1457.0,2289.837
+Wipro,fold1,2023,quarter,4,Direct Ridge (wide pool),2947.0,1085.229
+Mastech Digital,fold1,2023,quarter,4,Direct Ridge (wide pool),1008.0,991.418
+HCL America,fold1,2023,quarter,4,Direct Ridge (wide pool),875.0,615.767
+Capgemini America,fold1,2023,quarter,4,Direct Ridge (wide pool),719.0,691.082
+Accenture,fold1,2023,quarter,4,Direct Ridge (wide pool),866.0,354.152
+Compunnel Software,fold1,2023,quarter,4,Direct Ridge (wide pool),495.0,444.215
+Tech Mahindra,fold1,2023,quarter,4,Direct Ridge (wide pool),381.0,176.35
+Infosys,fold1,2023,year,1,Direct Ridge (wide pool),37111.0,104640.609
+Cognizant,fold1,2023,year,1,Direct Ridge (wide pool),12576.0,12227.002
+Tata Consultancy Services,fold1,2023,year,1,Direct Ridge (wide pool),8417.0,13271.541
+Wipro,fold1,2023,year,1,Direct Ridge (wide pool),10168.0,8491.739
+Mastech Digital,fold1,2023,year,1,Direct Ridge (wide pool),3420.0,5142.308
+HCL America,fold1,2023,year,1,Direct Ridge (wide pool),3414.0,5130.996
+Capgemini America,fold1,2023,year,1,Direct Ridge (wide pool),3217.0,3583.786
+Accenture,fold1,2023,year,1,Direct Ridge (wide pool),2963.0,1970.553
+Compunnel Software,fold1,2023,year,1,Direct Ridge (wide pool),1958.0,2205.306
+Tech Mahindra,fold1,2023,year,1,Direct Ridge (wide pool),1249.0,968.891
+Infosys,fold2,2024,quarter,1,Direct Ridge (wide pool),2709.0,4991.401
+Cognizant,fold2,2024,quarter,1,Direct Ridge (wide pool),1502.0,2030.086
+Tata Consultancy Services,fold2,2024,quarter,1,Direct Ridge (wide pool),1203.0,1123.05
+Wipro,fold2,2024,quarter,1,Direct Ridge (wide pool),1025.0,1636.776
+Mastech Digital,fold2,2024,quarter,1,Direct Ridge (wide pool),936.0,579.1
+HCL America,fold2,2024,quarter,1,Direct Ridge (wide pool),572.0,557.213
+Capgemini America,fold2,2024,quarter,1,Direct Ridge (wide pool),599.0,469.576
+Accenture,fold2,2024,quarter,1,Direct Ridge (wide pool),373.0,457.544
+Compunnel Software,fold2,2024,quarter,1,Direct Ridge (wide pool),350.0,312.294
+Tech Mahindra,fold2,2024,quarter,1,Direct Ridge (wide pool),175.0,203.147
+Infosys,fold2,2024,quarter,2,Direct Ridge (wide pool),2748.0,4933.179
+Cognizant,fold2,2024,quarter,2,Direct Ridge (wide pool),1688.0,2207.93
+Tata Consultancy Services,fold2,2024,quarter,2,Direct Ridge (wide pool),3440.0,1290.984
+Wipro,fold2,2024,quarter,2,Direct Ridge (wide pool),843.0,1825.418
+Mastech Digital,fold2,2024,quarter,2,Direct Ridge (wide pool),486.0,660.724
+HCL America,fold2,2024,quarter,2,Direct Ridge (wide pool),543.0,637.53
+Capgemini America,fold2,2024,quarter,2,Direct Ridge (wide pool),393.0,538.499
+Accenture,fold2,2024,quarter,2,Direct Ridge (wide pool),520.0,504.391
+Compunnel Software,fold2,2024,quarter,2,Direct Ridge (wide pool),383.0,376.855
+Tech Mahindra,fold2,2024,quarter,2,Direct Ridge (wide pool),190.0,228.967
+Infosys,fold2,2024,quarter,3,Direct Ridge (wide pool),8319.0,6238.983
+Cognizant,fold2,2024,quarter,3,Direct Ridge (wide pool),5086.0,2560.275
+Tata Consultancy Services,fold2,2024,quarter,3,Direct Ridge (wide pool),3641.0,1585.669
+Wipro,fold2,2024,quarter,3,Direct Ridge (wide pool),2235.0,2382.771
+Mastech Digital,fold2,2024,quarter,3,Direct Ridge (wide pool),720.0,630.503
+HCL America,fold2,2024,quarter,3,Direct Ridge (wide pool),1695.0,785.378
+Capgemini America,fold2,2024,quarter,3,Direct Ridge (wide pool),999.0,732.322
+Accenture,fold2,2024,quarter,3,Direct Ridge (wide pool),1482.0,662.281
+Compunnel Software,fold2,2024,quarter,3,Direct Ridge (wide pool),473.0,428.957
+Tech Mahindra,fold2,2024,quarter,3,Direct Ridge (wide pool),702.0,328.936
+Infosys,fold2,2024,quarter,4,Direct Ridge (wide pool),1606.0,4227.377
+Cognizant,fold2,2024,quarter,4,Direct Ridge (wide pool),2622.0,2017.114
+Tata Consultancy Services,fold2,2024,quarter,4,Direct Ridge (wide pool),1552.0,1047.7
+Wipro,fold2,2024,quarter,4,Direct Ridge (wide pool),1188.0,1779.53
+Mastech Digital,fold2,2024,quarter,4,Direct Ridge (wide pool),840.0,595.863
+HCL America,fold2,2024,quarter,4,Direct Ridge (wide pool),851.0,561.915
+Capgemini America,fold2,2024,quarter,4,Direct Ridge (wide pool),678.0,493.423
+Accenture,fold2,2024,quarter,4,Direct Ridge (wide pool),770.0,509.727
+Compunnel Software,fold2,2024,quarter,4,Direct Ridge (wide pool),459.0,332.635
+Tech Mahindra,fold2,2024,quarter,4,Direct Ridge (wide pool),242.0,232.176
+Infosys,fold2,2024,year,1,Direct Ridge (wide pool),15382.0,32813.972
+Cognizant,fold2,2024,year,1,Direct Ridge (wide pool),10898.0,12557.865
+Tata Consultancy Services,fold2,2024,year,1,Direct Ridge (wide pool),9836.0,7019.714
+Wipro,fold2,2024,year,1,Direct Ridge (wide pool),5291.0,11058.967
+Mastech Digital,fold2,2024,year,1,Direct Ridge (wide pool),2982.0,3244.935
+HCL America,fold2,2024,year,1,Direct Ridge (wide pool),3661.0,3375.648
+Capgemini America,fold2,2024,year,1,Direct Ridge (wide pool),2669.0,2868.4
+Accenture,fold2,2024,year,1,Direct Ridge (wide pool),3145.0,2709.925
+Compunnel Software,fold2,2024,year,1,Direct Ridge (wide pool),1665.0,1779.139
+Tech Mahindra,fold2,2024,year,1,Direct Ridge (wide pool),1309.0,1188.109
+Infosys,fold3,2025,quarter,1,Direct Ridge (wide pool),1254.0,1645.323
+Cognizant,fold3,2025,quarter,1,Direct Ridge (wide pool),2038.0,1640.354
+Tata Consultancy Services,fold3,2025,quarter,1,Direct Ridge (wide pool),1228.0,1213.812
+Wipro,fold3,2025,quarter,1,Direct Ridge (wide pool),716.0,830.978
+Mastech Digital,fold3,2025,quarter,1,Direct Ridge (wide pool),762.0,536.336
+HCL America,fold3,2025,quarter,1,Direct Ridge (wide pool),468.0,571.967
+Capgemini America,fold3,2025,quarter,1,Direct Ridge (wide pool),540.0,445.753
+Accenture,fold3,2025,quarter,1,Direct Ridge (wide pool),489.0,464.441
+Compunnel Software,fold3,2025,quarter,1,Direct Ridge (wide pool),435.0,289.183
+Tech Mahindra,fold3,2025,quarter,1,Direct Ridge (wide pool),239.0,171.544
+Infosys,fold3,2025,quarter,2,Direct Ridge (wide pool),1337.0,1736.436
+Cognizant,fold3,2025,quarter,2,Direct Ridge (wide pool),2015.0,1757.184
+Tata Consultancy Services,fold3,2025,quarter,2,Direct Ridge (wide pool),1323.0,1635.603
+Wipro,fold3,2025,quarter,2,Direct Ridge (wide pool),815.0,869.04
+Mastech Digital,fold3,2025,quarter,2,Direct Ridge (wide pool),492.0,518.093
+HCL America,fold3,2025,quarter,2,Direct Ridge (wide pool),437.0,609.199
+Capgemini America,fold3,2025,quarter,2,Direct Ridge (wide pool),462.0,450.386
+Accenture,fold3,2025,quarter,2,Direct Ridge (wide pool),521.0,530.715
+Compunnel Software,fold3,2025,quarter,2,Direct Ridge (wide pool),544.0,329.218
+Tech Mahindra,fold3,2025,quarter,2,Direct Ridge (wide pool),181.0,192.923
+Infosys,fold3,2025,quarter,3,Direct Ridge (wide pool),6569.0,2582.332
+Cognizant,fold3,2025,quarter,3,Direct Ridge (wide pool),4552.0,2567.604
+Tata Consultancy Services,fold3,2025,quarter,3,Direct Ridge (wide pool),4222.0,1896.265
+Wipro,fold3,2025,quarter,3,Direct Ridge (wide pool),2570.0,1232.777
+Mastech Digital,fold3,2025,quarter,3,Direct Ridge (wide pool),708.0,639.247
+HCL America,fold3,2025,quarter,3,Direct Ridge (wide pool),1190.0,934.662
+Capgemini America,fold3,2025,quarter,3,Direct Ridge (wide pool),954.0,654.702
+Accenture,fold3,2025,quarter,3,Direct Ridge (wide pool),1143.0,790.06
+Compunnel Software,fold3,2025,quarter,3,Direct Ridge (wide pool),639.0,402.929
+Tech Mahindra,fold3,2025,quarter,3,Direct Ridge (wide pool),513.0,319.615
+Infosys,fold3,2025,quarter,4,Direct Ridge (wide pool),5037.0,1351.792
+Cognizant,fold3,2025,quarter,4,Direct Ridge (wide pool),2428.0,1836.069
+Tata Consultancy Services,fold3,2025,quarter,4,Direct Ridge (wide pool),1295.0,1272.079
+Wipro,fold3,2025,quarter,4,Direct Ridge (wide pool),1152.0,870.515
+Mastech Digital,fold3,2025,quarter,4,Direct Ridge (wide pool),438.0,552.256
+HCL America,fold3,2025,quarter,4,Direct Ridge (wide pool),583.0,618.269
+Capgemini America,fold3,2025,quarter,4,Direct Ridge (wide pool),563.0,486.835
+Accenture,fold3,2025,quarter,4,Direct Ridge (wide pool),543.0,551.783
+Compunnel Software,fold3,2025,quarter,4,Direct Ridge (wide pool),638.0,326.982
+Tech Mahindra,fold3,2025,quarter,4,Direct Ridge (wide pool),217.0,192.224
+Infosys,fold3,2025,year,1,Direct Ridge (wide pool),14197.0,9669.531
+Cognizant,fold3,2025,year,1,Direct Ridge (wide pool),11033.0,9929.835
+Tata Consultancy Services,fold3,2025,year,1,Direct Ridge (wide pool),8068.0,7622.366
+Wipro,fold3,2025,year,1,Direct Ridge (wide pool),5253.0,4805.627
+Mastech Digital,fold3,2025,year,1,Direct Ridge (wide pool),2400.0,2714.692
+HCL America,fold3,2025,year,1,Direct Ridge (wide pool),2678.0,3418.727
+Capgemini America,fold3,2025,year,1,Direct Ridge (wide pool),2519.0,2451.989
+Accenture,fold3,2025,year,1,Direct Ridge (wide pool),2696.0,2804.361
+Compunnel Software,fold3,2025,year,1,Direct Ridge (wide pool),2256.0,1562.573
+Tech Mahindra,fold3,2025,year,1,Direct Ridge (wide pool),1150.0,1010.253

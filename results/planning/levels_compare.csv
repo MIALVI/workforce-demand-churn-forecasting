@@ -1,0 +1,45 @@
+folds,level,model,sMAPE,total_error_%,n
+select (folds 1-3),quarter,Average of 4 with direct Ridge,27.162,28.327,120
+select (folds 1-3),year,Average of 4 with direct Ridge,19.15,30.122,30
+select (folds 1-3),quarter,Blend: direct Ridge + summed average,28.019,22.598,120
+select (folds 1-3),year,Blend: direct Ridge + summed average,21.43,28.22,30
+select (folds 1-3),quarter,Direct Ridge (wide pool),30.928,21.032,120
+select (folds 1-3),year,Direct Ridge (wide pool),24.344,45.62,30
+select (folds 1-3),quarter,"Mix: half top-down, half adopted average",29.335,24.746,120
+select (folds 1-3),year,"Mix: half top-down, half adopted average",21.863,15.629,30
+select (folds 1-3),quarter,Summed Phase 3 average,28.117,27.266,120
+select (folds 1-3),year,Summed Phase 3 average,17.487,17.724,30
+select (folds 1-3),quarter,Summed Ridge (wide pool),39.05,26.867,120
+select (folds 1-3),year,Summed Ridge (wide pool),39.406,26.783,30
+select (folds 1-3),quarter,Summed adopted average,26.875,24.746,120
+select (folds 1-3),year,Summed adopted average,19.179,15.629,30
+select (folds 1-3),quarter,Summed naive,42.225,45.187,120
+select (folds 1-3),year,Summed naive,28.85,26.38,30
+select (folds 1-3),quarter,Top-down (total of adopted average),34.967,24.746,120
+select (folds 1-3),year,Top-down (total of adopted average),26.553,15.629,30
+select (folds 1-3),quarter,Top-down (total of direct Ridge),39.034,21.032,120
+select (folds 1-3),year,Top-down (total of direct Ridge),21.682,45.62,30
+select (folds 1-3),quarter,Top-down (total of wide-pool Ridge),52.599,26.867,120
+select (folds 1-3),year,Top-down (total of wide-pool Ridge),53.731,26.783,30
+"check (fold0, FY2022)",quarter,Average of 4 with direct Ridge,37.001,34.686,40
+"check (fold0, FY2022)",year,Average of 4 with direct Ridge,20.905,14.899,10
+"check (fold0, FY2022)",quarter,Blend: direct Ridge + summed average,35.681,32.222,40
+"check (fold0, FY2022)",year,Blend: direct Ridge + summed average,18.643,4.033,10
+"check (fold0, FY2022)",quarter,Direct Ridge (wide pool),37.536,33.182,40
+"check (fold0, FY2022)",year,Direct Ridge (wide pool),27.93,34.622,10
+"check (fold0, FY2022)",quarter,"Mix: half top-down, half adopted average",41.763,34.064,40
+"check (fold0, FY2022)",year,"Mix: half top-down, half adopted average",30.626,30.209,10
+"check (fold0, FY2022)",quarter,Summed Phase 3 average,43.313,40.058,40
+"check (fold0, FY2022)",year,Summed Phase 3 average,24.236,25.767,10
+"check (fold0, FY2022)",quarter,Summed Ridge (wide pool),39.227,28.107,40
+"check (fold0, FY2022)",year,Summed Ridge (wide pool),33.356,24.77,10
+"check (fold0, FY2022)",quarter,Summed adopted average,36.441,34.064,40
+"check (fold0, FY2022)",year,Summed adopted average,24.083,30.209,10
+"check (fold0, FY2022)",quarter,Summed naive,36.881,35.274,40
+"check (fold0, FY2022)",year,Summed naive,22.32,21.866,10
+"check (fold0, FY2022)",quarter,Top-down (total of adopted average),50.185,34.064,40
+"check (fold0, FY2022)",year,Top-down (total of adopted average),38.635,30.209,10
+"check (fold0, FY2022)",quarter,Top-down (total of direct Ridge),39.43,33.182,40
+"check (fold0, FY2022)",year,Top-down (total of direct Ridge),42.319,34.622,10
+"check (fold0, FY2022)",quarter,Top-down (total of wide-pool Ridge),46.894,28.107,40
+"check (fold0, FY2022)",year,Top-down (total of wide-pool Ridge),33.778,24.77,10

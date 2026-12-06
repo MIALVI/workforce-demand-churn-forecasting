@@ -1,0 +1,511 @@
+Company,fold,test_fy,level,period,model,y,yhat,res,lower,upper,n_calib,covered
+Accenture,fold1,2023,month,1,Adopted average,187.0,162.281,0.141,95.296,350.099,120,True
+Accenture,fold1,2023,month,2,Adopted average,181.0,133.99,0.299,78.611,289.266,120,True
+Accenture,fold1,2023,month,3,Adopted average,142.0,174.672,-0.206,102.604,376.743,120,True
+Accenture,fold1,2023,month,4,Adopted average,117.0,163.354,-0.331,95.929,352.406,120,True
+Accenture,fold1,2023,month,5,Adopted average,168.0,180.72,-0.073,106.17,389.748,120,True
+Accenture,fold1,2023,month,6,Adopted average,227.0,179.104,0.236,105.217,386.273,120,True
+Accenture,fold1,2023,month,7,Adopted average,677.0,221.588,1.114,130.273,477.625,120,False
+Accenture,fold1,2023,month,8,Adopted average,212.0,282.797,-0.287,166.371,609.241,120,True
+Accenture,fold1,2023,month,9,Adopted average,186.0,178.695,0.04,104.976,385.394,120,True
+Accenture,fold1,2023,month,10,Adopted average,147.0,174.877,-0.173,102.724,377.184,120,True
+Accenture,fold1,2023,month,11,Adopted average,463.0,176.559,0.961,103.716,380.801,120,False
+Accenture,fold1,2023,month,12,Adopted average,256.0,173.381,0.388,101.842,373.967,120,True
+Capgemini America,fold1,2023,month,1,Adopted average,163.0,211.306,-0.258,124.209,455.516,120,True
+Capgemini America,fold1,2023,month,2,Adopted average,163.0,167.408,-0.027,98.32,361.123,120,True
+Capgemini America,fold1,2023,month,3,Adopted average,182.0,221.784,-0.197,130.388,478.047,120,True
+Capgemini America,fold1,2023,month,4,Adopted average,172.0,219.426,-0.242,128.997,472.976,120,True
+Capgemini America,fold1,2023,month,5,Adopted average,148.0,232.118,-0.448,136.483,500.268,120,True
+Capgemini America,fold1,2023,month,6,Adopted average,317.0,301.504,0.05,177.403,649.467,120,True
+Capgemini America,fold1,2023,month,7,Adopted average,335.0,258.618,0.258,152.111,557.25,120,True
+Capgemini America,fold1,2023,month,8,Adopted average,287.0,350.554,-0.199,206.331,754.938,120,True
+Capgemini America,fold1,2023,month,9,Adopted average,731.0,462.968,0.456,272.628,996.659,120,True
+Capgemini America,fold1,2023,month,10,Adopted average,163.0,252.397,-0.435,148.442,543.873,120,True
+Capgemini America,fold1,2023,month,11,Adopted average,210.0,276.637,-0.274,162.738,595.996,120,True
+Capgemini America,fold1,2023,month,12,Adopted average,346.0,248.584,0.33,146.194,535.674,120,True
+Cognizant,fold1,2023,month,1,Adopted average,1026.0,797.934,0.251,470.176,1716.927,120,True
+Cognizant,fold1,2023,month,2,Adopted average,848.0,571.872,0.393,336.855,1230.832,120,True
+Cognizant,fold1,2023,month,3,Adopted average,592.0,766.004,-0.257,451.345,1648.269,120,True
+Cognizant,fold1,2023,month,4,Adopted average,844.0,821.842,0.027,484.276,1768.336,120,True
+Cognizant,fold1,2023,month,5,Adopted average,895.0,838.545,0.065,494.126,1804.252,120,True
+Cognizant,fold1,2023,month,6,Adopted average,1148.0,960.363,0.178,565.969,2066.194,120,True
+Cognizant,fold1,2023,month,7,Adopted average,884.0,1052.0,-0.174,620.013,2263.239,120,True
+Cognizant,fold1,2023,month,8,Adopted average,2063.0,1186.303,0.553,699.219,2552.027,120,True
+Cognizant,fold1,2023,month,9,Adopted average,1126.0,1109.354,0.015,653.838,2386.566,120,True
+Cognizant,fold1,2023,month,10,Adopted average,784.0,952.591,-0.195,561.386,2049.482,120,True
+Cognizant,fold1,2023,month,11,Adopted average,982.0,1008.832,-0.027,594.554,2170.416,120,True
+Cognizant,fold1,2023,month,12,Adopted average,1384.0,1014.108,0.311,597.666,2181.761,120,True
+Compunnel Software,fold1,2023,month,1,Adopted average,133.0,165.541,-0.217,97.218,357.109,120,True
+Compunnel Software,fold1,2023,month,2,Adopted average,125.0,135.866,-0.083,79.717,293.299,120,True
+Compunnel Software,fold1,2023,month,3,Adopted average,130.0,145.166,-0.11,85.202,313.297,120,True
+Compunnel Software,fold1,2023,month,4,Adopted average,123.0,144.25,-0.158,84.662,311.327,120,True
+Compunnel Software,fold1,2023,month,5,Adopted average,193.0,170.524,0.123,100.157,367.824,120,True
+Compunnel Software,fold1,2023,month,6,Adopted average,203.0,198.166,0.024,116.459,427.262,120,True
+Compunnel Software,fold1,2023,month,7,Adopted average,165.0,188.314,-0.131,110.649,406.077,120,True
+Compunnel Software,fold1,2023,month,8,Adopted average,221.0,193.597,0.132,113.765,417.437,120,True
+Compunnel Software,fold1,2023,month,9,Adopted average,170.0,171.045,-0.006,100.465,368.944,120,True
+Compunnel Software,fold1,2023,month,10,Adopted average,174.0,174.659,-0.004,102.596,376.715,120,True
+Compunnel Software,fold1,2023,month,11,Adopted average,170.0,176.367,-0.037,103.603,380.388,120,True
+Compunnel Software,fold1,2023,month,12,Adopted average,151.0,168.948,-0.112,99.228,364.435,120,True
+HCL America,fold1,2023,month,1,Adopted average,205.0,240.389,-0.159,141.361,518.053,120,True
+HCL America,fold1,2023,month,2,Adopted average,219.0,192.025,0.131,112.838,414.057,120,True
+HCL America,fold1,2023,month,3,Adopted average,207.0,237.451,-0.137,139.628,511.735,120,True
+HCL America,fold1,2023,month,4,Adopted average,246.0,246.894,-0.004,145.197,532.04,120,True
+HCL America,fold1,2023,month,5,Adopted average,218.0,238.643,-0.09,140.331,514.298,120,True
+HCL America,fold1,2023,month,6,Adopted average,308.0,273.173,0.12,160.695,588.547,120,True
+HCL America,fold1,2023,month,7,Adopted average,271.0,260.758,0.038,153.373,561.852,120,True
+HCL America,fold1,2023,month,8,Adopted average,603.0,399.447,0.411,235.166,860.071,120,True
+HCL America,fold1,2023,month,9,Adopted average,262.0,290.005,-0.101,170.622,624.741,120,True
+HCL America,fold1,2023,month,10,Adopted average,201.0,406.095,-0.701,239.087,874.366,120,False
+HCL America,fold1,2023,month,11,Adopted average,269.0,238.961,0.118,140.518,514.982,120,True
+HCL America,fold1,2023,month,12,Adopted average,405.0,242.23,0.512,142.446,522.011,120,True
+Infosys,fold1,2023,month,1,Adopted average,3191.0,2830.021,0.12,1668.611,6086.473,120,True
+Infosys,fold1,2023,month,2,Adopted average,2420.0,1326.781,0.601,782.066,2854.094,120,True
+Infosys,fold1,2023,month,3,Adopted average,2370.0,3265.272,-0.32,1925.302,7022.382,120,True
+Infosys,fold1,2023,month,4,Adopted average,427.0,4845.413,-2.427,2857.199,10420.119,120,False
+Infosys,fold1,2023,month,5,Adopted average,2213.0,4369.795,-0.68,2576.701,9397.409,120,False
+Infosys,fold1,2023,month,6,Adopted average,3881.0,4463.637,-0.14,2632.045,9599.195,120,True
+Infosys,fold1,2023,month,7,Adopted average,8561.0,9154.76,-0.067,5398.661,19686.398,120,True
+Infosys,fold1,2023,month,8,Adopted average,6066.0,5807.784,0.043,3424.763,12489.481,120,True
+Infosys,fold1,2023,month,9,Adopted average,1694.0,2895.012,-0.536,1706.939,6226.221,120,False
+Infosys,fold1,2023,month,10,Adopted average,1200.0,2408.311,-0.696,1419.905,5179.68,120,False
+Infosys,fold1,2023,month,11,Adopted average,3274.0,3610.022,-0.098,2128.621,7763.689,120,True
+Infosys,fold1,2023,month,12,Adopted average,1814.0,3961.079,-0.781,2335.658,8518.558,120,False
+Mastech Digital,fold1,2023,month,1,Adopted average,288.0,380.398,-0.277,223.932,819.11,120,True
+Mastech Digital,fold1,2023,month,2,Adopted average,336.0,256.887,0.268,151.09,553.528,120,True
+Mastech Digital,fold1,2023,month,3,Adopted average,228.0,331.875,-0.374,195.315,714.773,120,True
+Mastech Digital,fold1,2023,month,4,Adopted average,366.0,410.811,-0.115,241.868,884.507,120,True
+Mastech Digital,fold1,2023,month,5,Adopted average,354.0,404.613,-0.133,238.213,871.179,120,True
+Mastech Digital,fold1,2023,month,6,Adopted average,258.0,488.71,-0.637,287.809,1052.011,120,False
+Mastech Digital,fold1,2023,month,7,Adopted average,168.0,485.89,-1.058,286.146,1045.947,120,False
+Mastech Digital,fold1,2023,month,8,Adopted average,204.0,454.708,-0.799,267.756,978.897,120,False
+Mastech Digital,fold1,2023,month,9,Adopted average,210.0,394.837,-0.629,232.447,850.158,120,False
+Mastech Digital,fold1,2023,month,10,Adopted average,186.0,429.816,-0.835,253.076,925.373,120,False
+Mastech Digital,fold1,2023,month,11,Adopted average,462.0,412.992,0.112,243.154,889.196,120,True
+Mastech Digital,fold1,2023,month,12,Adopted average,360.0,384.435,-0.065,226.312,827.791,120,True
+Tata Consultancy Services,fold1,2023,month,1,Adopted average,538.0,551.885,-0.025,325.067,1187.855,120,True
+Tata Consultancy Services,fold1,2023,month,2,Adopted average,547.0,374.439,0.378,220.417,806.297,120,True
+Tata Consultancy Services,fold1,2023,month,3,Adopted average,553.0,473.349,0.155,278.75,1018.981,120,True
+Tata Consultancy Services,fold1,2023,month,4,Adopted average,496.0,614.101,-0.213,361.759,1321.636,120,True
+Tata Consultancy Services,fold1,2023,month,5,Adopted average,619.0,697.893,-0.12,411.176,1501.812,120,True
+Tata Consultancy Services,fold1,2023,month,6,Adopted average,888.0,879.24,0.01,518.127,1891.758,120,True
+Tata Consultancy Services,fold1,2023,month,7,Adopted average,873.0,1231.14,-0.343,725.662,2648.439,120,True
+Tata Consultancy Services,fold1,2023,month,8,Adopted average,1396.0,1024.499,0.309,603.794,2204.104,120,True
+Tata Consultancy Services,fold1,2023,month,9,Adopted average,1050.0,1006.537,0.042,593.201,2165.481,120,True
+Tata Consultancy Services,fold1,2023,month,10,Adopted average,423.0,757.86,-0.582,446.542,1630.757,120,False
+Tata Consultancy Services,fold1,2023,month,11,Adopted average,393.0,769.852,-0.671,453.614,1656.543,120,False
+Tata Consultancy Services,fold1,2023,month,12,Adopted average,641.0,845.689,-0.277,498.34,1819.614,120,True
+Tech Mahindra,fold1,2023,month,1,Adopted average,63.0,81.861,-0.258,47.868,177.174,120,True
+Tech Mahindra,fold1,2023,month,2,Adopted average,50.0,77.244,-0.428,45.145,167.246,120,True
+Tech Mahindra,fold1,2023,month,3,Adopted average,55.0,73.697,-0.288,43.053,159.619,120,True
+Tech Mahindra,fold1,2023,month,4,Adopted average,50.0,78.642,-0.446,45.969,170.252,120,True
+Tech Mahindra,fold1,2023,month,5,Adopted average,75.0,73.593,0.019,42.992,159.395,120,True
+Tech Mahindra,fold1,2023,month,6,Adopted average,68.0,88.374,-0.259,51.709,191.179,120,True
+Tech Mahindra,fold1,2023,month,7,Adopted average,93.0,85.401,0.084,49.955,184.786,120,True
+Tech Mahindra,fold1,2023,month,8,Adopted average,273.0,157.858,0.545,92.687,340.588,120,True
+Tech Mahindra,fold1,2023,month,9,Adopted average,141.0,124.14,0.126,72.802,268.085,120,True
+Tech Mahindra,fold1,2023,month,10,Adopted average,86.0,77.889,0.098,45.525,168.633,120,True
+Tech Mahindra,fold1,2023,month,11,Adopted average,82.0,78.128,0.048,45.666,169.147,120,True
+Tech Mahindra,fold1,2023,month,12,Adopted average,213.0,79.027,0.984,46.196,171.08,120,False
+Wipro,fold1,2023,month,1,Adopted average,247.0,336.177,-0.307,197.852,724.023,120,True
+Wipro,fold1,2023,month,2,Adopted average,391.0,164.07,0.865,96.351,353.946,120,False
+Wipro,fold1,2023,month,3,Adopted average,481.0,430.676,0.11,253.583,927.222,120,True
+Wipro,fold1,2023,month,4,Adopted average,648.0,233.353,1.019,137.211,502.923,120,False
+Wipro,fold1,2023,month,5,Adopted average,636.0,352.96,0.588,207.75,760.111,120,True
+Wipro,fold1,2023,month,6,Adopted average,486.0,485.957,0.0,286.186,1046.091,120,True
+Wipro,fold1,2023,month,7,Adopted average,2763.0,886.595,1.136,522.464,1907.573,120,False
+Wipro,fold1,2023,month,8,Adopted average,1218.0,691.483,0.566,407.396,1488.029,120,True
+Wipro,fold1,2023,month,9,Adopted average,351.0,441.546,-0.229,259.994,950.595,120,True
+Wipro,fold1,2023,month,10,Adopted average,353.0,398.154,-0.12,234.403,857.291,120,True
+Wipro,fold1,2023,month,11,Adopted average,974.0,370.318,0.965,217.987,797.436,120,False
+Wipro,fold1,2023,month,12,Adopted average,1620.0,424.742,1.337,250.084,914.462,120,False
+Accenture,fold1,2023,quarter,1,Adopted average,510.0,470.943,0.08,278.653,978.022,40,True
+Accenture,fold1,2023,quarter,2,Adopted average,512.0,523.178,-0.022,309.605,1086.381,40,True
+Accenture,fold1,2023,quarter,3,Adopted average,1075.0,683.08,0.453,404.356,1418.089,40,True
+Accenture,fold1,2023,quarter,4,Adopted average,866.0,524.817,0.5,310.576,1089.781,40,True
+Capgemini America,fold1,2023,quarter,1,Adopted average,508.0,600.498,-0.167,355.421,1246.777,40,True
+Capgemini America,fold1,2023,quarter,2,Adopted average,637.0,753.048,-0.167,445.816,1563.234,40,True
+Capgemini America,fold1,2023,quarter,3,Adopted average,1353.0,1072.14,0.232,634.895,2225.174,40,True
+Capgemini America,fold1,2023,quarter,4,Adopted average,719.0,777.618,-0.078,460.375,1614.203,40,True
+Cognizant,fold1,2023,quarter,1,Adopted average,2466.0,2135.81,0.144,1265.179,4431.703,40,True
+Cognizant,fold1,2023,quarter,2,Adopted average,2887.0,2620.75,0.097,1552.534,5437.687,40,True
+Cognizant,fold1,2023,quarter,3,Adopted average,4073.0,3347.657,0.196,1983.267,6945.618,40,True
+Cognizant,fold1,2023,quarter,4,Adopted average,3150.0,2975.531,0.057,1762.761,6173.662,40,True
+Compunnel Software,fold1,2023,quarter,1,Adopted average,388.0,446.573,-0.14,264.212,927.467,40,True
+Compunnel Software,fold1,2023,quarter,2,Adopted average,519.0,512.94,0.012,303.538,1065.142,40,True
+Compunnel Software,fold1,2023,quarter,3,Adopted average,556.0,552.956,0.005,327.25,1148.153,40,True
+Compunnel Software,fold1,2023,quarter,4,Adopted average,495.0,519.974,-0.049,307.706,1079.734,40,True
+HCL America,fold1,2023,quarter,1,Adopted average,631.0,669.865,-0.06,396.525,1390.675,40,True
+HCL America,fold1,2023,quarter,2,Adopted average,772.0,758.71,0.017,449.171,1574.98,40,True
+HCL America,fold1,2023,quarter,3,Adopted average,1136.0,950.21,0.178,562.645,1972.237,40,True
+HCL America,fold1,2023,quarter,4,Adopted average,875.0,887.286,-0.014,525.359,1841.704,40,True
+Infosys,fold1,2023,quarter,1,Adopted average,7981.0,7422.074,0.073,4397.587,15397.789,40,True
+Infosys,fold1,2023,quarter,2,Adopted average,6521.0,13678.845,-0.741,8105.074,28377.141,40,False
+Infosys,fold1,2023,quarter,3,Adopted average,16321.0,17857.556,-0.09,10581.194,37045.664,40,True
+Infosys,fold1,2023,quarter,4,Adopted average,6288.0,9979.412,-0.462,5912.953,20702.856,40,True
+Mastech Digital,fold1,2023,quarter,1,Adopted average,852.0,969.16,-0.129,573.874,2011.547,40,True
+Mastech Digital,fold1,2023,quarter,2,Adopted average,978.0,1304.134,-0.288,772.365,2706.434,40,True
+Mastech Digital,fold1,2023,quarter,3,Adopted average,582.0,1335.435,-0.83,790.913,2771.366,40,False
+Mastech Digital,fold1,2023,quarter,4,Adopted average,1008.0,1227.243,-0.197,726.803,2546.928,40,True
+Tata Consultancy Services,fold1,2023,quarter,1,Adopted average,1638.0,1399.673,0.157,828.977,2904.625,40,True
+Tata Consultancy Services,fold1,2023,quarter,2,Adopted average,2003.0,2191.234,-0.09,1298.021,4546.678,40,True
+Tata Consultancy Services,fold1,2023,quarter,3,Adopted average,3319.0,3262.176,0.017,1932.614,6768.292,40,True
+Tata Consultancy Services,fold1,2023,quarter,4,Adopted average,1457.0,2373.401,-0.488,1405.965,4924.574,40,True
+Tech Mahindra,fold1,2023,quarter,1,Adopted average,168.0,232.802,-0.325,137.541,484.01,40,True
+Tech Mahindra,fold1,2023,quarter,2,Adopted average,193.0,240.609,-0.219,142.167,500.206,40,True
+Tech Mahindra,fold1,2023,quarter,3,Adopted average,507.0,367.399,0.321,217.297,763.225,40,True
+Tech Mahindra,fold1,2023,quarter,4,Adopted average,381.0,235.044,0.481,138.869,488.661,40,True
+Wipro,fold1,2023,quarter,1,Adopted average,1119.0,930.923,0.184,551.217,1932.227,40,True
+Wipro,fold1,2023,quarter,2,Adopted average,1770.0,1072.27,0.501,634.973,2225.444,40,True
+Wipro,fold1,2023,quarter,3,Adopted average,4332.0,2019.624,0.763,1196.333,4190.682,40,False
+Wipro,fold1,2023,quarter,4,Adopted average,2947.0,1193.214,0.904,706.639,2476.336,40,False
+Accenture,fold1,2023,year,1,Adopted average,2963.0,2202.018,0.297,1811.146,3543.721,10,True
+Capgemini America,fold1,2023,year,1,Adopted average,3217.0,3203.304,0.004,2634.779,5154.819,10,True
+Cognizant,fold1,2023,year,1,Adopted average,12576.0,11079.748,0.127,9113.741,17828.25,10,True
+Compunnel Software,fold1,2023,year,1,Adopted average,1958.0,2032.443,-0.037,1671.658,3270.87,10,True
+HCL America,fold1,2023,year,1,Adopted average,3414.0,3266.071,0.044,2686.409,5255.813,10,True
+Infosys,fold1,2023,year,1,Adopted average,37111.0,48937.887,-0.277,40254.882,78743.11,10,False
+Mastech Digital,fold1,2023,year,1,Adopted average,3420.0,4835.972,-0.346,3977.77,7781.83,10,False
+Tata Consultancy Services,fold1,2023,year,1,Adopted average,8417.0,9226.484,-0.092,7589.293,14846.293,10,True
+Tech Mahindra,fold1,2023,year,1,Adopted average,1249.0,1075.854,0.149,884.793,1731.69,10,True
+Wipro,fold1,2023,year,1,Adopted average,10168.0,5216.031,0.667,4290.397,8393.356,10,False
+Accenture,fold2,2024,month,1,Adopted average,110.0,191.111,-0.549,111.415,350.233,240,False
+Accenture,fold2,2024,month,2,Adopted average,124.0,163.591,-0.275,95.312,299.919,240,True
+Accenture,fold2,2024,month,3,Adopted average,139.0,181.427,-0.265,105.748,332.528,240,True
+Accenture,fold2,2024,month,4,Adopted average,163.0,160.471,0.016,93.486,294.214,240,True
+Accenture,fold2,2024,month,5,Adopted average,193.0,184.429,0.045,107.505,338.016,240,True
+Accenture,fold2,2024,month,6,Adopted average,164.0,204.014,-0.217,118.965,373.823,240,True
+Accenture,fold2,2024,month,7,Adopted average,896.0,285.995,1.14,166.937,523.708,240,False
+Accenture,fold2,2024,month,8,Adopted average,344.0,240.861,0.355,140.527,441.19,240,True
+Accenture,fold2,2024,month,9,Adopted average,242.0,194.516,0.217,113.408,356.458,240,True
+Accenture,fold2,2024,month,10,Adopted average,210.0,186.836,0.116,108.914,342.417,240,True
+Accenture,fold2,2024,month,11,Adopted average,314.0,219.466,0.357,128.007,402.074,240,True
+Accenture,fold2,2024,month,12,Adopted average,246.0,197.475,0.219,115.139,361.868,240,True
+Capgemini America,fold2,2024,month,1,Adopted average,284.0,212.056,0.291,123.671,388.526,240,True
+Capgemini America,fold2,2024,month,2,Adopted average,163.0,169.952,-0.042,99.034,311.548,240,True
+Capgemini America,fold2,2024,month,3,Adopted average,152.0,189.104,-0.217,110.241,346.564,240,True
+Capgemini America,fold2,2024,month,4,Adopted average,114.0,189.696,-0.506,110.587,347.646,240,True
+Capgemini America,fold2,2024,month,5,Adopted average,202.0,190.914,0.056,111.3,349.873,240,True
+Capgemini America,fold2,2024,month,6,Adopted average,77.0,254.245,-1.186,148.358,465.66,240,False
+Capgemini America,fold2,2024,month,7,Adopted average,56.0,257.84,-1.513,150.462,472.232,240,False
+Capgemini America,fold2,2024,month,8,Adopted average,278.0,274.997,0.011,160.502,503.6,240,True
+Capgemini America,fold2,2024,month,9,Adopted average,665.0,400.85,0.505,234.145,733.695,240,True
+Capgemini America,fold2,2024,month,10,Adopted average,147.0,197.957,-0.296,115.421,362.749,240,True
+Capgemini America,fold2,2024,month,11,Adopted average,276.0,211.227,0.266,123.186,387.011,240,True
+Capgemini America,fold2,2024,month,12,Adopted average,255.0,227.601,0.113,132.767,416.947,240,True
+Cognizant,fold2,2024,month,1,Adopted average,624.0,879.685,-0.343,514.339,1609.14,240,True
+Cognizant,fold2,2024,month,2,Adopted average,502.0,618.647,-0.209,361.591,1131.889,240,True
+Cognizant,fold2,2024,month,3,Adopted average,376.0,704.726,-0.627,411.961,1289.266,240,False
+Cognizant,fold2,2024,month,4,Adopted average,409.0,767.401,-0.628,448.635,1403.853,240,False
+Cognizant,fold2,2024,month,5,Adopted average,532.0,824.413,-0.437,481.996,1508.087,240,True
+Cognizant,fold2,2024,month,6,Adopted average,747.0,953.817,-0.244,557.718,1744.674,240,True
+Cognizant,fold2,2024,month,7,Adopted average,1006.0,889.069,0.123,519.83,1626.297,240,True
+Cognizant,fold2,2024,month,8,Adopted average,2449.0,1168.324,0.74,683.238,2136.854,240,False
+Cognizant,fold2,2024,month,9,Adopted average,1631.0,987.721,0.501,577.557,1806.66,240,True
+Cognizant,fold2,2024,month,10,Adopted average,927.0,833.242,0.107,487.163,1524.229,240,True
+Cognizant,fold2,2024,month,11,Adopted average,922.0,890.549,0.035,520.696,1629.003,240,True
+Cognizant,fold2,2024,month,12,Adopted average,773.0,845.565,-0.09,494.373,1546.759,240,True
+Compunnel Software,fold2,2024,month,1,Adopted average,143.0,139.511,0.025,81.221,255.894,240,True
+Compunnel Software,fold2,2024,month,2,Adopted average,102.0,120.875,-0.168,70.316,221.822,240,True
+Compunnel Software,fold2,2024,month,3,Adopted average,105.0,121.397,-0.144,70.621,222.776,240,True
+Compunnel Software,fold2,2024,month,4,Adopted average,113.0,122.409,-0.079,71.214,224.626,240,True
+Compunnel Software,fold2,2024,month,5,Adopted average,136.0,147.427,-0.08,85.853,270.366,240,True
+Compunnel Software,fold2,2024,month,6,Adopted average,134.0,166.649,-0.217,97.101,305.51,240,True
+Compunnel Software,fold2,2024,month,7,Adopted average,136.0,155.066,-0.13,90.323,284.333,240,True
+Compunnel Software,fold2,2024,month,8,Adopted average,201.0,170.59,0.163,99.407,312.715,240,True
+Compunnel Software,fold2,2024,month,9,Adopted average,136.0,154.363,-0.126,89.912,283.047,240,True
+Compunnel Software,fold2,2024,month,10,Adopted average,160.0,145.419,0.095,84.678,266.695,240,True
+Compunnel Software,fold2,2024,month,11,Adopted average,145.0,140.254,0.033,81.656,257.252,240,True
+Compunnel Software,fold2,2024,month,12,Adopted average,154.0,131.063,0.16,76.278,240.448,240,True
+HCL America,fold2,2024,month,1,Adopted average,178.0,265.658,-0.399,155.037,486.526,240,True
+HCL America,fold2,2024,month,2,Adopted average,243.0,205.577,0.166,119.88,376.681,240,True
+HCL America,fold2,2024,month,3,Adopted average,151.0,216.252,-0.357,126.127,396.198,240,True
+HCL America,fold2,2024,month,4,Adopted average,177.0,222.708,-0.229,129.904,408.001,240,True
+HCL America,fold2,2024,month,5,Adopted average,156.0,213.022,-0.31,124.236,390.292,240,True
+HCL America,fold2,2024,month,6,Adopted average,210.0,248.996,-0.17,145.287,456.063,240,True
+HCL America,fold2,2024,month,7,Adopted average,166.0,250.435,-0.409,146.129,458.694,240,True
+HCL America,fold2,2024,month,8,Adopted average,1304.0,354.261,1.301,206.883,648.517,240,False
+HCL America,fold2,2024,month,9,Adopted average,225.0,265.108,-0.163,154.715,485.52,240,True
+HCL America,fold2,2024,month,10,Adopted average,224.0,283.706,-0.235,165.598,519.523,240,True
+HCL America,fold2,2024,month,11,Adopted average,285.0,218.818,0.263,127.628,400.889,240,True
+HCL America,fold2,2024,month,12,Adopted average,342.0,240.051,0.353,140.053,439.709,240,True
+Infosys,fold2,2024,month,1,Adopted average,1198.0,2074.421,-0.549,1213.447,3793.454,240,False
+Infosys,fold2,2024,month,2,Adopted average,1003.0,1159.392,-0.145,678.011,2120.523,240,True
+Infosys,fold2,2024,month,3,Adopted average,508.0,1929.597,-1.333,1128.702,3528.675,240,False
+Infosys,fold2,2024,month,4,Adopted average,698.0,2038.621,-1.071,1192.498,3728.001,240,False
+Infosys,fold2,2024,month,5,Adopted average,826.0,2742.99,-1.199,1604.665,5015.786,240,False
+Infosys,fold2,2024,month,6,Adopted average,1224.0,3247.137,-0.975,1899.67,5937.509,240,False
+Infosys,fold2,2024,month,7,Adopted average,3448.0,5110.022,-0.393,2989.75,9343.387,240,True
+Infosys,fold2,2024,month,8,Adopted average,3622.0,4105.279,-0.125,2401.818,7506.434,240,True
+Infosys,fold2,2024,month,9,Adopted average,1249.0,2544.858,-0.711,1488.727,4653.545,240,False
+Infosys,fold2,2024,month,10,Adopted average,488.0,1984.704,-1.401,1160.949,3629.426,240,False
+Infosys,fold2,2024,month,11,Adopted average,373.0,2685.83,-1.972,1571.217,4911.282,240,False
+Infosys,fold2,2024,month,12,Adopted average,745.0,2087.568,-1.03,1221.14,3817.49,240,False
+Mastech Digital,fold2,2024,month,1,Adopted average,570.0,283.825,0.696,165.667,519.74,240,False
+Mastech Digital,fold2,2024,month,2,Adopted average,222.0,218.827,0.014,127.633,400.906,240,True
+Mastech Digital,fold2,2024,month,3,Adopted average,144.0,235.587,-0.49,137.441,431.548,240,True
+Mastech Digital,fold2,2024,month,4,Adopted average,144.0,264.618,-0.605,154.428,484.624,240,False
+Mastech Digital,fold2,2024,month,5,Adopted average,186.0,265.38,-0.354,154.874,486.018,240,True
+Mastech Digital,fold2,2024,month,6,Adopted average,156.0,270.855,-0.549,158.078,496.027,240,False
+Mastech Digital,fold2,2024,month,7,Adopted average,204.0,255.897,-0.226,149.325,468.68,240,True
+Mastech Digital,fold2,2024,month,8,Adopted average,276.0,259.391,0.062,151.37,475.068,240,True
+Mastech Digital,fold2,2024,month,9,Adopted average,240.0,250.027,-0.041,145.89,457.948,240,True
+Mastech Digital,fold2,2024,month,10,Adopted average,318.0,240.817,0.277,140.501,441.11,240,True
+Mastech Digital,fold2,2024,month,11,Adopted average,282.0,286.535,-0.016,167.253,524.695,240,True
+Mastech Digital,fold2,2024,month,12,Adopted average,240.0,254.429,-0.058,148.466,465.996,240,True
+Tata Consultancy Services,fold2,2024,month,1,Adopted average,447.0,490.517,-0.093,286.615,897.631,240,True
+Tata Consultancy Services,fold2,2024,month,2,Adopted average,381.0,351.921,0.079,205.514,644.239,240,True
+Tata Consultancy Services,fold2,2024,month,3,Adopted average,375.0,424.177,-0.123,247.795,776.343,240,True
+Tata Consultancy Services,fold2,2024,month,4,Adopted average,642.0,474.592,0.302,277.296,868.516,240,True
+Tata Consultancy Services,fold2,2024,month,5,Adopted average,851.0,520.521,0.491,304.172,952.487,240,True
+Tata Consultancy Services,fold2,2024,month,6,Adopted average,1947.0,647.12,1.1,378.252,1183.946,240,False
+Tata Consultancy Services,fold2,2024,month,7,Adopted average,560.0,744.446,-0.284,435.203,1361.885,240,True
+Tata Consultancy Services,fold2,2024,month,8,Adopted average,1997.0,824.638,0.884,482.128,1508.499,240,False
+Tata Consultancy Services,fold2,2024,month,9,Adopted average,1084.0,783.439,0.324,458.02,1433.175,240,True
+Tata Consultancy Services,fold2,2024,month,10,Adopted average,510.0,512.272,-0.004,299.345,937.406,240,True
+Tata Consultancy Services,fold2,2024,month,11,Adopted average,454.0,471.335,-0.037,275.39,862.561,240,True
+Tata Consultancy Services,fold2,2024,month,12,Adopted average,588.0,534.954,0.094,312.617,978.875,240,True
+Tech Mahindra,fold2,2024,month,1,Adopted average,83.0,89.921,-0.079,52.203,165.229,240,True
+Tech Mahindra,fold2,2024,month,2,Adopted average,49.0,76.085,-0.433,44.107,139.933,240,True
+Tech Mahindra,fold2,2024,month,3,Adopted average,43.0,65.604,-0.415,37.974,120.771,240,True
+Tech Mahindra,fold2,2024,month,4,Adopted average,55.0,66.726,-0.19,38.63,122.822,240,True
+Tech Mahindra,fold2,2024,month,5,Adopted average,57.0,79.9,-0.333,46.339,146.908,240,True
+Tech Mahindra,fold2,2024,month,6,Adopted average,78.0,85.642,-0.092,49.699,157.406,240,True
+Tech Mahindra,fold2,2024,month,7,Adopted average,103.0,92.015,0.112,53.428,169.058,240,True
+Tech Mahindra,fold2,2024,month,8,Adopted average,405.0,161.643,0.915,94.172,296.357,240,False
+Tech Mahindra,fold2,2024,month,9,Adopted average,194.0,129.246,0.404,75.214,237.126,240,True
+Tech Mahindra,fold2,2024,month,10,Adopted average,75.0,85.339,-0.128,49.522,156.852,240,True
+Tech Mahindra,fold2,2024,month,11,Adopted average,68.0,87.883,-0.253,51.011,161.503,240,True
+Tech Mahindra,fold2,2024,month,12,Adopted average,99.0,106.441,-0.072,61.87,195.432,240,True
+Wipro,fold2,2024,month,1,Adopted average,387.0,442.351,-0.133,258.43,809.57,240,True
+Wipro,fold2,2024,month,2,Adopted average,423.0,249.249,0.527,145.435,456.526,240,True
+Wipro,fold2,2024,month,3,Adopted average,215.0,462.358,-0.763,270.137,846.149,240,False
+Wipro,fold2,2024,month,4,Adopted average,191.0,433.819,-0.817,253.437,793.972,240,False
+Wipro,fold2,2024,month,5,Adopted average,332.0,564.411,-0.529,329.854,1032.731,240,True
+Wipro,fold2,2024,month,6,Adopted average,320.0,574.015,-0.583,335.474,1050.289,240,False
+Wipro,fold2,2024,month,7,Adopted average,1244.0,1147.06,0.081,670.795,2097.977,240,True
+Wipro,fold2,2024,month,8,Adopted average,640.0,897.514,-0.338,524.772,1641.737,240,True
+Wipro,fold2,2024,month,9,Adopted average,351.0,472.346,-0.296,275.982,864.41,240,True
+Wipro,fold2,2024,month,10,Adopted average,359.0,480.033,-0.29,280.48,878.464,240,True
+Wipro,fold2,2024,month,11,Adopted average,534.0,555.544,-0.039,324.666,1016.519,240,True
+Wipro,fold2,2024,month,12,Adopted average,295.0,654.011,-0.794,382.284,1196.545,240,False
+Accenture,fold2,2024,quarter,1,Adopted average,373.0,536.129,-0.362,336.589,978.067,80,True
+Accenture,fold2,2024,quarter,2,Adopted average,520.0,548.914,-0.054,344.625,1001.372,80,True
+Accenture,fold2,2024,quarter,3,Adopted average,1482.0,721.372,0.719,453.016,1315.724,80,False
+Accenture,fold2,2024,quarter,4,Adopted average,770.0,603.777,0.243,379.107,1101.375,80,True
+Capgemini America,fold2,2024,quarter,1,Adopted average,599.0,571.112,0.048,358.576,1041.834,80,True
+Capgemini America,fold2,2024,quarter,2,Adopted average,393.0,634.855,-0.479,398.639,1158.023,80,False
+Capgemini America,fold2,2024,quarter,3,Adopted average,999.0,933.687,0.068,586.457,1702.728,80,True
+Capgemini America,fold2,2024,quarter,4,Adopted average,678.0,636.785,0.063,399.852,1161.541,80,True
+Cognizant,fold2,2024,quarter,1,Adopted average,1502.0,2203.058,-0.383,1384.266,4016.51,80,True
+Cognizant,fold2,2024,quarter,2,Adopted average,1688.0,2545.631,-0.411,1599.576,4640.945,80,True
+Cognizant,fold2,2024,quarter,3,Adopted average,5086.0,3045.114,0.513,1913.504,5551.392,80,True
+Cognizant,fold2,2024,quarter,4,Adopted average,2622.0,2569.356,0.02,1614.487,4684.19,80,True
+Compunnel Software,fold2,2024,quarter,1,Adopted average,350.0,381.783,-0.087,239.582,696.729,80,True
+Compunnel Software,fold2,2024,quarter,2,Adopted average,383.0,436.485,-0.13,273.962,796.438,80,True
+Compunnel Software,fold2,2024,quarter,3,Adopted average,473.0,480.019,-0.015,301.324,875.791,80,True
+Compunnel Software,fold2,2024,quarter,4,Adopted average,459.0,416.736,0.096,261.55,760.44,80,True
+HCL America,fold2,2024,quarter,1,Adopted average,572.0,687.487,-0.184,431.719,1253.959,80,True
+HCL America,fold2,2024,quarter,2,Adopted average,543.0,684.726,-0.232,429.984,1248.927,80,True
+HCL America,fold2,2024,quarter,3,Adopted average,1695.0,869.804,0.667,546.306,1586.283,80,False
+HCL America,fold2,2024,quarter,4,Adopted average,851.0,742.575,0.136,466.342,1354.373,80,True
+Infosys,fold2,2024,quarter,1,Adopted average,2709.0,5163.41,-0.645,3244.868,9412.577,80,False
+Infosys,fold2,2024,quarter,2,Adopted average,2748.0,8028.748,-1.072,5045.753,14635.454,80,False
+Infosys,fold2,2024,quarter,3,Adopted average,8319.0,11760.159,-0.346,7390.971,21436.99,80,True
+Infosys,fold2,2024,quarter,4,Adopted average,1606.0,6758.102,-1.437,4247.143,12319.347,80,False
+Mastech Digital,fold2,2024,quarter,1,Adopted average,936.0,738.239,0.237,463.617,1346.469,80,True
+Mastech Digital,fold2,2024,quarter,2,Adopted average,486.0,800.853,-0.499,502.97,1460.601,80,False
+Mastech Digital,fold2,2024,quarter,3,Adopted average,720.0,765.315,-0.061,480.634,1395.823,80,True
+Mastech Digital,fold2,2024,quarter,4,Adopted average,840.0,781.781,0.072,490.983,1425.837,80,True
+Tata Consultancy Services,fold2,2024,quarter,1,Adopted average,1203.0,1266.615,-0.051,795.705,2309.582,80,True
+Tata Consultancy Services,fold2,2024,quarter,2,Adopted average,3440.0,1642.233,0.739,1031.784,2994.25,80,False
+Tata Consultancy Services,fold2,2024,quarter,3,Adopted average,3641.0,2352.523,0.437,1478.206,4288.952,80,True
+Tata Consultancy Services,fold2,2024,quarter,4,Adopted average,1552.0,1518.561,0.022,954.055,2768.823,80,True
+Tech Mahindra,fold2,2024,quarter,1,Adopted average,175.0,231.61,-0.279,145.197,422.997,80,True
+Tech Mahindra,fold2,2024,quarter,2,Adopted average,190.0,232.268,-0.2,145.611,424.196,80,True
+Tech Mahindra,fold2,2024,quarter,3,Adopted average,702.0,382.904,0.605,240.286,698.772,80,False
+Tech Mahindra,fold2,2024,quarter,4,Adopted average,242.0,279.663,-0.144,175.399,510.587,80,True
+Wipro,fold2,2024,quarter,1,Adopted average,1025.0,1153.958,-0.118,724.899,2104.233,80,True
+Wipro,fold2,2024,quarter,2,Adopted average,843.0,1572.245,-0.623,987.796,2866.677,80,False
+Wipro,fold2,2024,quarter,3,Adopted average,2235.0,2516.92,-0.119,1581.53,4588.611,80,True
+Wipro,fold2,2024,quarter,4,Adopted average,1188.0,1689.588,-0.352,1061.546,3080.568,80,True
+Accenture,fold2,2024,year,1,Adopted average,3145.0,2410.192,0.266,1814.783,3878.679,20,True
+Capgemini America,fold2,2024,year,1,Adopted average,2669.0,2776.439,-0.039,2090.591,4467.981,20,True
+Cognizant,fold2,2024,year,1,Adopted average,10898.0,10363.159,0.05,7803.881,16675.237,20,True
+Compunnel Software,fold2,2024,year,1,Adopted average,1665.0,1715.023,-0.03,1291.276,2760.132,20,True
+HCL America,fold2,2024,year,1,Adopted average,3661.0,2984.592,0.204,2247.343,4802.905,20,True
+Infosys,fold2,2024,year,1,Adopted average,15382.0,31710.419,-0.723,23879.745,51023.607,20,False
+Mastech Digital,fold2,2024,year,1,Adopted average,2982.0,3086.188,-0.034,2323.852,4966.376,20,True
+Tata Consultancy Services,fold2,2024,year,1,Adopted average,9836.0,6779.932,0.372,5105.479,10909.719,20,True
+Tech Mahindra,fold2,2024,year,1,Adopted average,1309.0,1126.445,0.15,848.039,1813.092,20,True
+Wipro,fold2,2024,year,1,Adopted average,5291.0,6932.711,-0.27,5220.532,11155.545,20,True
+Accenture,fold3,2025,month,1,Adopted average,217.0,152.422,0.351,82.571,263.832,360,True
+Accenture,fold3,2025,month,2,Adopted average,107.0,142.215,-0.282,77.011,246.213,360,True
+Accenture,fold3,2025,month,3,Adopted average,165.0,170.747,-0.034,92.553,295.464,360,True
+Accenture,fold3,2025,month,4,Adopted average,159.0,170.831,-0.071,92.599,295.609,360,True
+Accenture,fold3,2025,month,5,Adopted average,183.0,189.172,-0.033,102.59,327.268,360,True
+Accenture,fold3,2025,month,6,Adopted average,179.0,191.42,-0.067,103.814,331.149,360,True
+Accenture,fold3,2025,month,7,Adopted average,441.0,371.915,0.17,202.133,642.713,360,True
+Accenture,fold3,2025,month,8,Adopted average,413.0,268.931,0.428,146.036,464.945,360,True
+Accenture,fold3,2025,month,9,Adopted average,289.0,209.556,0.32,113.693,362.454,360,True
+Accenture,fold3,2025,month,10,Adopted average,218.0,195.451,0.109,106.01,338.107,360,True
+Accenture,fold3,2025,month,11,Adopted average,154.0,219.273,-0.351,118.986,379.227,360,True
+Accenture,fold3,2025,month,12,Adopted average,171.0,200.219,-0.157,108.607,346.337,360,True
+Capgemini America,fold3,2025,month,1,Adopted average,237.0,188.869,0.226,102.425,326.745,360,True
+Capgemini America,fold3,2025,month,2,Adopted average,133.0,142.991,-0.072,77.434,247.552,360,True
+Capgemini America,fold3,2025,month,3,Adopted average,170.0,157.181,0.078,85.164,272.046,360,True
+Capgemini America,fold3,2025,month,4,Adopted average,132.0,140.553,-0.062,76.106,243.344,360,True
+Capgemini America,fold3,2025,month,5,Adopted average,146.0,175.454,-0.183,95.117,303.589,360,True
+Capgemini America,fold3,2025,month,6,Adopted average,184.0,155.63,0.166,84.319,269.369,360,True
+Capgemini America,fold3,2025,month,7,Adopted average,191.0,141.587,0.298,76.669,245.129,360,True
+Capgemini America,fold3,2025,month,8,Adopted average,348.0,234.427,0.394,127.241,405.386,360,True
+Capgemini America,fold3,2025,month,9,Adopted average,415.0,336.239,0.21,182.699,581.13,360,True
+Capgemini America,fold3,2025,month,10,Adopted average,169.0,173.893,-0.028,94.267,300.894,360,True
+Capgemini America,fold3,2025,month,11,Adopted average,185.0,203.343,-0.094,110.309,351.73,360,True
+Capgemini America,fold3,2025,month,12,Adopted average,209.0,191.358,0.088,103.78,331.042,360,True
+Cognizant,fold3,2025,month,1,Adopted average,858.0,624.231,0.318,339.573,1078.251,360,True
+Cognizant,fold3,2025,month,2,Adopted average,570.0,492.111,0.147,267.605,850.191,360,True
+Cognizant,fold3,2025,month,3,Adopted average,610.0,577.635,0.054,314.192,997.819,360,True
+Cognizant,fold3,2025,month,4,Adopted average,691.0,572.507,0.188,311.398,988.967,360,True
+Cognizant,fold3,2025,month,5,Adopted average,560.0,658.311,-0.161,358.137,1137.079,360,True
+Cognizant,fold3,2025,month,6,Adopted average,764.0,777.253,-0.017,422.927,1342.393,360,True
+Cognizant,fold3,2025,month,7,Adopted average,1193.0,899.307,0.282,489.411,1553.078,360,True
+Cognizant,fold3,2025,month,8,Adopted average,1692.0,1127.404,0.406,613.659,1946.811,360,True
+Cognizant,fold3,2025,month,9,Adopted average,1667.0,1033.471,0.478,562.493,1784.667,360,True
+Cognizant,fold3,2025,month,10,Adopted average,961.0,844.929,0.129,459.791,1459.212,360,True
+Cognizant,fold3,2025,month,11,Adopted average,792.0,816.755,-0.031,444.444,1410.58,360,True
+Cognizant,fold3,2025,month,12,Adopted average,675.0,763.753,-0.123,415.573,1319.089,360,True
+Compunnel Software,fold3,2025,month,1,Adopted average,156.0,130.527,0.177,70.645,226.037,360,True
+Compunnel Software,fold3,2025,month,2,Adopted average,145.0,100.765,0.361,54.433,174.663,360,True
+Compunnel Software,fold3,2025,month,3,Adopted average,134.0,101.76,0.273,54.975,176.381,360,True
+Compunnel Software,fold3,2025,month,4,Adopted average,141.0,107.572,0.268,58.141,186.413,360,True
+Compunnel Software,fold3,2025,month,5,Adopted average,211.0,128.105,0.496,69.326,221.856,360,True
+Compunnel Software,fold3,2025,month,6,Adopted average,192.0,137.087,0.335,74.218,237.361,360,True
+Compunnel Software,fold3,2025,month,7,Adopted average,218.0,138.177,0.453,74.812,239.242,360,True
+Compunnel Software,fold3,2025,month,8,Adopted average,225.0,156.134,0.363,84.593,270.239,360,True
+Compunnel Software,fold3,2025,month,9,Adopted average,196.0,143.148,0.312,77.52,247.823,360,True
+Compunnel Software,fold3,2025,month,10,Adopted average,198.0,142.432,0.327,77.13,246.587,360,True
+Compunnel Software,fold3,2025,month,11,Adopted average,206.0,133.552,0.431,72.293,231.259,360,True
+Compunnel Software,fold3,2025,month,12,Adopted average,234.0,128.61,0.595,69.601,222.728,360,False
+HCL America,fold3,2025,month,1,Adopted average,180.0,224.634,-0.22,121.906,388.481,360,True
+HCL America,fold3,2025,month,2,Adopted average,171.0,191.39,-0.112,103.798,331.097,360,True
+HCL America,fold3,2025,month,3,Adopted average,117.0,189.85,-0.481,102.959,328.438,360,True
+HCL America,fold3,2025,month,4,Adopted average,119.0,200.822,-0.52,108.936,347.378,360,True
+HCL America,fold3,2025,month,5,Adopted average,153.0,200.5,-0.269,108.76,346.822,360,True
+HCL America,fold3,2025,month,6,Adopted average,165.0,224.025,-0.304,121.575,387.43,360,True
+HCL America,fold3,2025,month,7,Adopted average,176.0,219.279,-0.219,118.989,379.238,360,True
+HCL America,fold3,2025,month,8,Adopted average,438.0,438.295,-0.001,238.291,757.295,360,True
+HCL America,fold3,2025,month,9,Adopted average,576.0,238.72,0.878,129.579,412.796,360,False
+HCL America,fold3,2025,month,10,Adopted average,180.0,261.526,-0.372,142.002,452.163,360,True
+HCL America,fold3,2025,month,11,Adopted average,203.0,215.314,-0.059,116.83,372.394,360,True
+HCL America,fold3,2025,month,12,Adopted average,200.0,221.209,-0.1,120.041,382.569,360,True
+Infosys,fold3,2025,month,1,Adopted average,520.0,761.466,-0.381,414.327,1315.142,360,True
+Infosys,fold3,2025,month,2,Adopted average,335.0,471.07,-0.34,256.144,813.87,360,True
+Infosys,fold3,2025,month,3,Adopted average,399.0,628.877,-0.454,342.104,1086.271,360,True
+Infosys,fold3,2025,month,4,Adopted average,258.0,859.668,-1.201,467.819,1484.654,360,False
+Infosys,fold3,2025,month,5,Adopted average,382.0,924.687,-0.883,503.236,1596.888,360,False
+Infosys,fold3,2025,month,6,Adopted average,697.0,1134.476,-0.487,617.512,1959.018,360,True
+Infosys,fold3,2025,month,7,Adopted average,774.0,1560.354,-0.7,849.494,2694.154,360,False
+Infosys,fold3,2025,month,8,Adopted average,1381.0,1449.937,-0.049,789.348,2503.556,360,True
+Infosys,fold3,2025,month,9,Adopted average,4414.0,959.706,1.525,522.312,1657.336,360,False
+Infosys,fold3,2025,month,10,Adopted average,866.0,604.689,0.359,328.928,1044.519,360,True
+Infosys,fold3,2025,month,11,Adopted average,1198.0,692.378,0.548,376.694,1195.884,360,False
+Infosys,fold3,2025,month,12,Adopted average,2973.0,783.084,1.333,426.103,1352.458,360,False
+Mastech Digital,fold3,2025,month,1,Adopted average,342.0,245.235,0.331,133.128,424.042,360,True
+Mastech Digital,fold3,2025,month,2,Adopted average,234.0,179.109,0.266,97.108,309.898,360,True
+Mastech Digital,fold3,2025,month,3,Adopted average,186.0,182.877,0.017,99.161,316.402,360,True
+Mastech Digital,fold3,2025,month,4,Adopted average,156.0,198.228,-0.238,107.523,342.9,360,True
+Mastech Digital,fold3,2025,month,5,Adopted average,168.0,214.928,-0.245,116.619,371.727,360,True
+Mastech Digital,fold3,2025,month,6,Adopted average,168.0,219.551,-0.266,119.138,379.707,360,True
+Mastech Digital,fold3,2025,month,7,Adopted average,210.0,234.11,-0.108,127.068,404.838,360,True
+Mastech Digital,fold3,2025,month,8,Adopted average,282.0,249.415,0.122,135.405,431.257,360,True
+Mastech Digital,fold3,2025,month,9,Adopted average,216.0,228.635,-0.057,124.086,395.388,360,True
+Mastech Digital,fold3,2025,month,10,Adopted average,204.0,239.652,-0.16,130.087,414.405,360,True
+Mastech Digital,fold3,2025,month,11,Adopted average,102.0,236.032,-0.833,128.115,408.156,360,False
+Mastech Digital,fold3,2025,month,12,Adopted average,132.0,216.979,-0.494,117.737,375.268,360,True
+Tata Consultancy Services,fold3,2025,month,1,Adopted average,462.0,423.328,0.087,230.138,731.46,360,True
+Tata Consultancy Services,fold3,2025,month,2,Adopted average,351.0,319.439,0.094,173.548,552.13,360,True
+Tata Consultancy Services,fold3,2025,month,3,Adopted average,415.0,368.878,0.118,200.478,637.47,360,True
+Tata Consultancy Services,fold3,2025,month,4,Adopted average,386.0,479.305,-0.216,260.63,828.085,360,True
+Tata Consultancy Services,fold3,2025,month,5,Adopted average,444.0,553.04,-0.219,300.794,955.364,360,True
+Tata Consultancy Services,fold3,2025,month,6,Adopted average,493.0,814.44,-0.501,443.183,1406.583,360,True
+Tata Consultancy Services,fold3,2025,month,7,Adopted average,712.0,651.668,0.088,354.519,1125.612,360,True
+Tata Consultancy Services,fold3,2025,month,8,Adopted average,2440.0,885.425,1.013,481.85,1529.115,360,False
+Tata Consultancy Services,fold3,2025,month,9,Adopted average,1070.0,737.982,0.371,401.535,1274.604,360,True
+Tata Consultancy Services,fold3,2025,month,10,Adopted average,593.0,474.418,0.223,257.968,819.65,360,True
+Tata Consultancy Services,fold3,2025,month,11,Adopted average,347.0,450.13,-0.26,244.738,777.725,360,True
+Tata Consultancy Services,fold3,2025,month,12,Adopted average,355.0,500.977,-0.344,272.435,865.495,360,True
+Tech Mahindra,fold3,2025,month,1,Adopted average,110.0,74.313,0.388,40.024,129.003,360,True
+Tech Mahindra,fold3,2025,month,2,Adopted average,61.0,63.187,-0.035,33.964,109.797,360,True
+Tech Mahindra,fold3,2025,month,3,Adopted average,68.0,53.947,0.228,28.93,93.848,360,True
+Tech Mahindra,fold3,2025,month,4,Adopted average,59.0,64.47,-0.087,34.663,112.012,360,True
+Tech Mahindra,fold3,2025,month,5,Adopted average,53.0,69.646,-0.269,37.482,120.947,360,True
+Tech Mahindra,fold3,2025,month,6,Adopted average,69.0,82.057,-0.171,44.242,142.37,360,True
+Tech Mahindra,fold3,2025,month,7,Adopted average,86.0,90.264,-0.048,48.713,156.537,360,True
+Tech Mahindra,fold3,2025,month,8,Adopted average,90.0,184.254,-0.711,99.911,318.779,360,False
+Tech Mahindra,fold3,2025,month,9,Adopted average,337.0,135.48,0.907,73.343,234.587,360,False
+Tech Mahindra,fold3,2025,month,10,Adopted average,78.0,77.871,0.002,41.962,135.144,360,True
+Tech Mahindra,fold3,2025,month,11,Adopted average,70.0,72.638,-0.036,39.112,126.111,360,True
+Tech Mahindra,fold3,2025,month,12,Adopted average,69.0,84.816,-0.204,45.745,147.133,360,True
+Wipro,fold3,2025,month,1,Adopted average,271.0,280.133,-0.033,152.138,484.282,360,True
+Wipro,fold3,2025,month,2,Adopted average,200.0,206.974,-0.034,112.287,357.997,360,True
+Wipro,fold3,2025,month,3,Adopted average,245.0,276.31,-0.12,150.055,477.683,360,True
+Wipro,fold3,2025,month,4,Adopted average,265.0,239.416,0.101,129.958,413.998,360,True
+Wipro,fold3,2025,month,5,Adopted average,272.0,355.987,-0.268,193.456,615.218,360,True
+Wipro,fold3,2025,month,6,Adopted average,278.0,363.32,-0.267,197.451,627.876,360,True
+Wipro,fold3,2025,month,7,Adopted average,985.0,725.043,0.306,394.487,1252.27,360,True
+Wipro,fold3,2025,month,8,Adopted average,1177.0,508.511,0.838,276.539,878.5,360,False
+Wipro,fold3,2025,month,9,Adopted average,408.0,347.89,0.159,189.046,601.241,360,True
+Wipro,fold3,2025,month,10,Adopted average,400.0,332.558,0.184,180.694,574.776,360,True
+Wipro,fold3,2025,month,11,Adopted average,433.0,375.606,0.142,204.143,649.084,360,True
+Wipro,fold3,2025,month,12,Adopted average,319.0,332.582,-0.042,180.707,574.817,360,True
+Accenture,fold3,2025,quarter,1,Adopted average,489.0,465.384,0.049,285.069,841.878,120,True
+Accenture,fold3,2025,quarter,2,Adopted average,521.0,551.423,-0.057,337.843,997.373,120,True
+Accenture,fold3,2025,quarter,3,Adopted average,1143.0,850.402,0.295,521.229,1537.706,120,True
+Accenture,fold3,2025,quarter,4,Adopted average,543.0,614.943,-0.124,376.804,1112.17,120,True
+Capgemini America,fold3,2025,quarter,1,Adopted average,540.0,489.041,0.099,299.579,884.632,120,True
+Capgemini America,fold3,2025,quarter,2,Adopted average,462.0,471.637,-0.021,288.904,853.179,120,True
+Capgemini America,fold3,2025,quarter,3,Adopted average,954.0,712.253,0.292,436.492,1288.035,120,True
+Capgemini America,fold3,2025,quarter,4,Adopted average,563.0,568.594,-0.01,348.375,1028.405,120,True
+Cognizant,fold3,2025,quarter,1,Adopted average,2038.0,1693.977,0.185,1038.658,3062.267,120,True
+Cognizant,fold3,2025,quarter,2,Adopted average,2015.0,2008.071,0.003,1231.315,3629.917,120,True
+Cognizant,fold3,2025,quarter,3,Adopted average,4552.0,3060.182,0.397,1876.655,5531.357,120,True
+Cognizant,fold3,2025,quarter,4,Adopted average,2428.0,2425.437,0.001,1487.317,4384.207,120,True
+Compunnel Software,fold3,2025,quarter,1,Adopted average,435.0,333.052,0.266,203.899,602.719,120,True
+Compunnel Software,fold3,2025,quarter,2,Adopted average,544.0,372.764,0.377,228.258,674.489,120,True
+Compunnel Software,fold3,2025,quarter,3,Adopted average,639.0,437.459,0.378,267.94,791.41,120,True
+Compunnel Software,fold3,2025,quarter,4,Adopted average,638.0,404.594,0.455,247.781,732.015,120,True
+HCL America,fold3,2025,quarter,1,Adopted average,468.0,605.874,-0.258,371.242,1095.78,120,True
+HCL America,fold3,2025,quarter,2,Adopted average,437.0,625.347,-0.358,383.186,1130.973,120,True
+HCL America,fold3,2025,quarter,3,Adopted average,1190.0,896.294,0.283,549.378,1620.645,120,True
+HCL America,fold3,2025,quarter,4,Adopted average,583.0,698.049,-0.18,427.78,1262.365,120,True
+Infosys,fold3,2025,quarter,1,Adopted average,1254.0,1861.413,-0.395,1141.359,3364.868,120,True
+Infosys,fold3,2025,quarter,2,Adopted average,1337.0,2918.831,-0.78,1789.953,5275.899,120,False
+Infosys,fold3,2025,quarter,3,Adopted average,6569.0,3969.997,0.503,2434.713,7175.631,120,True
+Infosys,fold3,2025,quarter,4,Adopted average,5037.0,2080.151,0.884,1275.527,3760.185,120,False
+Mastech Digital,fold3,2025,quarter,1,Adopted average,762.0,607.221,0.227,372.068,1098.215,120,True
+Mastech Digital,fold3,2025,quarter,2,Adopted average,492.0,632.707,-0.251,387.7,1144.274,120,True
+Mastech Digital,fold3,2025,quarter,3,Adopted average,708.0,712.16,-0.006,436.435,1287.867,120,True
+Mastech Digital,fold3,2025,quarter,4,Adopted average,438.0,692.663,-0.457,424.476,1252.631,120,True
+Tata Consultancy Services,fold3,2025,quarter,1,Adopted average,1228.0,1111.645,0.099,681.469,2009.841,120,True
+Tata Consultancy Services,fold3,2025,quarter,2,Adopted average,1323.0,1846.785,-0.333,1132.386,3338.431,120,True
+Tata Consultancy Services,fold3,2025,quarter,3,Adopted average,4222.0,2275.075,0.618,1395.089,4112.463,120,False
+Tata Consultancy Services,fold3,2025,quarter,4,Adopted average,1295.0,1425.525,-0.096,873.996,2577.104,120,True
+Tech Mahindra,fold3,2025,quarter,1,Adopted average,239.0,191.447,0.221,117.042,346.802,120,True
+Tech Mahindra,fold3,2025,quarter,2,Adopted average,181.0,216.173,-0.177,132.209,391.488,120,True
+Tech Mahindra,fold3,2025,quarter,3,Adopted average,513.0,409.998,0.224,251.096,741.781,120,True
+Tech Mahindra,fold3,2025,quarter,4,Adopted average,217.0,235.325,-0.081,143.956,426.101,120,True
+Wipro,fold3,2025,quarter,1,Adopted average,716.0,763.417,-0.064,467.875,1380.502,120,True
+Wipro,fold3,2025,quarter,2,Adopted average,815.0,958.723,-0.162,587.671,1733.471,120,True
+Wipro,fold3,2025,quarter,3,Adopted average,2570.0,1581.444,0.485,969.633,2858.891,120,True
+Wipro,fold3,2025,quarter,4,Adopted average,1152.0,1040.746,0.101,637.982,1881.708,120,True
+Accenture,fold3,2025,year,1,Adopted average,2696.0,2482.152,0.083,1868.974,3637.11,30,True
+Capgemini America,fold3,2025,year,1,Adopted average,2519.0,2241.525,0.117,1687.766,3284.563,30,True
+Cognizant,fold3,2025,year,1,Adopted average,11033.0,9187.667,0.183,6918.659,13461.477,30,True
+Compunnel Software,fold3,2025,year,1,Adopted average,2256.0,1547.869,0.377,1165.398,2268.275,30,True
+HCL America,fold3,2025,year,1,Adopted average,2678.0,2825.564,-0.054,2127.585,4140.249,30,True
+Infosys,fold3,2025,year,1,Adopted average,14197.0,10830.392,0.271,8155.737,15868.263,30,True
+Mastech Digital,fold3,2025,year,1,Adopted average,2400.0,2644.751,-0.097,1991.421,3875.336,30,True
+Tata Consultancy Services,fold3,2025,year,1,Adopted average,8068.0,6659.03,0.192,5014.432,9756.727,30,True
+Tech Mahindra,fold3,2025,year,1,Adopted average,1150.0,1052.943,0.088,792.687,1543.15,30,True
+Wipro,fold3,2025,year,1,Adopted average,5253.0,4344.33,0.19,3271.314,6365.419,30,True

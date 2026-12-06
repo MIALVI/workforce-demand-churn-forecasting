@@ -1,0 +1,1921 @@
+Company,Month,fold,test_fy,task,horizon,model,y,yhat
+Infosys,2023-10,fold2,2024,1-step,1,Naive,1198.0,1814.0
+Infosys,2023-10,fold2,2024,1-step,1,Seasonal naive,1198.0,3191.0
+Infosys,2023-10,fold2,2024,1-step,1,3-month average,1198.0,2096.0
+Infosys,2023-10,fold2,2024,12-step,1,Naive,1198.0,1814.0
+Infosys,2023-10,fold2,2024,12-step,1,Seasonal naive,1198.0,3191.0
+Infosys,2023-10,fold2,2024,12-step,1,3-month average,1198.0,2096.0
+Infosys,2023-11,fold2,2024,1-step,1,Naive,1003.0,1198.0
+Infosys,2023-11,fold2,2024,1-step,1,Seasonal naive,1003.0,2420.0
+Infosys,2023-11,fold2,2024,1-step,1,3-month average,1003.0,2095.333
+Infosys,2023-11,fold2,2024,12-step,2,Naive,1003.0,1814.0
+Infosys,2023-11,fold2,2024,12-step,2,Seasonal naive,1003.0,2420.0
+Infosys,2023-11,fold2,2024,12-step,2,3-month average,1003.0,2096.0
+Infosys,2023-12,fold2,2024,1-step,1,Naive,508.0,1003.0
+Infosys,2023-12,fold2,2024,1-step,1,Seasonal naive,508.0,2370.0
+Infosys,2023-12,fold2,2024,1-step,1,3-month average,508.0,1338.333
+Infosys,2023-12,fold2,2024,12-step,3,Naive,508.0,1814.0
+Infosys,2023-12,fold2,2024,12-step,3,Seasonal naive,508.0,2370.0
+Infosys,2023-12,fold2,2024,12-step,3,3-month average,508.0,2096.0
+Infosys,2024-01,fold2,2024,1-step,1,Naive,698.0,508.0
+Infosys,2024-01,fold2,2024,1-step,1,Seasonal naive,698.0,427.0
+Infosys,2024-01,fold2,2024,1-step,1,3-month average,698.0,903.0
+Infosys,2024-01,fold2,2024,12-step,4,Naive,698.0,1814.0
+Infosys,2024-01,fold2,2024,12-step,4,Seasonal naive,698.0,427.0
+Infosys,2024-01,fold2,2024,12-step,4,3-month average,698.0,2096.0
+Infosys,2024-02,fold2,2024,1-step,1,Naive,826.0,698.0
+Infosys,2024-02,fold2,2024,1-step,1,Seasonal naive,826.0,2213.0
+Infosys,2024-02,fold2,2024,1-step,1,3-month average,826.0,736.333
+Infosys,2024-02,fold2,2024,12-step,5,Naive,826.0,1814.0
+Infosys,2024-02,fold2,2024,12-step,5,Seasonal naive,826.0,2213.0
+Infosys,2024-02,fold2,2024,12-step,5,3-month average,826.0,2096.0
+Infosys,2024-03,fold2,2024,1-step,1,Naive,1224.0,826.0
+Infosys,2024-03,fold2,2024,1-step,1,Seasonal naive,1224.0,3881.0
+Infosys,2024-03,fold2,2024,1-step,1,3-month average,1224.0,677.333
+Infosys,2024-03,fold2,2024,12-step,6,Naive,1224.0,1814.0
+Infosys,2024-03,fold2,2024,12-step,6,Seasonal naive,1224.0,3881.0
+Infosys,2024-03,fold2,2024,12-step,6,3-month average,1224.0,2096.0
+Infosys,2024-04,fold2,2024,1-step,1,Naive,3448.0,1224.0
+Infosys,2024-04,fold2,2024,1-step,1,Seasonal naive,3448.0,8561.0
+Infosys,2024-04,fold2,2024,1-step,1,3-month average,3448.0,916.0
+Infosys,2024-04,fold2,2024,12-step,7,Naive,3448.0,1814.0
+Infosys,2024-04,fold2,2024,12-step,7,Seasonal naive,3448.0,8561.0
+Infosys,2024-04,fold2,2024,12-step,7,3-month average,3448.0,2096.0
+Infosys,2024-05,fold2,2024,1-step,1,Naive,3622.0,3448.0
+Infosys,2024-05,fold2,2024,1-step,1,Seasonal naive,3622.0,6066.0
+Infosys,2024-05,fold2,2024,1-step,1,3-month average,3622.0,1832.667
+Infosys,2024-05,fold2,2024,12-step,8,Naive,3622.0,1814.0
+Infosys,2024-05,fold2,2024,12-step,8,Seasonal naive,3622.0,6066.0
+Infosys,2024-05,fold2,2024,12-step,8,3-month average,3622.0,2096.0
+Infosys,2024-06,fold2,2024,1-step,1,Naive,1249.0,3622.0
+Infosys,2024-06,fold2,2024,1-step,1,Seasonal naive,1249.0,1694.0
+Infosys,2024-06,fold2,2024,1-step,1,3-month average,1249.0,2764.667
+Infosys,2024-06,fold2,2024,12-step,9,Naive,1249.0,1814.0
+Infosys,2024-06,fold2,2024,12-step,9,Seasonal naive,1249.0,1694.0
+Infosys,2024-06,fold2,2024,12-step,9,3-month average,1249.0,2096.0
+Infosys,2024-07,fold2,2024,1-step,1,Naive,488.0,1249.0
+Infosys,2024-07,fold2,2024,1-step,1,Seasonal naive,488.0,1200.0
+Infosys,2024-07,fold2,2024,1-step,1,3-month average,488.0,2773.0
+Infosys,2024-07,fold2,2024,12-step,10,Naive,488.0,1814.0
+Infosys,2024-07,fold2,2024,12-step,10,Seasonal naive,488.0,1200.0
+Infosys,2024-07,fold2,2024,12-step,10,3-month average,488.0,2096.0
+Infosys,2024-08,fold2,2024,1-step,1,Naive,373.0,488.0
+Infosys,2024-08,fold2,2024,1-step,1,Seasonal naive,373.0,3274.0
+Infosys,2024-08,fold2,2024,1-step,1,3-month average,373.0,1786.333
+Infosys,2024-08,fold2,2024,12-step,11,Naive,373.0,1814.0
+Infosys,2024-08,fold2,2024,12-step,11,Seasonal naive,373.0,3274.0
+Infosys,2024-08,fold2,2024,12-step,11,3-month average,373.0,2096.0
+Infosys,2024-09,fold2,2024,1-step,1,Naive,745.0,373.0
+Infosys,2024-09,fold2,2024,1-step,1,Seasonal naive,745.0,1814.0
+Infosys,2024-09,fold2,2024,1-step,1,3-month average,745.0,703.333
+Infosys,2024-09,fold2,2024,12-step,12,Naive,745.0,1814.0
+Infosys,2024-09,fold2,2024,12-step,12,Seasonal naive,745.0,1814.0
+Infosys,2024-09,fold2,2024,12-step,12,3-month average,745.0,2096.0
+Cognizant,2023-10,fold2,2024,1-step,1,Naive,624.0,1384.0
+Cognizant,2023-10,fold2,2024,1-step,1,Seasonal naive,624.0,1026.0
+Cognizant,2023-10,fold2,2024,1-step,1,3-month average,624.0,1050.0
+Cognizant,2023-10,fold2,2024,12-step,1,Naive,624.0,1384.0
+Cognizant,2023-10,fold2,2024,12-step,1,Seasonal naive,624.0,1026.0
+Cognizant,2023-10,fold2,2024,12-step,1,3-month average,624.0,1050.0
+Cognizant,2023-11,fold2,2024,1-step,1,Naive,502.0,624.0
+Cognizant,2023-11,fold2,2024,1-step,1,Seasonal naive,502.0,848.0
+Cognizant,2023-11,fold2,2024,1-step,1,3-month average,502.0,996.667
+Cognizant,2023-11,fold2,2024,12-step,2,Naive,502.0,1384.0
+Cognizant,2023-11,fold2,2024,12-step,2,Seasonal naive,502.0,848.0
+Cognizant,2023-11,fold2,2024,12-step,2,3-month average,502.0,1050.0
+Cognizant,2023-12,fold2,2024,1-step,1,Naive,376.0,502.0
+Cognizant,2023-12,fold2,2024,1-step,1,Seasonal naive,376.0,592.0
+Cognizant,2023-12,fold2,2024,1-step,1,3-month average,376.0,836.667
+Cognizant,2023-12,fold2,2024,12-step,3,Naive,376.0,1384.0
+Cognizant,2023-12,fold2,2024,12-step,3,Seasonal naive,376.0,592.0
+Cognizant,2023-12,fold2,2024,12-step,3,3-month average,376.0,1050.0
+Cognizant,2024-01,fold2,2024,1-step,1,Naive,409.0,376.0
+Cognizant,2024-01,fold2,2024,1-step,1,Seasonal naive,409.0,844.0
+Cognizant,2024-01,fold2,2024,1-step,1,3-month average,409.0,500.667
+Cognizant,2024-01,fold2,2024,12-step,4,Naive,409.0,1384.0
+Cognizant,2024-01,fold2,2024,12-step,4,Seasonal naive,409.0,844.0
+Cognizant,2024-01,fold2,2024,12-step,4,3-month average,409.0,1050.0
+Cognizant,2024-02,fold2,2024,1-step,1,Naive,532.0,409.0
+Cognizant,2024-02,fold2,2024,1-step,1,Seasonal naive,532.0,895.0
+Cognizant,2024-02,fold2,2024,1-step,1,3-month average,532.0,429.0
+Cognizant,2024-02,fold2,2024,12-step,5,Naive,532.0,1384.0
+Cognizant,2024-02,fold2,2024,12-step,5,Seasonal naive,532.0,895.0
+Cognizant,2024-02,fold2,2024,12-step,5,3-month average,532.0,1050.0
+Cognizant,2024-03,fold2,2024,1-step,1,Naive,747.0,532.0
+Cognizant,2024-03,fold2,2024,1-step,1,Seasonal naive,747.0,1148.0
+Cognizant,2024-03,fold2,2024,1-step,1,3-month average,747.0,439.0
+Cognizant,2024-03,fold2,2024,12-step,6,Naive,747.0,1384.0
+Cognizant,2024-03,fold2,2024,12-step,6,Seasonal naive,747.0,1148.0
+Cognizant,2024-03,fold2,2024,12-step,6,3-month average,747.0,1050.0
+Cognizant,2024-04,fold2,2024,1-step,1,Naive,1006.0,747.0
+Cognizant,2024-04,fold2,2024,1-step,1,Seasonal naive,1006.0,884.0
+Cognizant,2024-04,fold2,2024,1-step,1,3-month average,1006.0,562.667
+Cognizant,2024-04,fold2,2024,12-step,7,Naive,1006.0,1384.0
+Cognizant,2024-04,fold2,2024,12-step,7,Seasonal naive,1006.0,884.0
+Cognizant,2024-04,fold2,2024,12-step,7,3-month average,1006.0,1050.0
+Cognizant,2024-05,fold2,2024,1-step,1,Naive,2449.0,1006.0
+Cognizant,2024-05,fold2,2024,1-step,1,Seasonal naive,2449.0,2063.0
+Cognizant,2024-05,fold2,2024,1-step,1,3-month average,2449.0,761.667
+Cognizant,2024-05,fold2,2024,12-step,8,Naive,2449.0,1384.0
+Cognizant,2024-05,fold2,2024,12-step,8,Seasonal naive,2449.0,2063.0
+Cognizant,2024-05,fold2,2024,12-step,8,3-month average,2449.0,1050.0
+Cognizant,2024-06,fold2,2024,1-step,1,Naive,1631.0,2449.0
+Cognizant,2024-06,fold2,2024,1-step,1,Seasonal naive,1631.0,1126.0
+Cognizant,2024-06,fold2,2024,1-step,1,3-month average,1631.0,1400.667
+Cognizant,2024-06,fold2,2024,12-step,9,Naive,1631.0,1384.0
+Cognizant,2024-06,fold2,2024,12-step,9,Seasonal naive,1631.0,1126.0
+Cognizant,2024-06,fold2,2024,12-step,9,3-month average,1631.0,1050.0
+Cognizant,2024-07,fold2,2024,1-step,1,Naive,927.0,1631.0
+Cognizant,2024-07,fold2,2024,1-step,1,Seasonal naive,927.0,784.0
+Cognizant,2024-07,fold2,2024,1-step,1,3-month average,927.0,1695.333
+Cognizant,2024-07,fold2,2024,12-step,10,Naive,927.0,1384.0
+Cognizant,2024-07,fold2,2024,12-step,10,Seasonal naive,927.0,784.0
+Cognizant,2024-07,fold2,2024,12-step,10,3-month average,927.0,1050.0
+Cognizant,2024-08,fold2,2024,1-step,1,Naive,922.0,927.0
+Cognizant,2024-08,fold2,2024,1-step,1,Seasonal naive,922.0,982.0
+Cognizant,2024-08,fold2,2024,1-step,1,3-month average,922.0,1669.0
+Cognizant,2024-08,fold2,2024,12-step,11,Naive,922.0,1384.0
+Cognizant,2024-08,fold2,2024,12-step,11,Seasonal naive,922.0,982.0
+Cognizant,2024-08,fold2,2024,12-step,11,3-month average,922.0,1050.0
+Cognizant,2024-09,fold2,2024,1-step,1,Naive,773.0,922.0
+Cognizant,2024-09,fold2,2024,1-step,1,Seasonal naive,773.0,1384.0
+Cognizant,2024-09,fold2,2024,1-step,1,3-month average,773.0,1160.0
+Cognizant,2024-09,fold2,2024,12-step,12,Naive,773.0,1384.0
+Cognizant,2024-09,fold2,2024,12-step,12,Seasonal naive,773.0,1384.0
+Cognizant,2024-09,fold2,2024,12-step,12,3-month average,773.0,1050.0
+Tata Consultancy Services,2023-10,fold2,2024,1-step,1,Naive,447.0,641.0
+Tata Consultancy Services,2023-10,fold2,2024,1-step,1,Seasonal naive,447.0,538.0
+Tata Consultancy Services,2023-10,fold2,2024,1-step,1,3-month average,447.0,485.667
+Tata Consultancy Services,2023-10,fold2,2024,12-step,1,Naive,447.0,641.0
+Tata Consultancy Services,2023-10,fold2,2024,12-step,1,Seasonal naive,447.0,538.0
+Tata Consultancy Services,2023-10,fold2,2024,12-step,1,3-month average,447.0,485.667
+Tata Consultancy Services,2023-11,fold2,2024,1-step,1,Naive,381.0,447.0
+Tata Consultancy Services,2023-11,fold2,2024,1-step,1,Seasonal naive,381.0,547.0
+Tata Consultancy Services,2023-11,fold2,2024,1-step,1,3-month average,381.0,493.667
+Tata Consultancy Services,2023-11,fold2,2024,12-step,2,Naive,381.0,641.0
+Tata Consultancy Services,2023-11,fold2,2024,12-step,2,Seasonal naive,381.0,547.0
+Tata Consultancy Services,2023-11,fold2,2024,12-step,2,3-month average,381.0,485.667
+Tata Consultancy Services,2023-12,fold2,2024,1-step,1,Naive,375.0,381.0
+Tata Consultancy Services,2023-12,fold2,2024,1-step,1,Seasonal naive,375.0,553.0
+Tata Consultancy Services,2023-12,fold2,2024,1-step,1,3-month average,375.0,489.667
+Tata Consultancy Services,2023-12,fold2,2024,12-step,3,Naive,375.0,641.0
+Tata Consultancy Services,2023-12,fold2,2024,12-step,3,Seasonal naive,375.0,553.0
+Tata Consultancy Services,2023-12,fold2,2024,12-step,3,3-month average,375.0,485.667
+Tata Consultancy Services,2024-01,fold2,2024,1-step,1,Naive,642.0,375.0
+Tata Consultancy Services,2024-01,fold2,2024,1-step,1,Seasonal naive,642.0,496.0
+Tata Consultancy Services,2024-01,fold2,2024,1-step,1,3-month average,642.0,401.0
+Tata Consultancy Services,2024-01,fold2,2024,12-step,4,Naive,642.0,641.0
+Tata Consultancy Services,2024-01,fold2,2024,12-step,4,Seasonal naive,642.0,496.0
+Tata Consultancy Services,2024-01,fold2,2024,12-step,4,3-month average,642.0,485.667
+Tata Consultancy Services,2024-02,fold2,2024,1-step,1,Naive,851.0,642.0
+Tata Consultancy Services,2024-02,fold2,2024,1-step,1,Seasonal naive,851.0,619.0
+Tata Consultancy Services,2024-02,fold2,2024,1-step,1,3-month average,851.0,466.0
+Tata Consultancy Services,2024-02,fold2,2024,12-step,5,Naive,851.0,641.0
+Tata Consultancy Services,2024-02,fold2,2024,12-step,5,Seasonal naive,851.0,619.0
+Tata Consultancy Services,2024-02,fold2,2024,12-step,5,3-month average,851.0,485.667
+Tata Consultancy Services,2024-03,fold2,2024,1-step,1,Naive,1947.0,851.0
+Tata Consultancy Services,2024-03,fold2,2024,1-step,1,Seasonal naive,1947.0,888.0
+Tata Consultancy Services,2024-03,fold2,2024,1-step,1,3-month average,1947.0,622.667
+Tata Consultancy Services,2024-03,fold2,2024,12-step,6,Naive,1947.0,641.0
+Tata Consultancy Services,2024-03,fold2,2024,12-step,6,Seasonal naive,1947.0,888.0
+Tata Consultancy Services,2024-03,fold2,2024,12-step,6,3-month average,1947.0,485.667
+Tata Consultancy Services,2024-04,fold2,2024,1-step,1,Naive,560.0,1947.0
+Tata Consultancy Services,2024-04,fold2,2024,1-step,1,Seasonal naive,560.0,873.0
+Tata Consultancy Services,2024-04,fold2,2024,1-step,1,3-month average,560.0,1146.667
+Tata Consultancy Services,2024-04,fold2,2024,12-step,7,Naive,560.0,641.0
+Tata Consultancy Services,2024-04,fold2,2024,12-step,7,Seasonal naive,560.0,873.0
+Tata Consultancy Services,2024-04,fold2,2024,12-step,7,3-month average,560.0,485.667
+Tata Consultancy Services,2024-05,fold2,2024,1-step,1,Naive,1997.0,560.0
+Tata Consultancy Services,2024-05,fold2,2024,1-step,1,Seasonal naive,1997.0,1396.0
+Tata Consultancy Services,2024-05,fold2,2024,1-step,1,3-month average,1997.0,1119.333
+Tata Consultancy Services,2024-05,fold2,2024,12-step,8,Naive,1997.0,641.0
+Tata Consultancy Services,2024-05,fold2,2024,12-step,8,Seasonal naive,1997.0,1396.0
+Tata Consultancy Services,2024-05,fold2,2024,12-step,8,3-month average,1997.0,485.667
+Tata Consultancy Services,2024-06,fold2,2024,1-step,1,Naive,1084.0,1997.0
+Tata Consultancy Services,2024-06,fold2,2024,1-step,1,Seasonal naive,1084.0,1050.0
+Tata Consultancy Services,2024-06,fold2,2024,1-step,1,3-month average,1084.0,1501.333
+Tata Consultancy Services,2024-06,fold2,2024,12-step,9,Naive,1084.0,641.0
+Tata Consultancy Services,2024-06,fold2,2024,12-step,9,Seasonal naive,1084.0,1050.0
+Tata Consultancy Services,2024-06,fold2,2024,12-step,9,3-month average,1084.0,485.667
+Tata Consultancy Services,2024-07,fold2,2024,1-step,1,Naive,510.0,1084.0
+Tata Consultancy Services,2024-07,fold2,2024,1-step,1,Seasonal naive,510.0,423.0
+Tata Consultancy Services,2024-07,fold2,2024,1-step,1,3-month average,510.0,1213.667
+Tata Consultancy Services,2024-07,fold2,2024,12-step,10,Naive,510.0,641.0
+Tata Consultancy Services,2024-07,fold2,2024,12-step,10,Seasonal naive,510.0,423.0
+Tata Consultancy Services,2024-07,fold2,2024,12-step,10,3-month average,510.0,485.667
+Tata Consultancy Services,2024-08,fold2,2024,1-step,1,Naive,454.0,510.0
+Tata Consultancy Services,2024-08,fold2,2024,1-step,1,Seasonal naive,454.0,393.0
+Tata Consultancy Services,2024-08,fold2,2024,1-step,1,3-month average,454.0,1197.0
+Tata Consultancy Services,2024-08,fold2,2024,12-step,11,Naive,454.0,641.0
+Tata Consultancy Services,2024-08,fold2,2024,12-step,11,Seasonal naive,454.0,393.0
+Tata Consultancy Services,2024-08,fold2,2024,12-step,11,3-month average,454.0,485.667
+Tata Consultancy Services,2024-09,fold2,2024,1-step,1,Naive,588.0,454.0
+Tata Consultancy Services,2024-09,fold2,2024,1-step,1,Seasonal naive,588.0,641.0
+Tata Consultancy Services,2024-09,fold2,2024,1-step,1,3-month average,588.0,682.667
+Tata Consultancy Services,2024-09,fold2,2024,12-step,12,Naive,588.0,641.0
+Tata Consultancy Services,2024-09,fold2,2024,12-step,12,Seasonal naive,588.0,641.0
+Tata Consultancy Services,2024-09,fold2,2024,12-step,12,3-month average,588.0,485.667
+Wipro,2023-10,fold2,2024,1-step,1,Naive,387.0,1620.0
+Wipro,2023-10,fold2,2024,1-step,1,Seasonal naive,387.0,247.0
+Wipro,2023-10,fold2,2024,1-step,1,3-month average,387.0,982.333
+Wipro,2023-10,fold2,2024,12-step,1,Naive,387.0,1620.0
+Wipro,2023-10,fold2,2024,12-step,1,Seasonal naive,387.0,247.0
+Wipro,2023-10,fold2,2024,12-step,1,3-month average,387.0,982.333
+Wipro,2023-11,fold2,2024,1-step,1,Naive,423.0,387.0
+Wipro,2023-11,fold2,2024,1-step,1,Seasonal naive,423.0,391.0
+Wipro,2023-11,fold2,2024,1-step,1,3-month average,423.0,993.667
+Wipro,2023-11,fold2,2024,12-step,2,Naive,423.0,1620.0
+Wipro,2023-11,fold2,2024,12-step,2,Seasonal naive,423.0,391.0
+Wipro,2023-11,fold2,2024,12-step,2,3-month average,423.0,982.333
+Wipro,2023-12,fold2,2024,1-step,1,Naive,215.0,423.0
+Wipro,2023-12,fold2,2024,1-step,1,Seasonal naive,215.0,481.0
+Wipro,2023-12,fold2,2024,1-step,1,3-month average,215.0,810.0
+Wipro,2023-12,fold2,2024,12-step,3,Naive,215.0,1620.0
+Wipro,2023-12,fold2,2024,12-step,3,Seasonal naive,215.0,481.0
+Wipro,2023-12,fold2,2024,12-step,3,3-month average,215.0,982.333
+Wipro,2024-01,fold2,2024,1-step,1,Naive,191.0,215.0
+Wipro,2024-01,fold2,2024,1-step,1,Seasonal naive,191.0,648.0
+Wipro,2024-01,fold2,2024,1-step,1,3-month average,191.0,341.667
+Wipro,2024-01,fold2,2024,12-step,4,Naive,191.0,1620.0
+Wipro,2024-01,fold2,2024,12-step,4,Seasonal naive,191.0,648.0
+Wipro,2024-01,fold2,2024,12-step,4,3-month average,191.0,982.333
+Wipro,2024-02,fold2,2024,1-step,1,Naive,332.0,191.0
+Wipro,2024-02,fold2,2024,1-step,1,Seasonal naive,332.0,636.0
+Wipro,2024-02,fold2,2024,1-step,1,3-month average,332.0,276.333
+Wipro,2024-02,fold2,2024,12-step,5,Naive,332.0,1620.0
+Wipro,2024-02,fold2,2024,12-step,5,Seasonal naive,332.0,636.0
+Wipro,2024-02,fold2,2024,12-step,5,3-month average,332.0,982.333
+Wipro,2024-03,fold2,2024,1-step,1,Naive,320.0,332.0
+Wipro,2024-03,fold2,2024,1-step,1,Seasonal naive,320.0,486.0
+Wipro,2024-03,fold2,2024,1-step,1,3-month average,320.0,246.0
+Wipro,2024-03,fold2,2024,12-step,6,Naive,320.0,1620.0
+Wipro,2024-03,fold2,2024,12-step,6,Seasonal naive,320.0,486.0
+Wipro,2024-03,fold2,2024,12-step,6,3-month average,320.0,982.333
+Wipro,2024-04,fold2,2024,1-step,1,Naive,1244.0,320.0
+Wipro,2024-04,fold2,2024,1-step,1,Seasonal naive,1244.0,2763.0
+Wipro,2024-04,fold2,2024,1-step,1,3-month average,1244.0,281.0
+Wipro,2024-04,fold2,2024,12-step,7,Naive,1244.0,1620.0
+Wipro,2024-04,fold2,2024,12-step,7,Seasonal naive,1244.0,2763.0
+Wipro,2024-04,fold2,2024,12-step,7,3-month average,1244.0,982.333
+Wipro,2024-05,fold2,2024,1-step,1,Naive,640.0,1244.0
+Wipro,2024-05,fold2,2024,1-step,1,Seasonal naive,640.0,1218.0
+Wipro,2024-05,fold2,2024,1-step,1,3-month average,640.0,632.0
+Wipro,2024-05,fold2,2024,12-step,8,Naive,640.0,1620.0
+Wipro,2024-05,fold2,2024,12-step,8,Seasonal naive,640.0,1218.0
+Wipro,2024-05,fold2,2024,12-step,8,3-month average,640.0,982.333
+Wipro,2024-06,fold2,2024,1-step,1,Naive,351.0,640.0
+Wipro,2024-06,fold2,2024,1-step,1,Seasonal naive,351.0,351.0
+Wipro,2024-06,fold2,2024,1-step,1,3-month average,351.0,734.667
+Wipro,2024-06,fold2,2024,12-step,9,Naive,351.0,1620.0
+Wipro,2024-06,fold2,2024,12-step,9,Seasonal naive,351.0,351.0
+Wipro,2024-06,fold2,2024,12-step,9,3-month average,351.0,982.333
+Wipro,2024-07,fold2,2024,1-step,1,Naive,359.0,351.0
+Wipro,2024-07,fold2,2024,1-step,1,Seasonal naive,359.0,353.0
+Wipro,2024-07,fold2,2024,1-step,1,3-month average,359.0,745.0
+Wipro,2024-07,fold2,2024,12-step,10,Naive,359.0,1620.0
+Wipro,2024-07,fold2,2024,12-step,10,Seasonal naive,359.0,353.0
+Wipro,2024-07,fold2,2024,12-step,10,3-month average,359.0,982.333
+Wipro,2024-08,fold2,2024,1-step,1,Naive,534.0,359.0
+Wipro,2024-08,fold2,2024,1-step,1,Seasonal naive,534.0,974.0
+Wipro,2024-08,fold2,2024,1-step,1,3-month average,534.0,450.0
+Wipro,2024-08,fold2,2024,12-step,11,Naive,534.0,1620.0
+Wipro,2024-08,fold2,2024,12-step,11,Seasonal naive,534.0,974.0
+Wipro,2024-08,fold2,2024,12-step,11,3-month average,534.0,982.333
+Wipro,2024-09,fold2,2024,1-step,1,Naive,295.0,534.0
+Wipro,2024-09,fold2,2024,1-step,1,Seasonal naive,295.0,1620.0
+Wipro,2024-09,fold2,2024,1-step,1,3-month average,295.0,414.667
+Wipro,2024-09,fold2,2024,12-step,12,Naive,295.0,1620.0
+Wipro,2024-09,fold2,2024,12-step,12,Seasonal naive,295.0,1620.0
+Wipro,2024-09,fold2,2024,12-step,12,3-month average,295.0,982.333
+Mastech Digital,2023-10,fold2,2024,1-step,1,Naive,570.0,360.0
+Mastech Digital,2023-10,fold2,2024,1-step,1,Seasonal naive,570.0,288.0
+Mastech Digital,2023-10,fold2,2024,1-step,1,3-month average,570.0,336.0
+Mastech Digital,2023-10,fold2,2024,12-step,1,Naive,570.0,360.0
+Mastech Digital,2023-10,fold2,2024,12-step,1,Seasonal naive,570.0,288.0
+Mastech Digital,2023-10,fold2,2024,12-step,1,3-month average,570.0,336.0
+Mastech Digital,2023-11,fold2,2024,1-step,1,Naive,222.0,570.0
+Mastech Digital,2023-11,fold2,2024,1-step,1,Seasonal naive,222.0,336.0
+Mastech Digital,2023-11,fold2,2024,1-step,1,3-month average,222.0,464.0
+Mastech Digital,2023-11,fold2,2024,12-step,2,Naive,222.0,360.0
+Mastech Digital,2023-11,fold2,2024,12-step,2,Seasonal naive,222.0,336.0
+Mastech Digital,2023-11,fold2,2024,12-step,2,3-month average,222.0,336.0
+Mastech Digital,2023-12,fold2,2024,1-step,1,Naive,144.0,222.0
+Mastech Digital,2023-12,fold2,2024,1-step,1,Seasonal naive,144.0,228.0
+Mastech Digital,2023-12,fold2,2024,1-step,1,3-month average,144.0,384.0
+Mastech Digital,2023-12,fold2,2024,12-step,3,Naive,144.0,360.0
+Mastech Digital,2023-12,fold2,2024,12-step,3,Seasonal naive,144.0,228.0
+Mastech Digital,2023-12,fold2,2024,12-step,3,3-month average,144.0,336.0
+Mastech Digital,2024-01,fold2,2024,1-step,1,Naive,144.0,144.0
+Mastech Digital,2024-01,fold2,2024,1-step,1,Seasonal naive,144.0,366.0
+Mastech Digital,2024-01,fold2,2024,1-step,1,3-month average,144.0,312.0
+Mastech Digital,2024-01,fold2,2024,12-step,4,Naive,144.0,360.0
+Mastech Digital,2024-01,fold2,2024,12-step,4,Seasonal naive,144.0,366.0
+Mastech Digital,2024-01,fold2,2024,12-step,4,3-month average,144.0,336.0
+Mastech Digital,2024-02,fold2,2024,1-step,1,Naive,186.0,144.0
+Mastech Digital,2024-02,fold2,2024,1-step,1,Seasonal naive,186.0,354.0
+Mastech Digital,2024-02,fold2,2024,1-step,1,3-month average,186.0,170.0
+Mastech Digital,2024-02,fold2,2024,12-step,5,Naive,186.0,360.0
+Mastech Digital,2024-02,fold2,2024,12-step,5,Seasonal naive,186.0,354.0
+Mastech Digital,2024-02,fold2,2024,12-step,5,3-month average,186.0,336.0
+Mastech Digital,2024-03,fold2,2024,1-step,1,Naive,156.0,186.0
+Mastech Digital,2024-03,fold2,2024,1-step,1,Seasonal naive,156.0,258.0
+Mastech Digital,2024-03,fold2,2024,1-step,1,3-month average,156.0,158.0
+Mastech Digital,2024-03,fold2,2024,12-step,6,Naive,156.0,360.0
+Mastech Digital,2024-03,fold2,2024,12-step,6,Seasonal naive,156.0,258.0
+Mastech Digital,2024-03,fold2,2024,12-step,6,3-month average,156.0,336.0
+Mastech Digital,2024-04,fold2,2024,1-step,1,Naive,204.0,156.0
+Mastech Digital,2024-04,fold2,2024,1-step,1,Seasonal naive,204.0,168.0
+Mastech Digital,2024-04,fold2,2024,1-step,1,3-month average,204.0,162.0
+Mastech Digital,2024-04,fold2,2024,12-step,7,Naive,204.0,360.0
+Mastech Digital,2024-04,fold2,2024,12-step,7,Seasonal naive,204.0,168.0
+Mastech Digital,2024-04,fold2,2024,12-step,7,3-month average,204.0,336.0
+Mastech Digital,2024-05,fold2,2024,1-step,1,Naive,276.0,204.0
+Mastech Digital,2024-05,fold2,2024,1-step,1,Seasonal naive,276.0,204.0
+Mastech Digital,2024-05,fold2,2024,1-step,1,3-month average,276.0,182.0
+Mastech Digital,2024-05,fold2,2024,12-step,8,Naive,276.0,360.0
+Mastech Digital,2024-05,fold2,2024,12-step,8,Seasonal naive,276.0,204.0
+Mastech Digital,2024-05,fold2,2024,12-step,8,3-month average,276.0,336.0
+Mastech Digital,2024-06,fold2,2024,1-step,1,Naive,240.0,276.0
+Mastech Digital,2024-06,fold2,2024,1-step,1,Seasonal naive,240.0,210.0
+Mastech Digital,2024-06,fold2,2024,1-step,1,3-month average,240.0,212.0
+Mastech Digital,2024-06,fold2,2024,12-step,9,Naive,240.0,360.0
+Mastech Digital,2024-06,fold2,2024,12-step,9,Seasonal naive,240.0,210.0
+Mastech Digital,2024-06,fold2,2024,12-step,9,3-month average,240.0,336.0
+Mastech Digital,2024-07,fold2,2024,1-step,1,Naive,318.0,240.0
+Mastech Digital,2024-07,fold2,2024,1-step,1,Seasonal naive,318.0,186.0
+Mastech Digital,2024-07,fold2,2024,1-step,1,3-month average,318.0,240.0
+Mastech Digital,2024-07,fold2,2024,12-step,10,Naive,318.0,360.0
+Mastech Digital,2024-07,fold2,2024,12-step,10,Seasonal naive,318.0,186.0
+Mastech Digital,2024-07,fold2,2024,12-step,10,3-month average,318.0,336.0
+Mastech Digital,2024-08,fold2,2024,1-step,1,Naive,282.0,318.0
+Mastech Digital,2024-08,fold2,2024,1-step,1,Seasonal naive,282.0,462.0
+Mastech Digital,2024-08,fold2,2024,1-step,1,3-month average,282.0,278.0
+Mastech Digital,2024-08,fold2,2024,12-step,11,Naive,282.0,360.0
+Mastech Digital,2024-08,fold2,2024,12-step,11,Seasonal naive,282.0,462.0
+Mastech Digital,2024-08,fold2,2024,12-step,11,3-month average,282.0,336.0
+Mastech Digital,2024-09,fold2,2024,1-step,1,Naive,240.0,282.0
+Mastech Digital,2024-09,fold2,2024,1-step,1,Seasonal naive,240.0,360.0
+Mastech Digital,2024-09,fold2,2024,1-step,1,3-month average,240.0,280.0
+Mastech Digital,2024-09,fold2,2024,12-step,12,Naive,240.0,360.0
+Mastech Digital,2024-09,fold2,2024,12-step,12,Seasonal naive,240.0,360.0
+Mastech Digital,2024-09,fold2,2024,12-step,12,3-month average,240.0,336.0
+HCL America,2023-10,fold2,2024,1-step,1,Naive,178.0,405.0
+HCL America,2023-10,fold2,2024,1-step,1,Seasonal naive,178.0,205.0
+HCL America,2023-10,fold2,2024,1-step,1,3-month average,178.0,291.667
+HCL America,2023-10,fold2,2024,12-step,1,Naive,178.0,405.0
+HCL America,2023-10,fold2,2024,12-step,1,Seasonal naive,178.0,205.0
+HCL America,2023-10,fold2,2024,12-step,1,3-month average,178.0,291.667
+HCL America,2023-11,fold2,2024,1-step,1,Naive,243.0,178.0
+HCL America,2023-11,fold2,2024,1-step,1,Seasonal naive,243.0,219.0
+HCL America,2023-11,fold2,2024,1-step,1,3-month average,243.0,284.0
+HCL America,2023-11,fold2,2024,12-step,2,Naive,243.0,405.0
+HCL America,2023-11,fold2,2024,12-step,2,Seasonal naive,243.0,219.0
+HCL America,2023-11,fold2,2024,12-step,2,3-month average,243.0,291.667
+HCL America,2023-12,fold2,2024,1-step,1,Naive,151.0,243.0
+HCL America,2023-12,fold2,2024,1-step,1,Seasonal naive,151.0,207.0
+HCL America,2023-12,fold2,2024,1-step,1,3-month average,151.0,275.333
+HCL America,2023-12,fold2,2024,12-step,3,Naive,151.0,405.0
+HCL America,2023-12,fold2,2024,12-step,3,Seasonal naive,151.0,207.0
+HCL America,2023-12,fold2,2024,12-step,3,3-month average,151.0,291.667
+HCL America,2024-01,fold2,2024,1-step,1,Naive,177.0,151.0
+HCL America,2024-01,fold2,2024,1-step,1,Seasonal naive,177.0,246.0
+HCL America,2024-01,fold2,2024,1-step,1,3-month average,177.0,190.667
+HCL America,2024-01,fold2,2024,12-step,4,Naive,177.0,405.0
+HCL America,2024-01,fold2,2024,12-step,4,Seasonal naive,177.0,246.0
+HCL America,2024-01,fold2,2024,12-step,4,3-month average,177.0,291.667
+HCL America,2024-02,fold2,2024,1-step,1,Naive,156.0,177.0
+HCL America,2024-02,fold2,2024,1-step,1,Seasonal naive,156.0,218.0
+HCL America,2024-02,fold2,2024,1-step,1,3-month average,156.0,190.333
+HCL America,2024-02,fold2,2024,12-step,5,Naive,156.0,405.0
+HCL America,2024-02,fold2,2024,12-step,5,Seasonal naive,156.0,218.0
+HCL America,2024-02,fold2,2024,12-step,5,3-month average,156.0,291.667
+HCL America,2024-03,fold2,2024,1-step,1,Naive,210.0,156.0
+HCL America,2024-03,fold2,2024,1-step,1,Seasonal naive,210.0,308.0
+HCL America,2024-03,fold2,2024,1-step,1,3-month average,210.0,161.333
+HCL America,2024-03,fold2,2024,12-step,6,Naive,210.0,405.0
+HCL America,2024-03,fold2,2024,12-step,6,Seasonal naive,210.0,308.0
+HCL America,2024-03,fold2,2024,12-step,6,3-month average,210.0,291.667
+HCL America,2024-04,fold2,2024,1-step,1,Naive,166.0,210.0
+HCL America,2024-04,fold2,2024,1-step,1,Seasonal naive,166.0,271.0
+HCL America,2024-04,fold2,2024,1-step,1,3-month average,166.0,181.0
+HCL America,2024-04,fold2,2024,12-step,7,Naive,166.0,405.0
+HCL America,2024-04,fold2,2024,12-step,7,Seasonal naive,166.0,271.0
+HCL America,2024-04,fold2,2024,12-step,7,3-month average,166.0,291.667
+HCL America,2024-05,fold2,2024,1-step,1,Naive,1304.0,166.0
+HCL America,2024-05,fold2,2024,1-step,1,Seasonal naive,1304.0,603.0
+HCL America,2024-05,fold2,2024,1-step,1,3-month average,1304.0,177.333
+HCL America,2024-05,fold2,2024,12-step,8,Naive,1304.0,405.0
+HCL America,2024-05,fold2,2024,12-step,8,Seasonal naive,1304.0,603.0
+HCL America,2024-05,fold2,2024,12-step,8,3-month average,1304.0,291.667
+HCL America,2024-06,fold2,2024,1-step,1,Naive,225.0,1304.0
+HCL America,2024-06,fold2,2024,1-step,1,Seasonal naive,225.0,262.0
+HCL America,2024-06,fold2,2024,1-step,1,3-month average,225.0,560.0
+HCL America,2024-06,fold2,2024,12-step,9,Naive,225.0,405.0
+HCL America,2024-06,fold2,2024,12-step,9,Seasonal naive,225.0,262.0
+HCL America,2024-06,fold2,2024,12-step,9,3-month average,225.0,291.667
+HCL America,2024-07,fold2,2024,1-step,1,Naive,224.0,225.0
+HCL America,2024-07,fold2,2024,1-step,1,Seasonal naive,224.0,201.0
+HCL America,2024-07,fold2,2024,1-step,1,3-month average,224.0,565.0
+HCL America,2024-07,fold2,2024,12-step,10,Naive,224.0,405.0
+HCL America,2024-07,fold2,2024,12-step,10,Seasonal naive,224.0,201.0
+HCL America,2024-07,fold2,2024,12-step,10,3-month average,224.0,291.667
+HCL America,2024-08,fold2,2024,1-step,1,Naive,285.0,224.0
+HCL America,2024-08,fold2,2024,1-step,1,Seasonal naive,285.0,269.0
+HCL America,2024-08,fold2,2024,1-step,1,3-month average,285.0,584.333
+HCL America,2024-08,fold2,2024,12-step,11,Naive,285.0,405.0
+HCL America,2024-08,fold2,2024,12-step,11,Seasonal naive,285.0,269.0
+HCL America,2024-08,fold2,2024,12-step,11,3-month average,285.0,291.667
+HCL America,2024-09,fold2,2024,1-step,1,Naive,342.0,285.0
+HCL America,2024-09,fold2,2024,1-step,1,Seasonal naive,342.0,405.0
+HCL America,2024-09,fold2,2024,1-step,1,3-month average,342.0,244.667
+HCL America,2024-09,fold2,2024,12-step,12,Naive,342.0,405.0
+HCL America,2024-09,fold2,2024,12-step,12,Seasonal naive,342.0,405.0
+HCL America,2024-09,fold2,2024,12-step,12,3-month average,342.0,291.667
+Capgemini America,2023-10,fold2,2024,1-step,1,Naive,284.0,346.0
+Capgemini America,2023-10,fold2,2024,1-step,1,Seasonal naive,284.0,163.0
+Capgemini America,2023-10,fold2,2024,1-step,1,3-month average,284.0,239.667
+Capgemini America,2023-10,fold2,2024,12-step,1,Naive,284.0,346.0
+Capgemini America,2023-10,fold2,2024,12-step,1,Seasonal naive,284.0,163.0
+Capgemini America,2023-10,fold2,2024,12-step,1,3-month average,284.0,239.667
+Capgemini America,2023-11,fold2,2024,1-step,1,Naive,163.0,284.0
+Capgemini America,2023-11,fold2,2024,1-step,1,Seasonal naive,163.0,163.0
+Capgemini America,2023-11,fold2,2024,1-step,1,3-month average,163.0,280.0
+Capgemini America,2023-11,fold2,2024,12-step,2,Naive,163.0,346.0
+Capgemini America,2023-11,fold2,2024,12-step,2,Seasonal naive,163.0,163.0
+Capgemini America,2023-11,fold2,2024,12-step,2,3-month average,163.0,239.667
+Capgemini America,2023-12,fold2,2024,1-step,1,Naive,152.0,163.0
+Capgemini America,2023-12,fold2,2024,1-step,1,Seasonal naive,152.0,182.0
+Capgemini America,2023-12,fold2,2024,1-step,1,3-month average,152.0,264.333
+Capgemini America,2023-12,fold2,2024,12-step,3,Naive,152.0,346.0
+Capgemini America,2023-12,fold2,2024,12-step,3,Seasonal naive,152.0,182.0
+Capgemini America,2023-12,fold2,2024,12-step,3,3-month average,152.0,239.667
+Capgemini America,2024-01,fold2,2024,1-step,1,Naive,114.0,152.0
+Capgemini America,2024-01,fold2,2024,1-step,1,Seasonal naive,114.0,172.0
+Capgemini America,2024-01,fold2,2024,1-step,1,3-month average,114.0,199.667
+Capgemini America,2024-01,fold2,2024,12-step,4,Naive,114.0,346.0
+Capgemini America,2024-01,fold2,2024,12-step,4,Seasonal naive,114.0,172.0
+Capgemini America,2024-01,fold2,2024,12-step,4,3-month average,114.0,239.667
+Capgemini America,2024-02,fold2,2024,1-step,1,Naive,202.0,114.0
+Capgemini America,2024-02,fold2,2024,1-step,1,Seasonal naive,202.0,148.0
+Capgemini America,2024-02,fold2,2024,1-step,1,3-month average,202.0,143.0
+Capgemini America,2024-02,fold2,2024,12-step,5,Naive,202.0,346.0
+Capgemini America,2024-02,fold2,2024,12-step,5,Seasonal naive,202.0,148.0
+Capgemini America,2024-02,fold2,2024,12-step,5,3-month average,202.0,239.667
+Capgemini America,2024-03,fold2,2024,1-step,1,Naive,77.0,202.0
+Capgemini America,2024-03,fold2,2024,1-step,1,Seasonal naive,77.0,317.0
+Capgemini America,2024-03,fold2,2024,1-step,1,3-month average,77.0,156.0
+Capgemini America,2024-03,fold2,2024,12-step,6,Naive,77.0,346.0
+Capgemini America,2024-03,fold2,2024,12-step,6,Seasonal naive,77.0,317.0
+Capgemini America,2024-03,fold2,2024,12-step,6,3-month average,77.0,239.667
+Capgemini America,2024-04,fold2,2024,1-step,1,Naive,56.0,77.0
+Capgemini America,2024-04,fold2,2024,1-step,1,Seasonal naive,56.0,335.0
+Capgemini America,2024-04,fold2,2024,1-step,1,3-month average,56.0,131.0
+Capgemini America,2024-04,fold2,2024,12-step,7,Naive,56.0,346.0
+Capgemini America,2024-04,fold2,2024,12-step,7,Seasonal naive,56.0,335.0
+Capgemini America,2024-04,fold2,2024,12-step,7,3-month average,56.0,239.667
+Capgemini America,2024-05,fold2,2024,1-step,1,Naive,278.0,56.0
+Capgemini America,2024-05,fold2,2024,1-step,1,Seasonal naive,278.0,287.0
+Capgemini America,2024-05,fold2,2024,1-step,1,3-month average,278.0,111.667
+Capgemini America,2024-05,fold2,2024,12-step,8,Naive,278.0,346.0
+Capgemini America,2024-05,fold2,2024,12-step,8,Seasonal naive,278.0,287.0
+Capgemini America,2024-05,fold2,2024,12-step,8,3-month average,278.0,239.667
+Capgemini America,2024-06,fold2,2024,1-step,1,Naive,665.0,278.0
+Capgemini America,2024-06,fold2,2024,1-step,1,Seasonal naive,665.0,731.0
+Capgemini America,2024-06,fold2,2024,1-step,1,3-month average,665.0,137.0
+Capgemini America,2024-06,fold2,2024,12-step,9,Naive,665.0,346.0
+Capgemini America,2024-06,fold2,2024,12-step,9,Seasonal naive,665.0,731.0
+Capgemini America,2024-06,fold2,2024,12-step,9,3-month average,665.0,239.667
+Capgemini America,2024-07,fold2,2024,1-step,1,Naive,147.0,665.0
+Capgemini America,2024-07,fold2,2024,1-step,1,Seasonal naive,147.0,163.0
+Capgemini America,2024-07,fold2,2024,1-step,1,3-month average,147.0,333.0
+Capgemini America,2024-07,fold2,2024,12-step,10,Naive,147.0,346.0
+Capgemini America,2024-07,fold2,2024,12-step,10,Seasonal naive,147.0,163.0
+Capgemini America,2024-07,fold2,2024,12-step,10,3-month average,147.0,239.667
+Capgemini America,2024-08,fold2,2024,1-step,1,Naive,276.0,147.0
+Capgemini America,2024-08,fold2,2024,1-step,1,Seasonal naive,276.0,210.0
+Capgemini America,2024-08,fold2,2024,1-step,1,3-month average,276.0,363.333
+Capgemini America,2024-08,fold2,2024,12-step,11,Naive,276.0,346.0
+Capgemini America,2024-08,fold2,2024,12-step,11,Seasonal naive,276.0,210.0
+Capgemini America,2024-08,fold2,2024,12-step,11,3-month average,276.0,239.667
+Capgemini America,2024-09,fold2,2024,1-step,1,Naive,255.0,276.0
+Capgemini America,2024-09,fold2,2024,1-step,1,Seasonal naive,255.0,346.0
+Capgemini America,2024-09,fold2,2024,1-step,1,3-month average,255.0,362.667
+Capgemini America,2024-09,fold2,2024,12-step,12,Naive,255.0,346.0
+Capgemini America,2024-09,fold2,2024,12-step,12,Seasonal naive,255.0,346.0
+Capgemini America,2024-09,fold2,2024,12-step,12,3-month average,255.0,239.667
+Accenture,2023-10,fold2,2024,1-step,1,Naive,110.0,256.0
+Accenture,2023-10,fold2,2024,1-step,1,Seasonal naive,110.0,187.0
+Accenture,2023-10,fold2,2024,1-step,1,3-month average,110.0,288.667
+Accenture,2023-10,fold2,2024,12-step,1,Naive,110.0,256.0
+Accenture,2023-10,fold2,2024,12-step,1,Seasonal naive,110.0,187.0
+Accenture,2023-10,fold2,2024,12-step,1,3-month average,110.0,288.667
+Accenture,2023-11,fold2,2024,1-step,1,Naive,124.0,110.0
+Accenture,2023-11,fold2,2024,1-step,1,Seasonal naive,124.0,181.0
+Accenture,2023-11,fold2,2024,1-step,1,3-month average,124.0,276.333
+Accenture,2023-11,fold2,2024,12-step,2,Naive,124.0,256.0
+Accenture,2023-11,fold2,2024,12-step,2,Seasonal naive,124.0,181.0
+Accenture,2023-11,fold2,2024,12-step,2,3-month average,124.0,288.667
+Accenture,2023-12,fold2,2024,1-step,1,Naive,139.0,124.0
+Accenture,2023-12,fold2,2024,1-step,1,Seasonal naive,139.0,142.0
+Accenture,2023-12,fold2,2024,1-step,1,3-month average,139.0,163.333
+Accenture,2023-12,fold2,2024,12-step,3,Naive,139.0,256.0
+Accenture,2023-12,fold2,2024,12-step,3,Seasonal naive,139.0,142.0
+Accenture,2023-12,fold2,2024,12-step,3,3-month average,139.0,288.667
+Accenture,2024-01,fold2,2024,1-step,1,Naive,163.0,139.0
+Accenture,2024-01,fold2,2024,1-step,1,Seasonal naive,163.0,117.0
+Accenture,2024-01,fold2,2024,1-step,1,3-month average,163.0,124.333
+Accenture,2024-01,fold2,2024,12-step,4,Naive,163.0,256.0
+Accenture,2024-01,fold2,2024,12-step,4,Seasonal naive,163.0,117.0
+Accenture,2024-01,fold2,2024,12-step,4,3-month average,163.0,288.667
+Accenture,2024-02,fold2,2024,1-step,1,Naive,193.0,163.0
+Accenture,2024-02,fold2,2024,1-step,1,Seasonal naive,193.0,168.0
+Accenture,2024-02,fold2,2024,1-step,1,3-month average,193.0,142.0
+Accenture,2024-02,fold2,2024,12-step,5,Naive,193.0,256.0
+Accenture,2024-02,fold2,2024,12-step,5,Seasonal naive,193.0,168.0
+Accenture,2024-02,fold2,2024,12-step,5,3-month average,193.0,288.667
+Accenture,2024-03,fold2,2024,1-step,1,Naive,164.0,193.0
+Accenture,2024-03,fold2,2024,1-step,1,Seasonal naive,164.0,227.0
+Accenture,2024-03,fold2,2024,1-step,1,3-month average,164.0,165.0
+Accenture,2024-03,fold2,2024,12-step,6,Naive,164.0,256.0
+Accenture,2024-03,fold2,2024,12-step,6,Seasonal naive,164.0,227.0
+Accenture,2024-03,fold2,2024,12-step,6,3-month average,164.0,288.667
+Accenture,2024-04,fold2,2024,1-step,1,Naive,896.0,164.0
+Accenture,2024-04,fold2,2024,1-step,1,Seasonal naive,896.0,677.0
+Accenture,2024-04,fold2,2024,1-step,1,3-month average,896.0,173.333
+Accenture,2024-04,fold2,2024,12-step,7,Naive,896.0,256.0
+Accenture,2024-04,fold2,2024,12-step,7,Seasonal naive,896.0,677.0
+Accenture,2024-04,fold2,2024,12-step,7,3-month average,896.0,288.667
+Accenture,2024-05,fold2,2024,1-step,1,Naive,344.0,896.0
+Accenture,2024-05,fold2,2024,1-step,1,Seasonal naive,344.0,212.0
+Accenture,2024-05,fold2,2024,1-step,1,3-month average,344.0,417.667
+Accenture,2024-05,fold2,2024,12-step,8,Naive,344.0,256.0
+Accenture,2024-05,fold2,2024,12-step,8,Seasonal naive,344.0,212.0
+Accenture,2024-05,fold2,2024,12-step,8,3-month average,344.0,288.667
+Accenture,2024-06,fold2,2024,1-step,1,Naive,242.0,344.0
+Accenture,2024-06,fold2,2024,1-step,1,Seasonal naive,242.0,186.0
+Accenture,2024-06,fold2,2024,1-step,1,3-month average,242.0,468.0
+Accenture,2024-06,fold2,2024,12-step,9,Naive,242.0,256.0
+Accenture,2024-06,fold2,2024,12-step,9,Seasonal naive,242.0,186.0
+Accenture,2024-06,fold2,2024,12-step,9,3-month average,242.0,288.667
+Accenture,2024-07,fold2,2024,1-step,1,Naive,210.0,242.0
+Accenture,2024-07,fold2,2024,1-step,1,Seasonal naive,210.0,147.0
+Accenture,2024-07,fold2,2024,1-step,1,3-month average,210.0,494.0
+Accenture,2024-07,fold2,2024,12-step,10,Naive,210.0,256.0
+Accenture,2024-07,fold2,2024,12-step,10,Seasonal naive,210.0,147.0
+Accenture,2024-07,fold2,2024,12-step,10,3-month average,210.0,288.667
+Accenture,2024-08,fold2,2024,1-step,1,Naive,314.0,210.0
+Accenture,2024-08,fold2,2024,1-step,1,Seasonal naive,314.0,463.0
+Accenture,2024-08,fold2,2024,1-step,1,3-month average,314.0,265.333
+Accenture,2024-08,fold2,2024,12-step,11,Naive,314.0,256.0
+Accenture,2024-08,fold2,2024,12-step,11,Seasonal naive,314.0,463.0
+Accenture,2024-08,fold2,2024,12-step,11,3-month average,314.0,288.667
+Accenture,2024-09,fold2,2024,1-step,1,Naive,246.0,314.0
+Accenture,2024-09,fold2,2024,1-step,1,Seasonal naive,246.0,256.0
+Accenture,2024-09,fold2,2024,1-step,1,3-month average,246.0,255.333
+Accenture,2024-09,fold2,2024,12-step,12,Naive,246.0,256.0
+Accenture,2024-09,fold2,2024,12-step,12,Seasonal naive,246.0,256.0
+Accenture,2024-09,fold2,2024,12-step,12,3-month average,246.0,288.667
+Compunnel Software,2023-10,fold2,2024,1-step,1,Naive,143.0,151.0
+Compunnel Software,2023-10,fold2,2024,1-step,1,Seasonal naive,143.0,133.0
+Compunnel Software,2023-10,fold2,2024,1-step,1,3-month average,143.0,165.0
+Compunnel Software,2023-10,fold2,2024,12-step,1,Naive,143.0,151.0
+Compunnel Software,2023-10,fold2,2024,12-step,1,Seasonal naive,143.0,133.0
+Compunnel Software,2023-10,fold2,2024,12-step,1,3-month average,143.0,165.0
+Compunnel Software,2023-11,fold2,2024,1-step,1,Naive,102.0,143.0
+Compunnel Software,2023-11,fold2,2024,1-step,1,Seasonal naive,102.0,125.0
+Compunnel Software,2023-11,fold2,2024,1-step,1,3-month average,102.0,154.667
+Compunnel Software,2023-11,fold2,2024,12-step,2,Naive,102.0,151.0
+Compunnel Software,2023-11,fold2,2024,12-step,2,Seasonal naive,102.0,125.0
+Compunnel Software,2023-11,fold2,2024,12-step,2,3-month average,102.0,165.0
+Compunnel Software,2023-12,fold2,2024,1-step,1,Naive,105.0,102.0
+Compunnel Software,2023-12,fold2,2024,1-step,1,Seasonal naive,105.0,130.0
+Compunnel Software,2023-12,fold2,2024,1-step,1,3-month average,105.0,132.0
+Compunnel Software,2023-12,fold2,2024,12-step,3,Naive,105.0,151.0
+Compunnel Software,2023-12,fold2,2024,12-step,3,Seasonal naive,105.0,130.0
+Compunnel Software,2023-12,fold2,2024,12-step,3,3-month average,105.0,165.0
+Compunnel Software,2024-01,fold2,2024,1-step,1,Naive,113.0,105.0
+Compunnel Software,2024-01,fold2,2024,1-step,1,Seasonal naive,113.0,123.0
+Compunnel Software,2024-01,fold2,2024,1-step,1,3-month average,113.0,116.667
+Compunnel Software,2024-01,fold2,2024,12-step,4,Naive,113.0,151.0
+Compunnel Software,2024-01,fold2,2024,12-step,4,Seasonal naive,113.0,123.0
+Compunnel Software,2024-01,fold2,2024,12-step,4,3-month average,113.0,165.0
+Compunnel Software,2024-02,fold2,2024,1-step,1,Naive,136.0,113.0
+Compunnel Software,2024-02,fold2,2024,1-step,1,Seasonal naive,136.0,193.0
+Compunnel Software,2024-02,fold2,2024,1-step,1,3-month average,136.0,106.667
+Compunnel Software,2024-02,fold2,2024,12-step,5,Naive,136.0,151.0
+Compunnel Software,2024-02,fold2,2024,12-step,5,Seasonal naive,136.0,193.0
+Compunnel Software,2024-02,fold2,2024,12-step,5,3-month average,136.0,165.0
+Compunnel Software,2024-03,fold2,2024,1-step,1,Naive,134.0,136.0
+Compunnel Software,2024-03,fold2,2024,1-step,1,Seasonal naive,134.0,203.0
+Compunnel Software,2024-03,fold2,2024,1-step,1,3-month average,134.0,118.0
+Compunnel Software,2024-03,fold2,2024,12-step,6,Naive,134.0,151.0
+Compunnel Software,2024-03,fold2,2024,12-step,6,Seasonal naive,134.0,203.0
+Compunnel Software,2024-03,fold2,2024,12-step,6,3-month average,134.0,165.0
+Compunnel Software,2024-04,fold2,2024,1-step,1,Naive,136.0,134.0
+Compunnel Software,2024-04,fold2,2024,1-step,1,Seasonal naive,136.0,165.0
+Compunnel Software,2024-04,fold2,2024,1-step,1,3-month average,136.0,127.667
+Compunnel Software,2024-04,fold2,2024,12-step,7,Naive,136.0,151.0
+Compunnel Software,2024-04,fold2,2024,12-step,7,Seasonal naive,136.0,165.0
+Compunnel Software,2024-04,fold2,2024,12-step,7,3-month average,136.0,165.0
+Compunnel Software,2024-05,fold2,2024,1-step,1,Naive,201.0,136.0
+Compunnel Software,2024-05,fold2,2024,1-step,1,Seasonal naive,201.0,221.0
+Compunnel Software,2024-05,fold2,2024,1-step,1,3-month average,201.0,135.333
+Compunnel Software,2024-05,fold2,2024,12-step,8,Naive,201.0,151.0
+Compunnel Software,2024-05,fold2,2024,12-step,8,Seasonal naive,201.0,221.0
+Compunnel Software,2024-05,fold2,2024,12-step,8,3-month average,201.0,165.0
+Compunnel Software,2024-06,fold2,2024,1-step,1,Naive,136.0,201.0
+Compunnel Software,2024-06,fold2,2024,1-step,1,Seasonal naive,136.0,170.0
+Compunnel Software,2024-06,fold2,2024,1-step,1,3-month average,136.0,157.0
+Compunnel Software,2024-06,fold2,2024,12-step,9,Naive,136.0,151.0
+Compunnel Software,2024-06,fold2,2024,12-step,9,Seasonal naive,136.0,170.0
+Compunnel Software,2024-06,fold2,2024,12-step,9,3-month average,136.0,165.0
+Compunnel Software,2024-07,fold2,2024,1-step,1,Naive,160.0,136.0
+Compunnel Software,2024-07,fold2,2024,1-step,1,Seasonal naive,160.0,174.0
+Compunnel Software,2024-07,fold2,2024,1-step,1,3-month average,160.0,157.667
+Compunnel Software,2024-07,fold2,2024,12-step,10,Naive,160.0,151.0
+Compunnel Software,2024-07,fold2,2024,12-step,10,Seasonal naive,160.0,174.0
+Compunnel Software,2024-07,fold2,2024,12-step,10,3-month average,160.0,165.0
+Compunnel Software,2024-08,fold2,2024,1-step,1,Naive,145.0,160.0
+Compunnel Software,2024-08,fold2,2024,1-step,1,Seasonal naive,145.0,170.0
+Compunnel Software,2024-08,fold2,2024,1-step,1,3-month average,145.0,165.667
+Compunnel Software,2024-08,fold2,2024,12-step,11,Naive,145.0,151.0
+Compunnel Software,2024-08,fold2,2024,12-step,11,Seasonal naive,145.0,170.0
+Compunnel Software,2024-08,fold2,2024,12-step,11,3-month average,145.0,165.0
+Compunnel Software,2024-09,fold2,2024,1-step,1,Naive,154.0,145.0
+Compunnel Software,2024-09,fold2,2024,1-step,1,Seasonal naive,154.0,151.0
+Compunnel Software,2024-09,fold2,2024,1-step,1,3-month average,154.0,147.0
+Compunnel Software,2024-09,fold2,2024,12-step,12,Naive,154.0,151.0
+Compunnel Software,2024-09,fold2,2024,12-step,12,Seasonal naive,154.0,151.0
+Compunnel Software,2024-09,fold2,2024,12-step,12,3-month average,154.0,165.0
+Tech Mahindra,2023-10,fold2,2024,1-step,1,Naive,83.0,213.0
+Tech Mahindra,2023-10,fold2,2024,1-step,1,Seasonal naive,83.0,63.0
+Tech Mahindra,2023-10,fold2,2024,1-step,1,3-month average,83.0,127.0
+Tech Mahindra,2023-10,fold2,2024,12-step,1,Naive,83.0,213.0
+Tech Mahindra,2023-10,fold2,2024,12-step,1,Seasonal naive,83.0,63.0
+Tech Mahindra,2023-10,fold2,2024,12-step,1,3-month average,83.0,127.0
+Tech Mahindra,2023-11,fold2,2024,1-step,1,Naive,49.0,83.0
+Tech Mahindra,2023-11,fold2,2024,1-step,1,Seasonal naive,49.0,50.0
+Tech Mahindra,2023-11,fold2,2024,1-step,1,3-month average,49.0,126.0
+Tech Mahindra,2023-11,fold2,2024,12-step,2,Naive,49.0,213.0
+Tech Mahindra,2023-11,fold2,2024,12-step,2,Seasonal naive,49.0,50.0
+Tech Mahindra,2023-11,fold2,2024,12-step,2,3-month average,49.0,127.0
+Tech Mahindra,2023-12,fold2,2024,1-step,1,Naive,43.0,49.0
+Tech Mahindra,2023-12,fold2,2024,1-step,1,Seasonal naive,43.0,55.0
+Tech Mahindra,2023-12,fold2,2024,1-step,1,3-month average,43.0,115.0
+Tech Mahindra,2023-12,fold2,2024,12-step,3,Naive,43.0,213.0
+Tech Mahindra,2023-12,fold2,2024,12-step,3,Seasonal naive,43.0,55.0
+Tech Mahindra,2023-12,fold2,2024,12-step,3,3-month average,43.0,127.0
+Tech Mahindra,2024-01,fold2,2024,1-step,1,Naive,55.0,43.0
+Tech Mahindra,2024-01,fold2,2024,1-step,1,Seasonal naive,55.0,50.0
+Tech Mahindra,2024-01,fold2,2024,1-step,1,3-month average,55.0,58.333
+Tech Mahindra,2024-01,fold2,2024,12-step,4,Naive,55.0,213.0
+Tech Mahindra,2024-01,fold2,2024,12-step,4,Seasonal naive,55.0,50.0
+Tech Mahindra,2024-01,fold2,2024,12-step,4,3-month average,55.0,127.0
+Tech Mahindra,2024-02,fold2,2024,1-step,1,Naive,57.0,55.0
+Tech Mahindra,2024-02,fold2,2024,1-step,1,Seasonal naive,57.0,75.0
+Tech Mahindra,2024-02,fold2,2024,1-step,1,3-month average,57.0,49.0
+Tech Mahindra,2024-02,fold2,2024,12-step,5,Naive,57.0,213.0
+Tech Mahindra,2024-02,fold2,2024,12-step,5,Seasonal naive,57.0,75.0
+Tech Mahindra,2024-02,fold2,2024,12-step,5,3-month average,57.0,127.0
+Tech Mahindra,2024-03,fold2,2024,1-step,1,Naive,78.0,57.0
+Tech Mahindra,2024-03,fold2,2024,1-step,1,Seasonal naive,78.0,68.0
+Tech Mahindra,2024-03,fold2,2024,1-step,1,3-month average,78.0,51.667
+Tech Mahindra,2024-03,fold2,2024,12-step,6,Naive,78.0,213.0
+Tech Mahindra,2024-03,fold2,2024,12-step,6,Seasonal naive,78.0,68.0
+Tech Mahindra,2024-03,fold2,2024,12-step,6,3-month average,78.0,127.0
+Tech Mahindra,2024-04,fold2,2024,1-step,1,Naive,103.0,78.0
+Tech Mahindra,2024-04,fold2,2024,1-step,1,Seasonal naive,103.0,93.0
+Tech Mahindra,2024-04,fold2,2024,1-step,1,3-month average,103.0,63.333
+Tech Mahindra,2024-04,fold2,2024,12-step,7,Naive,103.0,213.0
+Tech Mahindra,2024-04,fold2,2024,12-step,7,Seasonal naive,103.0,93.0
+Tech Mahindra,2024-04,fold2,2024,12-step,7,3-month average,103.0,127.0
+Tech Mahindra,2024-05,fold2,2024,1-step,1,Naive,405.0,103.0
+Tech Mahindra,2024-05,fold2,2024,1-step,1,Seasonal naive,405.0,273.0
+Tech Mahindra,2024-05,fold2,2024,1-step,1,3-month average,405.0,79.333
+Tech Mahindra,2024-05,fold2,2024,12-step,8,Naive,405.0,213.0
+Tech Mahindra,2024-05,fold2,2024,12-step,8,Seasonal naive,405.0,273.0
+Tech Mahindra,2024-05,fold2,2024,12-step,8,3-month average,405.0,127.0
+Tech Mahindra,2024-06,fold2,2024,1-step,1,Naive,194.0,405.0
+Tech Mahindra,2024-06,fold2,2024,1-step,1,Seasonal naive,194.0,141.0
+Tech Mahindra,2024-06,fold2,2024,1-step,1,3-month average,194.0,195.333
+Tech Mahindra,2024-06,fold2,2024,12-step,9,Naive,194.0,213.0
+Tech Mahindra,2024-06,fold2,2024,12-step,9,Seasonal naive,194.0,141.0
+Tech Mahindra,2024-06,fold2,2024,12-step,9,3-month average,194.0,127.0
+Tech Mahindra,2024-07,fold2,2024,1-step,1,Naive,75.0,194.0
+Tech Mahindra,2024-07,fold2,2024,1-step,1,Seasonal naive,75.0,86.0
+Tech Mahindra,2024-07,fold2,2024,1-step,1,3-month average,75.0,234.0
+Tech Mahindra,2024-07,fold2,2024,12-step,10,Naive,75.0,213.0
+Tech Mahindra,2024-07,fold2,2024,12-step,10,Seasonal naive,75.0,86.0
+Tech Mahindra,2024-07,fold2,2024,12-step,10,3-month average,75.0,127.0
+Tech Mahindra,2024-08,fold2,2024,1-step,1,Naive,68.0,75.0
+Tech Mahindra,2024-08,fold2,2024,1-step,1,Seasonal naive,68.0,82.0
+Tech Mahindra,2024-08,fold2,2024,1-step,1,3-month average,68.0,224.667
+Tech Mahindra,2024-08,fold2,2024,12-step,11,Naive,68.0,213.0
+Tech Mahindra,2024-08,fold2,2024,12-step,11,Seasonal naive,68.0,82.0
+Tech Mahindra,2024-08,fold2,2024,12-step,11,3-month average,68.0,127.0
+Tech Mahindra,2024-09,fold2,2024,1-step,1,Naive,99.0,68.0
+Tech Mahindra,2024-09,fold2,2024,1-step,1,Seasonal naive,99.0,213.0
+Tech Mahindra,2024-09,fold2,2024,1-step,1,3-month average,99.0,112.333
+Tech Mahindra,2024-09,fold2,2024,12-step,12,Naive,99.0,213.0
+Tech Mahindra,2024-09,fold2,2024,12-step,12,Seasonal naive,99.0,213.0
+Tech Mahindra,2024-09,fold2,2024,12-step,12,3-month average,99.0,127.0
+Infosys,2023-10,fold2,2024,12-step,1,Ridge,1198.0,1668.768
+Cognizant,2023-10,fold2,2024,12-step,1,Ridge,624.0,984.418
+Tata Consultancy Services,2023-10,fold2,2024,12-step,1,Ridge,447.0,514.02
+Wipro,2023-10,fold2,2024,12-step,1,Ridge,387.0,768.251
+Mastech Digital,2023-10,fold2,2024,12-step,1,Ridge,570.0,259.652
+HCL America,2023-10,fold2,2024,12-step,1,Ridge,178.0,260.194
+Capgemini America,2023-10,fold2,2024,12-step,1,Ridge,284.0,267.706
+Accenture,2023-10,fold2,2024,12-step,1,Ridge,110.0,206.851
+Compunnel Software,2023-10,fold2,2024,12-step,1,Ridge,143.0,121.003
+Tech Mahindra,2023-10,fold2,2024,12-step,1,Ridge,83.0,111.657
+Infosys,2023-10,fold2,2024,1-step,1,Ridge,1198.0,1668.768
+Infosys,2023-11,fold2,2024,1-step,1,Ridge,1003.0,1444.868
+Infosys,2023-12,fold2,2024,1-step,1,Ridge,508.0,1431.484
+Infosys,2024-01,fold2,2024,1-step,1,Ridge,698.0,935.527
+Infosys,2024-02,fold2,2024,1-step,1,Ridge,826.0,1424.682
+Infosys,2024-03,fold2,2024,1-step,1,Ridge,1224.0,1638.364
+Infosys,2024-04,fold2,2024,1-step,1,Ridge,3448.0,2045.961
+Infosys,2024-05,fold2,2024,1-step,1,Ridge,3622.0,2748.698
+Infosys,2024-06,fold2,2024,1-step,1,Ridge,1249.0,2067.927
+Infosys,2024-07,fold2,2024,1-step,1,Ridge,488.0,1150.484
+Infosys,2024-08,fold2,2024,1-step,1,Ridge,373.0,842.55
+Infosys,2024-09,fold2,2024,1-step,1,Ridge,745.0,637.971
+Cognizant,2023-10,fold2,2024,1-step,1,Ridge,624.0,984.418
+Cognizant,2023-11,fold2,2024,1-step,1,Ridge,502.0,713.963
+Cognizant,2023-12,fold2,2024,1-step,1,Ridge,376.0,692.376
+Cognizant,2024-01,fold2,2024,1-step,1,Ridge,409.0,684.853
+Cognizant,2024-02,fold2,2024,1-step,1,Ridge,532.0,760.179
+Cognizant,2024-03,fold2,2024,1-step,1,Ridge,747.0,891.375
+Cognizant,2024-04,fold2,2024,1-step,1,Ridge,1006.0,969.287
+Cognizant,2024-05,fold2,2024,1-step,1,Ridge,2449.0,1150.038
+Cognizant,2024-06,fold2,2024,1-step,1,Ridge,1631.0,1468.162
+Cognizant,2024-07,fold2,2024,1-step,1,Ridge,927.0,1064.139
+Cognizant,2024-08,fold2,2024,1-step,1,Ridge,922.0,820.586
+Cognizant,2024-09,fold2,2024,1-step,1,Ridge,773.0,830.027
+Tata Consultancy Services,2023-10,fold2,2024,1-step,1,Ridge,447.0,514.02
+Tata Consultancy Services,2023-11,fold2,2024,1-step,1,Ridge,381.0,459.665
+Tata Consultancy Services,2023-12,fold2,2024,1-step,1,Ridge,375.0,472.236
+Tata Consultancy Services,2024-01,fold2,2024,1-step,1,Ridge,642.0,501.48
+Tata Consultancy Services,2024-02,fold2,2024,1-step,1,Ridge,851.0,701.59
+Tata Consultancy Services,2024-03,fold2,2024,1-step,1,Ridge,1947.0,851.632
+Tata Consultancy Services,2024-04,fold2,2024,1-step,1,Ridge,560.0,1248.193
+Tata Consultancy Services,2024-05,fold2,2024,1-step,1,Ridge,1997.0,710.044
+Tata Consultancy Services,2024-06,fold2,2024,1-step,1,Ridge,1084.0,1159.358
+Tata Consultancy Services,2024-07,fold2,2024,1-step,1,Ridge,510.0,695.467
+Tata Consultancy Services,2024-08,fold2,2024,1-step,1,Ridge,454.0,481.187
+Tata Consultancy Services,2024-09,fold2,2024,1-step,1,Ridge,588.0,473.384
+Wipro,2023-10,fold2,2024,1-step,1,Ridge,387.0,768.251
+Wipro,2023-11,fold2,2024,1-step,1,Ridge,423.0,464.968
+Wipro,2023-12,fold2,2024,1-step,1,Ridge,215.0,568.403
+Wipro,2024-01,fold2,2024,1-step,1,Ridge,191.0,458.289
+Wipro,2024-02,fold2,2024,1-step,1,Ridge,332.0,469.029
+Wipro,2024-03,fold2,2024,1-step,1,Ridge,320.0,582.822
+Wipro,2024-04,fold2,2024,1-step,1,Ridge,1244.0,682.693
+Wipro,2024-05,fold2,2024,1-step,1,Ridge,640.0,1019.096
+Wipro,2024-06,fold2,2024,1-step,1,Ridge,351.0,565.058
+Wipro,2024-07,fold2,2024,1-step,1,Ridge,359.0,411.611
+Wipro,2024-08,fold2,2024,1-step,1,Ridge,534.0,437.0
+Wipro,2024-09,fold2,2024,1-step,1,Ridge,295.0,518.761
+Mastech Digital,2023-10,fold2,2024,1-step,1,Ridge,570.0,259.652
+Mastech Digital,2023-11,fold2,2024,1-step,1,Ridge,222.0,354.403
+Mastech Digital,2023-12,fold2,2024,1-step,1,Ridge,144.0,240.984
+Mastech Digital,2024-01,fold2,2024,1-step,1,Ridge,144.0,239.657
+Mastech Digital,2024-02,fold2,2024,1-step,1,Ridge,186.0,246.416
+Mastech Digital,2024-03,fold2,2024,1-step,1,Ridge,156.0,266.922
+Mastech Digital,2024-04,fold2,2024,1-step,1,Ridge,204.0,227.384
+Mastech Digital,2024-05,fold2,2024,1-step,1,Ridge,276.0,249.179
+Mastech Digital,2024-06,fold2,2024,1-step,1,Ridge,240.0,261.667
+Mastech Digital,2024-07,fold2,2024,1-step,1,Ridge,318.0,221.073
+Mastech Digital,2024-08,fold2,2024,1-step,1,Ridge,282.0,265.041
+Mastech Digital,2024-09,fold2,2024,1-step,1,Ridge,240.0,230.528
+HCL America,2023-10,fold2,2024,1-step,1,Ridge,178.0,260.194
+HCL America,2023-11,fold2,2024,1-step,1,Ridge,243.0,193.595
+HCL America,2023-12,fold2,2024,1-step,1,Ridge,151.0,246.411
+HCL America,2024-01,fold2,2024,1-step,1,Ridge,177.0,218.235
+HCL America,2024-02,fold2,2024,1-step,1,Ridge,156.0,249.264
+HCL America,2024-03,fold2,2024,1-step,1,Ridge,210.0,249.557
+HCL America,2024-04,fold2,2024,1-step,1,Ridge,166.0,273.809
+HCL America,2024-05,fold2,2024,1-step,1,Ridge,1304.0,252.204
+HCL America,2024-06,fold2,2024,1-step,1,Ridge,225.0,577.225
+HCL America,2024-07,fold2,2024,1-step,1,Ridge,224.0,225.628
+HCL America,2024-08,fold2,2024,1-step,1,Ridge,285.0,231.722
+HCL America,2024-09,fold2,2024,1-step,1,Ridge,342.0,245.968
+Capgemini America,2023-10,fold2,2024,1-step,1,Ridge,284.0,267.706
+Capgemini America,2023-11,fold2,2024,1-step,1,Ridge,163.0,260.236
+Capgemini America,2023-12,fold2,2024,1-step,1,Ridge,152.0,229.42
+Capgemini America,2024-01,fold2,2024,1-step,1,Ridge,114.0,243.874
+Capgemini America,2024-02,fold2,2024,1-step,1,Ridge,202.0,223.865
+Capgemini America,2024-03,fold2,2024,1-step,1,Ridge,77.0,328.188
+Capgemini America,2024-04,fold2,2024,1-step,1,Ridge,56.0,207.603
+Capgemini America,2024-05,fold2,2024,1-step,1,Ridge,278.0,169.51
+Capgemini America,2024-06,fold2,2024,1-step,1,Ridge,665.0,349.008
+Capgemini America,2024-07,fold2,2024,1-step,1,Ridge,147.0,375.538
+Capgemini America,2024-08,fold2,2024,1-step,1,Ridge,276.0,182.343
+Capgemini America,2024-09,fold2,2024,1-step,1,Ridge,255.0,260.528
+Accenture,2023-10,fold2,2024,1-step,1,Ridge,110.0,206.851
+Accenture,2023-11,fold2,2024,1-step,1,Ridge,124.0,155.967
+Accenture,2023-12,fold2,2024,1-step,1,Ridge,139.0,173.383
+Accenture,2024-01,fold2,2024,1-step,1,Ridge,163.0,190.497
+Accenture,2024-02,fold2,2024,1-step,1,Ridge,193.0,229.418
+Accenture,2024-03,fold2,2024,1-step,1,Ridge,164.0,264.069
+Accenture,2024-04,fold2,2024,1-step,1,Ridge,896.0,273.97
+Accenture,2024-05,fold2,2024,1-step,1,Ridge,344.0,498.41
+Accenture,2024-06,fold2,2024,1-step,1,Ridge,242.0,286.0
+Accenture,2024-07,fold2,2024,1-step,1,Ridge,210.0,227.47
+Accenture,2024-08,fold2,2024,1-step,1,Ridge,314.0,226.353
+Accenture,2024-09,fold2,2024,1-step,1,Ridge,246.0,239.044
+Compunnel Software,2023-10,fold2,2024,1-step,1,Ridge,143.0,121.003
+Compunnel Software,2023-11,fold2,2024,1-step,1,Ridge,102.0,124.963
+Compunnel Software,2023-12,fold2,2024,1-step,1,Ridge,105.0,118.028
+Compunnel Software,2024-01,fold2,2024,1-step,1,Ridge,113.0,130.384
+Compunnel Software,2024-02,fold2,2024,1-step,1,Ridge,136.0,151.277
+Compunnel Software,2024-03,fold2,2024,1-step,1,Ridge,134.0,168.34
+Compunnel Software,2024-04,fold2,2024,1-step,1,Ridge,136.0,158.041
+Compunnel Software,2024-05,fold2,2024,1-step,1,Ridge,201.0,154.943
+Compunnel Software,2024-06,fold2,2024,1-step,1,Ridge,136.0,162.689
+Compunnel Software,2024-07,fold2,2024,1-step,1,Ridge,160.0,123.982
+Compunnel Software,2024-08,fold2,2024,1-step,1,Ridge,145.0,125.051
+Compunnel Software,2024-09,fold2,2024,1-step,1,Ridge,154.0,112.823
+Tech Mahindra,2023-10,fold2,2024,1-step,1,Ridge,83.0,111.657
+Tech Mahindra,2023-11,fold2,2024,1-step,1,Ridge,49.0,75.168
+Tech Mahindra,2023-12,fold2,2024,1-step,1,Ridge,43.0,69.103
+Tech Mahindra,2024-01,fold2,2024,1-step,1,Ridge,55.0,69.468
+Tech Mahindra,2024-02,fold2,2024,1-step,1,Ridge,57.0,86.448
+Tech Mahindra,2024-03,fold2,2024,1-step,1,Ridge,78.0,88.466
+Tech Mahindra,2024-04,fold2,2024,1-step,1,Ridge,103.0,103.981
+Tech Mahindra,2024-05,fold2,2024,1-step,1,Ridge,405.0,125.519
+Tech Mahindra,2024-06,fold2,2024,1-step,1,Ridge,194.0,203.089
+Tech Mahindra,2024-07,fold2,2024,1-step,1,Ridge,75.0,122.908
+Tech Mahindra,2024-08,fold2,2024,1-step,1,Ridge,68.0,78.687
+Tech Mahindra,2024-09,fold2,2024,1-step,1,Ridge,99.0,82.146
+Infosys,2023-11,fold2,2024,12-step,2,Ridge,1003.0,1586.634
+Cognizant,2023-11,fold2,2024,12-step,2,Ridge,502.0,842.12
+Tata Consultancy Services,2023-11,fold2,2024,12-step,2,Ridge,381.0,484.421
+Wipro,2023-11,fold2,2024,12-step,2,Ridge,423.0,595.265
+Mastech Digital,2023-11,fold2,2024,12-step,2,Ridge,222.0,238.748
+HCL America,2023-11,fold2,2024,12-step,2,Ridge,243.0,229.085
+Capgemini America,2023-11,fold2,2024,12-step,2,Ridge,163.0,243.525
+Accenture,2023-11,fold2,2024,12-step,2,Ridge,124.0,195.398
+Compunnel Software,2023-11,fold2,2024,12-step,2,Ridge,102.0,117.155
+Tech Mahindra,2023-11,fold2,2024,12-step,2,Ridge,49.0,85.485
+Infosys,2023-12,fold2,2024,12-step,3,Ridge,508.0,1700.64
+Cognizant,2023-12,fold2,2024,12-step,3,Ridge,376.0,788.309
+Tata Consultancy Services,2023-12,fold2,2024,12-step,3,Ridge,375.0,512.639
+Wipro,2023-12,fold2,2024,12-step,3,Ridge,215.0,627.735
+Mastech Digital,2023-12,fold2,2024,12-step,3,Ridge,144.0,261.203
+HCL America,2023-12,fold2,2024,12-step,3,Ridge,151.0,253.329
+Capgemini America,2023-12,fold2,2024,12-step,3,Ridge,152.0,254.129
+Accenture,2023-12,fold2,2024,12-step,3,Ridge,139.0,220.043
+Compunnel Software,2023-12,fold2,2024,12-step,3,Ridge,105.0,145.727
+Tech Mahindra,2023-12,fold2,2024,12-step,3,Ridge,43.0,98.915
+Infosys,2024-01,fold2,2024,12-step,4,Ridge,698.0,1326.285
+Cognizant,2024-01,fold2,2024,12-step,4,Ridge,409.0,963.451
+Tata Consultancy Services,2024-01,fold2,2024,12-step,4,Ridge,642.0,572.116
+Wipro,2024-01,fold2,2024,12-step,4,Ridge,191.0,752.886
+Mastech Digital,2024-01,fold2,2024,12-step,4,Ridge,144.0,328.538
+HCL America,2024-01,fold2,2024,12-step,4,Ridge,177.0,301.037
+Capgemini America,2024-01,fold2,2024,12-step,4,Ridge,114.0,289.918
+Accenture,2024-01,fold2,2024,12-step,4,Ridge,163.0,242.547
+Compunnel Software,2024-01,fold2,2024,12-step,4,Ridge,113.0,164.044
+Tech Mahindra,2024-01,fold2,2024,12-step,4,Ridge,55.0,112.723
+Infosys,2024-02,fold2,2024,12-step,5,Ridge,826.0,2030.004
+Cognizant,2024-02,fold2,2024,12-step,5,Ridge,532.0,1097.483
+Tata Consultancy Services,2024-02,fold2,2024,12-step,5,Ridge,851.0,678.023
+Wipro,2024-02,fold2,2024,12-step,5,Ridge,332.0,813.042
+Mastech Digital,2024-02,fold2,2024,12-step,5,Ridge,186.0,367.697
+HCL America,2024-02,fold2,2024,12-step,5,Ridge,156.0,332.161
+Capgemini America,2024-02,fold2,2024,12-step,5,Ridge,202.0,313.059
+Accenture,2024-02,fold2,2024,12-step,5,Ridge,193.0,288.473
+Compunnel Software,2024-02,fold2,2024,12-step,5,Ridge,136.0,207.193
+Tech Mahindra,2024-02,fold2,2024,12-step,5,Ridge,57.0,140.231
+Infosys,2024-03,fold2,2024,12-step,6,Ridge,1224.0,2648.105
+Cognizant,2024-03,fold2,2024,12-step,6,Ridge,747.0,1301.865
+Tata Consultancy Services,2024-03,fold2,2024,12-step,6,Ridge,1947.0,824.186
+Wipro,2024-03,fold2,2024,12-step,6,Ridge,320.0,858.882
+Mastech Digital,2024-03,fold2,2024,12-step,6,Ridge,156.0,398.569
+HCL America,2024-03,fold2,2024,12-step,6,Ridge,210.0,409.661
+Capgemini America,2024-03,fold2,2024,12-step,6,Ridge,77.0,421.995
+Accenture,2024-03,fold2,2024,12-step,6,Ridge,164.0,362.883
+Compunnel Software,2024-03,fold2,2024,12-step,6,Ridge,134.0,235.092
+Tech Mahindra,2024-03,fold2,2024,12-step,6,Ridge,78.0,153.438
+Infosys,2024-04,fold2,2024,12-step,7,Ridge,3448.0,3773.76
+Cognizant,2024-04,fold2,2024,12-step,7,Ridge,1006.0,1480.312
+Tata Consultancy Services,2024-04,fold2,2024,12-step,7,Ridge,560.0,970.762
+Wipro,2024-04,fold2,2024,12-step,7,Ridge,1244.0,1566.206
+Mastech Digital,2024-04,fold2,2024,12-step,7,Ridge,204.0,385.346
+HCL America,2024-04,fold2,2024,12-step,7,Ridge,166.0,445.144
+Capgemini America,2024-04,fold2,2024,12-step,7,Ridge,56.0,538.042
+Accenture,2024-04,fold2,2024,12-step,7,Ridge,896.0,519.285
+Compunnel Software,2024-04,fold2,2024,12-step,7,Ridge,136.0,202.809
+Tech Mahindra,2024-04,fold2,2024,12-step,7,Ridge,103.0,176.291
+Infosys,2024-05,fold2,2024,12-step,8,Ridge,3622.0,3035.167
+Cognizant,2024-05,fold2,2024,12-step,8,Ridge,2449.0,1755.273
+Tata Consultancy Services,2024-05,fold2,2024,12-step,8,Ridge,1997.0,1088.46
+Wipro,2024-05,fold2,2024,12-step,8,Ridge,640.0,1137.928
+Mastech Digital,2024-05,fold2,2024,12-step,8,Ridge,276.0,368.038
+HCL America,2024-05,fold2,2024,12-step,8,Ridge,1304.0,524.121
+Capgemini America,2024-05,fold2,2024,12-step,8,Ridge,278.0,499.494
+Accenture,2024-05,fold2,2024,12-step,8,Ridge,344.0,338.297
+Compunnel Software,2024-05,fold2,2024,12-step,8,Ridge,201.0,207.489
+Tech Mahindra,2024-05,fold2,2024,12-step,8,Ridge,405.0,233.853
+Infosys,2024-06,fold2,2024,12-step,9,Ridge,1249.0,1953.828
+Cognizant,2024-06,fold2,2024,12-step,9,Ridge,1631.0,1324.496
+Tata Consultancy Services,2024-06,fold2,2024,12-step,9,Ridge,1084.0,881.765
+Wipro,2024-06,fold2,2024,12-step,9,Ridge,351.0,702.38
+Mastech Digital,2024-06,fold2,2024,12-step,9,Ridge,240.0,344.89
+HCL America,2024-06,fold2,2024,12-step,9,Ridge,225.0,375.391
+Capgemini America,2024-06,fold2,2024,12-step,9,Ridge,665.0,576.535
+Accenture,2024-06,fold2,2024,12-step,9,Ridge,242.0,309.581
+Compunnel Software,2024-06,fold2,2024,12-step,9,Ridge,136.0,175.019
+Tech Mahindra,2024-06,fold2,2024,12-step,9,Ridge,194.0,172.619
+Infosys,2024-07,fold2,2024,12-step,10,Ridge,488.0,1691.852
+Cognizant,2024-07,fold2,2024,12-step,10,Ridge,927.0,1093.695
+Tata Consultancy Services,2024-07,fold2,2024,12-step,10,Ridge,510.0,609.576
+Wipro,2024-07,fold2,2024,12-step,10,Ridge,359.0,709.434
+Mastech Digital,2024-07,fold2,2024,12-step,10,Ridge,318.0,336.102
+HCL America,2024-07,fold2,2024,12-step,10,Ridge,224.0,319.23
+Capgemini America,2024-07,fold2,2024,12-step,10,Ridge,147.0,364.343
+Accenture,2024-07,fold2,2024,12-step,10,Ridge,210.0,291.218
+Compunnel Software,2024-07,fold2,2024,12-step,10,Ridge,160.0,156.966
+Tech Mahindra,2024-07,fold2,2024,12-step,10,Ridge,75.0,140.533
+Infosys,2024-08,fold2,2024,12-step,11,Ridge,373.0,1852.589
+Cognizant,2024-08,fold2,2024,12-step,11,Ridge,922.0,1110.099
+Tata Consultancy Services,2024-08,fold2,2024,12-step,11,Ridge,454.0,557.673
+Wipro,2024-08,fold2,2024,12-step,11,Ridge,534.0,855.063
+Mastech Digital,2024-08,fold2,2024,12-step,11,Ridge,282.0,367.918
+HCL America,2024-08,fold2,2024,12-step,11,Ridge,285.0,318.955
+Capgemini America,2024-08,fold2,2024,12-step,11,Ridge,276.0,373.818
+Accenture,2024-08,fold2,2024,12-step,11,Ridge,314.0,328.113
+Compunnel Software,2024-08,fold2,2024,12-step,11,Ridge,145.0,130.872
+Tech Mahindra,2024-08,fold2,2024,12-step,11,Ridge,68.0,135.081
+Infosys,2024-09,fold2,2024,12-step,12,Ridge,745.0,1513.581
+Cognizant,2024-09,fold2,2024,12-step,12,Ridge,773.0,1082.893
+Tata Consultancy Services,2024-09,fold2,2024,12-step,12,Ridge,588.0,561.305
+Wipro,2024-09,fold2,2024,12-step,12,Ridge,295.0,860.346
+Mastech Digital,2024-09,fold2,2024,12-step,12,Ridge,240.0,321.235
+HCL America,2024-09,fold2,2024,12-step,12,Ridge,342.0,309.405
+Capgemini America,2024-09,fold2,2024,12-step,12,Ridge,255.0,381.461
+Accenture,2024-09,fold2,2024,12-step,12,Ridge,246.0,260.954
+Compunnel Software,2024-09,fold2,2024,12-step,12,Ridge,154.0,113.048
+Tech Mahindra,2024-09,fold2,2024,12-step,12,Ridge,99.0,145.189
+Infosys,2023-10,fold2,2024,12-step,1,Gradient Boosting,1198.0,1718.778
+Cognizant,2023-10,fold2,2024,12-step,1,Gradient Boosting,624.0,923.834
+Tata Consultancy Services,2023-10,fold2,2024,12-step,1,Gradient Boosting,447.0,492.365
+Wipro,2023-10,fold2,2024,12-step,1,Gradient Boosting,387.0,682.298
+Mastech Digital,2023-10,fold2,2024,12-step,1,Gradient Boosting,570.0,332.263
+HCL America,2023-10,fold2,2024,12-step,1,Gradient Boosting,178.0,361.043
+Capgemini America,2023-10,fold2,2024,12-step,1,Gradient Boosting,284.0,313.418
+Accenture,2023-10,fold2,2024,12-step,1,Gradient Boosting,110.0,243.481
+Compunnel Software,2023-10,fold2,2024,12-step,1,Gradient Boosting,143.0,161.069
+Tech Mahindra,2023-10,fold2,2024,12-step,1,Gradient Boosting,83.0,184.239
+Infosys,2023-10,fold2,2024,1-step,1,Gradient Boosting,1198.0,1718.778
+Infosys,2023-11,fold2,2024,1-step,1,Gradient Boosting,1003.0,1643.064
+Infosys,2023-12,fold2,2024,1-step,1,Gradient Boosting,508.0,1305.798
+Infosys,2024-01,fold2,2024,1-step,1,Gradient Boosting,698.0,708.996
+Infosys,2024-02,fold2,2024,1-step,1,Gradient Boosting,826.0,1407.35
+Infosys,2024-03,fold2,2024,1-step,1,Gradient Boosting,1224.0,1832.92
+Infosys,2024-04,fold2,2024,1-step,1,Gradient Boosting,3448.0,2571.68
+Infosys,2024-05,fold2,2024,1-step,1,Gradient Boosting,3622.0,3026.609
+Infosys,2024-06,fold2,2024,1-step,1,Gradient Boosting,1249.0,1797.078
+Infosys,2024-07,fold2,2024,1-step,1,Gradient Boosting,488.0,1115.33
+Infosys,2024-08,fold2,2024,1-step,1,Gradient Boosting,373.0,790.09
+Infosys,2024-09,fold2,2024,1-step,1,Gradient Boosting,745.0,590.402
+Cognizant,2023-10,fold2,2024,1-step,1,Gradient Boosting,624.0,923.834
+Cognizant,2023-11,fold2,2024,1-step,1,Gradient Boosting,502.0,649.377
+Cognizant,2023-12,fold2,2024,1-step,1,Gradient Boosting,376.0,451.288
+Cognizant,2024-01,fold2,2024,1-step,1,Gradient Boosting,409.0,554.877
+Cognizant,2024-02,fold2,2024,1-step,1,Gradient Boosting,532.0,661.965
+Cognizant,2024-03,fold2,2024,1-step,1,Gradient Boosting,747.0,1052.626
+Cognizant,2024-04,fold2,2024,1-step,1,Gradient Boosting,1006.0,820.797
+Cognizant,2024-05,fold2,2024,1-step,1,Gradient Boosting,2449.0,1044.697
+Cognizant,2024-06,fold2,2024,1-step,1,Gradient Boosting,1631.0,1294.438
+Cognizant,2024-07,fold2,2024,1-step,1,Gradient Boosting,927.0,831.497
+Cognizant,2024-08,fold2,2024,1-step,1,Gradient Boosting,922.0,774.105
+Cognizant,2024-09,fold2,2024,1-step,1,Gradient Boosting,773.0,836.572
+Tata Consultancy Services,2023-10,fold2,2024,1-step,1,Gradient Boosting,447.0,492.365
+Tata Consultancy Services,2023-11,fold2,2024,1-step,1,Gradient Boosting,381.0,415.609
+Tata Consultancy Services,2023-12,fold2,2024,1-step,1,Gradient Boosting,375.0,380.291
+Tata Consultancy Services,2024-01,fold2,2024,1-step,1,Gradient Boosting,642.0,434.922
+Tata Consultancy Services,2024-02,fold2,2024,1-step,1,Gradient Boosting,851.0,632.471
+Tata Consultancy Services,2024-03,fold2,2024,1-step,1,Gradient Boosting,1947.0,1054.942
+Tata Consultancy Services,2024-04,fold2,2024,1-step,1,Gradient Boosting,560.0,1052.499
+Tata Consultancy Services,2024-05,fold2,2024,1-step,1,Gradient Boosting,1997.0,803.734
+Tata Consultancy Services,2024-06,fold2,2024,1-step,1,Gradient Boosting,1084.0,901.284
+Tata Consultancy Services,2024-07,fold2,2024,1-step,1,Gradient Boosting,510.0,650.752
+Tata Consultancy Services,2024-08,fold2,2024,1-step,1,Gradient Boosting,454.0,449.527
+Tata Consultancy Services,2024-09,fold2,2024,1-step,1,Gradient Boosting,588.0,463.484
+Wipro,2023-10,fold2,2024,1-step,1,Gradient Boosting,387.0,682.298
+Wipro,2023-11,fold2,2024,1-step,1,Gradient Boosting,423.0,386.456
+Wipro,2023-12,fold2,2024,1-step,1,Gradient Boosting,215.0,418.517
+Wipro,2024-01,fold2,2024,1-step,1,Gradient Boosting,191.0,345.456
+Wipro,2024-02,fold2,2024,1-step,1,Gradient Boosting,332.0,293.976
+Wipro,2024-03,fold2,2024,1-step,1,Gradient Boosting,320.0,500.463
+Wipro,2024-04,fold2,2024,1-step,1,Gradient Boosting,1244.0,649.549
+Wipro,2024-05,fold2,2024,1-step,1,Gradient Boosting,640.0,1064.531
+Wipro,2024-06,fold2,2024,1-step,1,Gradient Boosting,351.0,498.939
+Wipro,2024-07,fold2,2024,1-step,1,Gradient Boosting,359.0,358.176
+Wipro,2024-08,fold2,2024,1-step,1,Gradient Boosting,534.0,484.243
+Wipro,2024-09,fold2,2024,1-step,1,Gradient Boosting,295.0,710.773
+Mastech Digital,2023-10,fold2,2024,1-step,1,Gradient Boosting,570.0,332.263
+Mastech Digital,2023-11,fold2,2024,1-step,1,Gradient Boosting,222.0,438.17
+Mastech Digital,2023-12,fold2,2024,1-step,1,Gradient Boosting,144.0,232.605
+Mastech Digital,2024-01,fold2,2024,1-step,1,Gradient Boosting,144.0,216.68
+Mastech Digital,2024-02,fold2,2024,1-step,1,Gradient Boosting,186.0,219.959
+Mastech Digital,2024-03,fold2,2024,1-step,1,Gradient Boosting,156.0,266.781
+Mastech Digital,2024-04,fold2,2024,1-step,1,Gradient Boosting,204.0,217.273
+Mastech Digital,2024-05,fold2,2024,1-step,1,Gradient Boosting,276.0,228.768
+Mastech Digital,2024-06,fold2,2024,1-step,1,Gradient Boosting,240.0,266.062
+Mastech Digital,2024-07,fold2,2024,1-step,1,Gradient Boosting,318.0,243.481
+Mastech Digital,2024-08,fold2,2024,1-step,1,Gradient Boosting,282.0,325.569
+Mastech Digital,2024-09,fold2,2024,1-step,1,Gradient Boosting,240.0,280.932
+HCL America,2023-10,fold2,2024,1-step,1,Gradient Boosting,178.0,361.043
+HCL America,2023-11,fold2,2024,1-step,1,Gradient Boosting,243.0,189.731
+HCL America,2023-12,fold2,2024,1-step,1,Gradient Boosting,151.0,242.39
+HCL America,2024-01,fold2,2024,1-step,1,Gradient Boosting,177.0,213.931
+HCL America,2024-02,fold2,2024,1-step,1,Gradient Boosting,156.0,217.169
+HCL America,2024-03,fold2,2024,1-step,1,Gradient Boosting,210.0,249.29
+HCL America,2024-04,fold2,2024,1-step,1,Gradient Boosting,166.0,249.241
+HCL America,2024-05,fold2,2024,1-step,1,Gradient Boosting,1304.0,236.299
+HCL America,2024-06,fold2,2024,1-step,1,Gradient Boosting,225.0,613.904
+HCL America,2024-07,fold2,2024,1-step,1,Gradient Boosting,224.0,238.759
+HCL America,2024-08,fold2,2024,1-step,1,Gradient Boosting,285.0,250.591
+HCL America,2024-09,fold2,2024,1-step,1,Gradient Boosting,342.0,283.901
+Capgemini America,2023-10,fold2,2024,1-step,1,Gradient Boosting,284.0,313.418
+Capgemini America,2023-11,fold2,2024,1-step,1,Gradient Boosting,163.0,276.128
+Capgemini America,2023-12,fold2,2024,1-step,1,Gradient Boosting,152.0,188.34
+Capgemini America,2024-01,fold2,2024,1-step,1,Gradient Boosting,114.0,213.931
+Capgemini America,2024-02,fold2,2024,1-step,1,Gradient Boosting,202.0,210.931
+Capgemini America,2024-03,fold2,2024,1-step,1,Gradient Boosting,77.0,270.206
+Capgemini America,2024-04,fold2,2024,1-step,1,Gradient Boosting,56.0,213.744
+Capgemini America,2024-05,fold2,2024,1-step,1,Gradient Boosting,278.0,115.343
+Capgemini America,2024-06,fold2,2024,1-step,1,Gradient Boosting,665.0,316.619
+Capgemini America,2024-07,fold2,2024,1-step,1,Gradient Boosting,147.0,471.511
+Capgemini America,2024-08,fold2,2024,1-step,1,Gradient Boosting,276.0,182.927
+Capgemini America,2024-09,fold2,2024,1-step,1,Gradient Boosting,255.0,253.997
+Accenture,2023-10,fold2,2024,1-step,1,Gradient Boosting,110.0,243.481
+Accenture,2023-11,fold2,2024,1-step,1,Gradient Boosting,124.0,171.239
+Accenture,2023-12,fold2,2024,1-step,1,Gradient Boosting,139.0,173.748
+Accenture,2024-01,fold2,2024,1-step,1,Gradient Boosting,163.0,182.764
+Accenture,2024-02,fold2,2024,1-step,1,Gradient Boosting,193.0,203.306
+Accenture,2024-03,fold2,2024,1-step,1,Gradient Boosting,164.0,252.406
+Accenture,2024-04,fold2,2024,1-step,1,Gradient Boosting,896.0,240.932
+Accenture,2024-05,fold2,2024,1-step,1,Gradient Boosting,344.0,562.485
+Accenture,2024-06,fold2,2024,1-step,1,Gradient Boosting,242.0,327.05
+Accenture,2024-07,fold2,2024,1-step,1,Gradient Boosting,210.0,258.247
+Accenture,2024-08,fold2,2024,1-step,1,Gradient Boosting,314.0,232.875
+Accenture,2024-09,fold2,2024,1-step,1,Gradient Boosting,246.0,310.142
+Compunnel Software,2023-10,fold2,2024,1-step,1,Gradient Boosting,143.0,161.069
+Compunnel Software,2023-11,fold2,2024,1-step,1,Gradient Boosting,102.0,156.358
+Compunnel Software,2023-12,fold2,2024,1-step,1,Gradient Boosting,105.0,154.099
+Compunnel Software,2024-01,fold2,2024,1-step,1,Gradient Boosting,113.0,124.76
+Compunnel Software,2024-02,fold2,2024,1-step,1,Gradient Boosting,136.0,120.971
+Compunnel Software,2024-03,fold2,2024,1-step,1,Gradient Boosting,134.0,153.768
+Compunnel Software,2024-04,fold2,2024,1-step,1,Gradient Boosting,136.0,168.82
+Compunnel Software,2024-05,fold2,2024,1-step,1,Gradient Boosting,201.0,182.314
+Compunnel Software,2024-06,fold2,2024,1-step,1,Gradient Boosting,136.0,182.639
+Compunnel Software,2024-07,fold2,2024,1-step,1,Gradient Boosting,160.0,162.231
+Compunnel Software,2024-08,fold2,2024,1-step,1,Gradient Boosting,145.0,164.624
+Compunnel Software,2024-09,fold2,2024,1-step,1,Gradient Boosting,154.0,162.487
+Tech Mahindra,2023-10,fold2,2024,1-step,1,Gradient Boosting,83.0,184.239
+Tech Mahindra,2023-11,fold2,2024,1-step,1,Gradient Boosting,49.0,140.256
+Tech Mahindra,2023-12,fold2,2024,1-step,1,Gradient Boosting,43.0,86.835
+Tech Mahindra,2024-01,fold2,2024,1-step,1,Gradient Boosting,55.0,62.599
+Tech Mahindra,2024-02,fold2,2024,1-step,1,Gradient Boosting,57.0,60.908
+Tech Mahindra,2024-03,fold2,2024,1-step,1,Gradient Boosting,78.0,70.333
+Tech Mahindra,2024-04,fold2,2024,1-step,1,Gradient Boosting,103.0,88.552
+Tech Mahindra,2024-05,fold2,2024,1-step,1,Gradient Boosting,405.0,105.894
+Tech Mahindra,2024-06,fold2,2024,1-step,1,Gradient Boosting,194.0,330.587
+Tech Mahindra,2024-07,fold2,2024,1-step,1,Gradient Boosting,75.0,173.346
+Tech Mahindra,2024-08,fold2,2024,1-step,1,Gradient Boosting,68.0,159.888
+Tech Mahindra,2024-09,fold2,2024,1-step,1,Gradient Boosting,99.0,99.504
+Infosys,2023-11,fold2,2024,12-step,2,Gradient Boosting,1003.0,1594.683
+Cognizant,2023-11,fold2,2024,12-step,2,Gradient Boosting,502.0,673.47
+Tata Consultancy Services,2023-11,fold2,2024,12-step,2,Gradient Boosting,381.0,367.981
+Wipro,2023-11,fold2,2024,12-step,2,Gradient Boosting,423.0,421.956
+Mastech Digital,2023-11,fold2,2024,12-step,2,Gradient Boosting,222.0,243.813
+HCL America,2023-11,fold2,2024,12-step,2,Gradient Boosting,243.0,271.582
+Capgemini America,2023-11,fold2,2024,12-step,2,Gradient Boosting,163.0,238.089
+Accenture,2023-11,fold2,2024,12-step,2,Gradient Boosting,124.0,208.947
+Compunnel Software,2023-11,fold2,2024,12-step,2,Gradient Boosting,102.0,129.626
+Tech Mahindra,2023-11,fold2,2024,12-step,2,Gradient Boosting,49.0,125.026
+Infosys,2023-12,fold2,2024,12-step,3,Gradient Boosting,508.0,1496.893
+Cognizant,2023-12,fold2,2024,12-step,3,Gradient Boosting,376.0,440.268
+Tata Consultancy Services,2023-12,fold2,2024,12-step,3,Gradient Boosting,375.0,413.32
+Wipro,2023-12,fold2,2024,12-step,3,Gradient Boosting,215.0,402.065
+Mastech Digital,2023-12,fold2,2024,12-step,3,Gradient Boosting,144.0,252.132
+HCL America,2023-12,fold2,2024,12-step,3,Gradient Boosting,151.0,252.132
+Capgemini America,2023-12,fold2,2024,12-step,3,Gradient Boosting,152.0,252.132
+Accenture,2023-12,fold2,2024,12-step,3,Gradient Boosting,139.0,223.053
+Compunnel Software,2023-12,fold2,2024,12-step,3,Gradient Boosting,105.0,149.995
+Tech Mahindra,2023-12,fold2,2024,12-step,3,Gradient Boosting,43.0,140.892
+Infosys,2024-01,fold2,2024,12-step,4,Gradient Boosting,698.0,1489.039
+Cognizant,2024-01,fold2,2024,12-step,4,Gradient Boosting,409.0,816.291
+Tata Consultancy Services,2024-01,fold2,2024,12-step,4,Gradient Boosting,642.0,538.658
+Wipro,2024-01,fold2,2024,12-step,4,Gradient Boosting,191.0,540.09
+Mastech Digital,2024-01,fold2,2024,12-step,4,Gradient Boosting,144.0,270.629
+HCL America,2024-01,fold2,2024,12-step,4,Gradient Boosting,177.0,257.032
+Capgemini America,2024-01,fold2,2024,12-step,4,Gradient Boosting,114.0,247.164
+Accenture,2024-01,fold2,2024,12-step,4,Gradient Boosting,163.0,268.072
+Compunnel Software,2024-01,fold2,2024,12-step,4,Gradient Boosting,113.0,140.273
+Tech Mahindra,2024-01,fold2,2024,12-step,4,Gradient Boosting,55.0,117.337
+Infosys,2024-02,fold2,2024,12-step,5,Gradient Boosting,826.0,2380.702
+Cognizant,2024-02,fold2,2024,12-step,5,Gradient Boosting,532.0,977.948
+Tata Consultancy Services,2024-02,fold2,2024,12-step,5,Gradient Boosting,851.0,688.226
+Wipro,2024-02,fold2,2024,12-step,5,Gradient Boosting,332.0,726.042
+Mastech Digital,2024-02,fold2,2024,12-step,5,Gradient Boosting,186.0,257.945
+HCL America,2024-02,fold2,2024,12-step,5,Gradient Boosting,156.0,253.755
+Capgemini America,2024-02,fold2,2024,12-step,5,Gradient Boosting,202.0,253.755
+Accenture,2024-02,fold2,2024,12-step,5,Gradient Boosting,193.0,222.037
+Compunnel Software,2024-02,fold2,2024,12-step,5,Gradient Boosting,136.0,145.954
+Tech Mahindra,2024-02,fold2,2024,12-step,5,Gradient Boosting,57.0,147.884
+Infosys,2024-03,fold2,2024,12-step,6,Gradient Boosting,1224.0,3092.961
+Cognizant,2024-03,fold2,2024,12-step,6,Gradient Boosting,747.0,1216.691
+Tata Consultancy Services,2024-03,fold2,2024,12-step,6,Gradient Boosting,1947.0,1042.82
+Wipro,2024-03,fold2,2024,12-step,6,Gradient Boosting,320.0,801.152
+Mastech Digital,2024-03,fold2,2024,12-step,6,Gradient Boosting,156.0,421.308
+HCL America,2024-03,fold2,2024,12-step,6,Gradient Boosting,210.0,362.851
+Capgemini America,2024-03,fold2,2024,12-step,6,Gradient Boosting,77.0,323.517
+Accenture,2024-03,fold2,2024,12-step,6,Gradient Boosting,164.0,415.905
+Compunnel Software,2024-03,fold2,2024,12-step,6,Gradient Boosting,134.0,196.044
+Tech Mahindra,2024-03,fold2,2024,12-step,6,Gradient Boosting,78.0,205.974
+Infosys,2024-04,fold2,2024,12-step,7,Gradient Boosting,3448.0,4684.493
+Cognizant,2024-04,fold2,2024,12-step,7,Gradient Boosting,1006.0,1113.609
+Tata Consultancy Services,2024-04,fold2,2024,12-step,7,Gradient Boosting,560.0,971.975
+Wipro,2024-04,fold2,2024,12-step,7,Gradient Boosting,1244.0,1571.408
+Mastech Digital,2024-04,fold2,2024,12-step,7,Gradient Boosting,204.0,407.649
+HCL America,2024-04,fold2,2024,12-step,7,Gradient Boosting,166.0,372.862
+Capgemini America,2024-04,fold2,2024,12-step,7,Gradient Boosting,56.0,350.067
+Accenture,2024-04,fold2,2024,12-step,7,Gradient Boosting,896.0,569.743
+Compunnel Software,2024-04,fold2,2024,12-step,7,Gradient Boosting,136.0,182.163
+Tech Mahindra,2024-04,fold2,2024,12-step,7,Gradient Boosting,103.0,194.287
+Infosys,2024-05,fold2,2024,12-step,8,Gradient Boosting,3622.0,2392.214
+Cognizant,2024-05,fold2,2024,12-step,8,Gradient Boosting,2449.0,1328.759
+Tata Consultancy Services,2024-05,fold2,2024,12-step,8,Gradient Boosting,1997.0,1111.712
+Wipro,2024-05,fold2,2024,12-step,8,Gradient Boosting,640.0,822.514
+Mastech Digital,2024-05,fold2,2024,12-step,8,Gradient Boosting,276.0,386.26
+HCL America,2024-05,fold2,2024,12-step,8,Gradient Boosting,1304.0,449.319
+Capgemini America,2024-05,fold2,2024,12-step,8,Gradient Boosting,278.0,385.789
+Accenture,2024-05,fold2,2024,12-step,8,Gradient Boosting,344.0,322.408
+Compunnel Software,2024-05,fold2,2024,12-step,8,Gradient Boosting,201.0,177.565
+Tech Mahindra,2024-05,fold2,2024,12-step,8,Gradient Boosting,405.0,179.314
+Infosys,2024-06,fold2,2024,12-step,9,Gradient Boosting,1249.0,1439.165
+Cognizant,2024-06,fold2,2024,12-step,9,Gradient Boosting,1631.0,935.422
+Tata Consultancy Services,2024-06,fold2,2024,12-step,9,Gradient Boosting,1084.0,703.433
+Wipro,2024-06,fold2,2024,12-step,9,Gradient Boosting,351.0,497.741
+Mastech Digital,2024-06,fold2,2024,12-step,9,Gradient Boosting,240.0,342.234
+HCL America,2024-06,fold2,2024,12-step,9,Gradient Boosting,225.0,362.773
+Capgemini America,2024-06,fold2,2024,12-step,9,Gradient Boosting,665.0,531.21
+Accenture,2024-06,fold2,2024,12-step,9,Gradient Boosting,242.0,295.051
+Compunnel Software,2024-06,fold2,2024,12-step,9,Gradient Boosting,136.0,185.658
+Tech Mahindra,2024-06,fold2,2024,12-step,9,Gradient Boosting,194.0,234.991
+Infosys,2024-07,fold2,2024,12-step,10,Gradient Boosting,488.0,1420.931
+Cognizant,2024-07,fold2,2024,12-step,10,Gradient Boosting,927.0,810.442
+Tata Consultancy Services,2024-07,fold2,2024,12-step,10,Gradient Boosting,510.0,524.007
+Wipro,2024-07,fold2,2024,12-step,10,Gradient Boosting,359.0,462.063
+Mastech Digital,2024-07,fold2,2024,12-step,10,Gradient Boosting,318.0,324.559
+HCL America,2024-07,fold2,2024,12-step,10,Gradient Boosting,224.0,363.732
+Capgemini America,2024-07,fold2,2024,12-step,10,Gradient Boosting,147.0,384.74
+Accenture,2024-07,fold2,2024,12-step,10,Gradient Boosting,210.0,293.36
+Compunnel Software,2024-07,fold2,2024,12-step,10,Gradient Boosting,160.0,176.506
+Tech Mahindra,2024-07,fold2,2024,12-step,10,Gradient Boosting,75.0,259.731
+Infosys,2024-08,fold2,2024,12-step,11,Gradient Boosting,373.0,1609.39
+Cognizant,2024-08,fold2,2024,12-step,11,Gradient Boosting,922.0,866.868
+Tata Consultancy Services,2024-08,fold2,2024,12-step,11,Gradient Boosting,454.0,479.073
+Wipro,2024-08,fold2,2024,12-step,11,Gradient Boosting,534.0,618.052
+Mastech Digital,2024-08,fold2,2024,12-step,11,Gradient Boosting,282.0,358.543
+HCL America,2024-08,fold2,2024,12-step,11,Gradient Boosting,285.0,318.95
+Capgemini America,2024-08,fold2,2024,12-step,11,Gradient Boosting,276.0,321.147
+Accenture,2024-08,fold2,2024,12-step,11,Gradient Boosting,314.0,294.058
+Compunnel Software,2024-08,fold2,2024,12-step,11,Gradient Boosting,145.0,178.891
+Tech Mahindra,2024-08,fold2,2024,12-step,11,Gradient Boosting,68.0,193.935
+Infosys,2024-09,fold2,2024,12-step,12,Gradient Boosting,745.0,1464.04
+Cognizant,2024-09,fold2,2024,12-step,12,Gradient Boosting,773.0,801.019
+Tata Consultancy Services,2024-09,fold2,2024,12-step,12,Gradient Boosting,588.0,563.633
+Wipro,2024-09,fold2,2024,12-step,12,Gradient Boosting,295.0,663.963
+Mastech Digital,2024-09,fold2,2024,12-step,12,Gradient Boosting,240.0,347.834
+HCL America,2024-09,fold2,2024,12-step,12,Gradient Boosting,342.0,284.178
+Capgemini America,2024-09,fold2,2024,12-step,12,Gradient Boosting,255.0,317.155
+Accenture,2024-09,fold2,2024,12-step,12,Gradient Boosting,246.0,257.854
+Compunnel Software,2024-09,fold2,2024,12-step,12,Gradient Boosting,154.0,180.292
+Tech Mahindra,2024-09,fold2,2024,12-step,12,Gradient Boosting,99.0,219.503
+Infosys,2023-10,fold2,2024,12-step,1,ETS,1198.0,1704.975
+Infosys,2023-10,fold2,2024,1-step,1,ETS,1198.0,1704.975
+Infosys,2023-11,fold2,2024,12-step,2,ETS,1003.0,1453.41
+Infosys,2023-11,fold2,2024,1-step,1,ETS,1003.0,1369.972
+Infosys,2023-12,fold2,2024,12-step,3,ETS,508.0,2035.719
+Infosys,2023-12,fold2,2024,1-step,1,ETS,508.0,1821.237
+Infosys,2024-01,fold2,2024,12-step,4,ETS,698.0,2137.296
+Infosys,2024-01,fold2,2024,1-step,1,ETS,698.0,1544.056
+Infosys,2024-02,fold2,2024,12-step,5,ETS,826.0,4984.633
+Infosys,2024-02,fold2,2024,1-step,1,ETS,826.0,3153.126
+Infosys,2024-03,fold2,2024,12-step,6,ETS,1224.0,4943.18
+Infosys,2024-03,fold2,2024,1-step,1,ETS,1224.0,2498.444
+Infosys,2024-04,fold2,2024,12-step,7,ETS,3448.0,4648.117
+Infosys,2024-04,fold2,2024,1-step,1,ETS,3448.0,2084.543
+Infosys,2024-05,fold2,2024,12-step,8,ETS,3622.0,3875.219
+Infosys,2024-05,fold2,2024,1-step,1,ETS,3622.0,1890.662
+Infosys,2024-06,fold2,2024,12-step,9,ETS,1249.0,2537.304
+Infosys,2024-06,fold2,2024,1-step,1,ETS,1249.0,1380.184
+Infosys,2024-07,fold2,2024,12-step,10,ETS,488.0,1511.254
+Infosys,2024-07,fold2,2024,1-step,1,ETS,488.0,808.221
+Infosys,2024-08,fold2,2024,12-step,11,ETS,373.0,2582.764
+Infosys,2024-08,fold2,2024,1-step,1,ETS,373.0,1269.696
+Infosys,2024-09,fold2,2024,12-step,12,ETS,745.0,2003.924
+Infosys,2024-09,fold2,2024,1-step,1,ETS,745.0,802.327
+Cognizant,2023-10,fold2,2024,12-step,1,ETS,624.0,911.679
+Cognizant,2023-10,fold2,2024,1-step,1,ETS,624.0,911.679
+Cognizant,2023-11,fold2,2024,12-step,2,ETS,502.0,735.559
+Cognizant,2023-11,fold2,2024,1-step,1,ETS,502.0,704.364
+Cognizant,2023-12,fold2,2024,12-step,3,ETS,376.0,1370.094
+Cognizant,2023-12,fold2,2024,1-step,1,ETS,376.0,1262.247
+Cognizant,2024-01,fold2,2024,12-step,4,ETS,409.0,2010.994
+Cognizant,2024-01,fold2,2024,1-step,1,ETS,409.0,1613.451
+Cognizant,2024-02,fold2,2024,12-step,5,ETS,532.0,1755.908
+Cognizant,2024-02,fold2,2024,1-step,1,ETS,532.0,1204.34
+Cognizant,2024-03,fold2,2024,12-step,6,ETS,747.0,1387.985
+Cognizant,2024-03,fold2,2024,1-step,1,ETS,747.0,867.052
+Cognizant,2024-04,fold2,2024,12-step,7,ETS,1006.0,1243.788
+Cognizant,2024-04,fold2,2024,1-step,1,ETS,1006.0,763.796
+Cognizant,2024-05,fold2,2024,12-step,8,ETS,2449.0,1230.495
+Cognizant,2024-05,fold2,2024,1-step,1,ETS,2449.0,779.784
+Cognizant,2024-06,fold2,2024,12-step,9,ETS,1631.0,827.07
+Cognizant,2024-06,fold2,2024,1-step,1,ETS,1631.0,597.304
+Cognizant,2024-07,fold2,2024,12-step,10,ETS,927.0,804.055
+Cognizant,2024-07,fold2,2024,1-step,1,ETS,927.0,651.362
+Cognizant,2024-08,fold2,2024,12-step,11,ETS,922.0,988.512
+Cognizant,2024-08,fold2,2024,1-step,1,ETS,922.0,833.796
+Cognizant,2024-09,fold2,2024,12-step,12,ETS,773.0,808.287
+Cognizant,2024-09,fold2,2024,1-step,1,ETS,773.0,689.638
+Tata Consultancy Services,2023-10,fold2,2024,12-step,1,ETS,447.0,488.227
+Tata Consultancy Services,2023-10,fold2,2024,1-step,1,ETS,447.0,488.227
+Tata Consultancy Services,2023-11,fold2,2024,12-step,2,ETS,381.0,446.085
+Tata Consultancy Services,2023-11,fold2,2024,1-step,1,ETS,381.0,445.769
+Tata Consultancy Services,2023-12,fold2,2024,12-step,3,ETS,375.0,388.587
+Tata Consultancy Services,2023-12,fold2,2024,1-step,1,ETS,375.0,387.693
+Tata Consultancy Services,2024-01,fold2,2024,12-step,4,ETS,642.0,674.341
+Tata Consultancy Services,2024-01,fold2,2024,1-step,1,ETS,642.0,671.998
+Tata Consultancy Services,2024-02,fold2,2024,12-step,5,ETS,851.0,975.659
+Tata Consultancy Services,2024-02,fold2,2024,1-step,1,ETS,851.0,970.94
+Tata Consultancy Services,2024-03,fold2,2024,12-step,6,ETS,1947.0,1707.869
+Tata Consultancy Services,2024-03,fold2,2024,1-step,1,ETS,1947.0,1695.889
+Tata Consultancy Services,2024-04,fold2,2024,12-step,7,ETS,560.0,993.592
+Tata Consultancy Services,2024-04,fold2,2024,1-step,1,ETS,560.0,986.146
+Tata Consultancy Services,2024-05,fold2,2024,12-step,8,ETS,1997.0,975.449
+Tata Consultancy Services,2024-05,fold2,2024,1-step,1,ETS,1997.0,962.784
+Tata Consultancy Services,2024-06,fold2,2024,12-step,9,ETS,1084.0,990.693
+Tata Consultancy Services,2024-06,fold2,2024,1-step,1,ETS,1084.0,980.53
+Tata Consultancy Services,2024-07,fold2,2024,12-step,10,ETS,510.0,639.917
+Tata Consultancy Services,2024-07,fold2,2024,1-step,1,ETS,510.0,633.718
+Tata Consultancy Services,2024-08,fold2,2024,12-step,11,ETS,454.0,647.787
+Tata Consultancy Services,2024-08,fold2,2024,1-step,1,ETS,454.0,640.501
+Tata Consultancy Services,2024-09,fold2,2024,12-step,12,ETS,588.0,678.106
+Tata Consultancy Services,2024-09,fold2,2024,1-step,1,ETS,588.0,668.188
+Wipro,2023-10,fold2,2024,12-step,1,ETS,387.0,580.382
+Wipro,2023-10,fold2,2024,1-step,1,ETS,387.0,580.382
+Wipro,2023-11,fold2,2024,12-step,2,ETS,423.0,437.24
+Wipro,2023-11,fold2,2024,1-step,1,ETS,423.0,376.667
+Wipro,2023-12,fold2,2024,12-step,3,ETS,215.0,916.977
+Wipro,2023-12,fold2,2024,1-step,1,ETS,215.0,824.486
+Wipro,2024-01,fold2,2024,12-step,4,ETS,191.0,696.519
+Wipro,2024-01,fold2,2024,1-step,1,ETS,191.0,382.052
+Wipro,2024-02,fold2,2024,12-step,5,ETS,332.0,1483.891
+Wipro,2024-02,fold2,2024,1-step,1,ETS,332.0,631.472
+Wipro,2024-03,fold2,2024,12-step,6,ETS,320.0,1564.834
+Wipro,2024-03,fold2,2024,1-step,1,ETS,320.0,525.729
+Wipro,2024-04,fold2,2024,12-step,7,ETS,1244.0,1471.779
+Wipro,2024-04,fold2,2024,1-step,1,ETS,1244.0,411.887
+Wipro,2024-05,fold2,2024,12-step,8,ETS,640.0,988.087
+Wipro,2024-05,fold2,2024,1-step,1,ETS,640.0,415.11
+Wipro,2024-06,fold2,2024,12-step,9,ETS,351.0,572.294
+Wipro,2024-06,fold2,2024,1-step,1,ETS,351.0,281.719
+Wipro,2024-07,fold2,2024,12-step,10,ETS,359.0,1010.513
+Wipro,2024-07,fold2,2024,1-step,1,ETS,359.0,539.694
+Wipro,2024-08,fold2,2024,12-step,11,ETS,534.0,1050.56
+Wipro,2024-08,fold2,2024,1-step,1,ETS,534.0,482.982
+Wipro,2024-09,fold2,2024,12-step,12,ETS,295.0,862.897
+Wipro,2024-09,fold2,2024,1-step,1,ETS,295.0,411.529
+Mastech Digital,2023-10,fold2,2024,12-step,1,ETS,570.0,310.276
+Mastech Digital,2023-10,fold2,2024,1-step,1,ETS,570.0,310.276
+Mastech Digital,2023-11,fold2,2024,12-step,2,ETS,222.0,235.039
+Mastech Digital,2023-11,fold2,2024,1-step,1,ETS,222.0,335.611
+Mastech Digital,2023-12,fold2,2024,12-step,3,ETS,144.0,237.235
+Mastech Digital,2023-12,fold2,2024,1-step,1,ETS,144.0,266.024
+Mastech Digital,2024-01,fold2,2024,12-step,4,ETS,144.0,242.732
+Mastech Digital,2024-01,fold2,2024,1-step,1,ETS,144.0,190.129
+Mastech Digital,2024-02,fold2,2024,12-step,5,ETS,186.0,246.116
+Mastech Digital,2024-02,fold2,2024,1-step,1,ETS,186.0,163.865
+Mastech Digital,2024-03,fold2,2024,12-step,6,ETS,156.0,361.718
+Mastech Digital,2024-03,fold2,2024,1-step,1,ETS,156.0,259.488
+Mastech Digital,2024-04,fold2,2024,12-step,7,ETS,204.0,327.281
+Mastech Digital,2024-04,fold2,2024,1-step,1,ETS,204.0,174.314
+Mastech Digital,2024-05,fold2,2024,12-step,8,ETS,276.0,326.208
+Mastech Digital,2024-05,fold2,2024,1-step,1,ETS,276.0,190.477
+Mastech Digital,2024-06,fold2,2024,12-step,9,ETS,240.0,292.92
+Mastech Digital,2024-06,fold2,2024,1-step,1,ETS,240.0,212.461
+Mastech Digital,2024-07,fold2,2024,12-step,10,ETS,318.0,349.392
+Mastech Digital,2024-07,fold2,2024,1-step,1,ETS,318.0,272.19
+Mastech Digital,2024-08,fold2,2024,12-step,11,ETS,282.0,372.595
+Mastech Digital,2024-08,fold2,2024,1-step,1,ETS,282.0,317.929
+Mastech Digital,2024-09,fold2,2024,12-step,12,ETS,240.0,337.061
+Mastech Digital,2024-09,fold2,2024,1-step,1,ETS,240.0,268.105
+HCL America,2023-10,fold2,2024,12-step,1,ETS,178.0,284.745
+HCL America,2023-10,fold2,2024,1-step,1,ETS,178.0,284.745
+HCL America,2023-11,fold2,2024,12-step,2,ETS,243.0,272.131
+HCL America,2023-11,fold2,2024,1-step,1,ETS,243.0,214.995
+HCL America,2023-12,fold2,2024,12-step,3,ETS,151.0,241.976
+HCL America,2023-12,fold2,2024,1-step,1,ETS,151.0,203.266
+HCL America,2024-01,fold2,2024,12-step,4,ETS,177.0,242.551
+HCL America,2024-01,fold2,2024,1-step,1,ETS,177.0,175.528
+HCL America,2024-02,fold2,2024,12-step,5,ETS,156.0,308.912
+HCL America,2024-02,fold2,2024,1-step,1,ETS,156.0,224.562
+HCL America,2024-03,fold2,2024,12-step,6,ETS,210.0,777.301
+HCL America,2024-03,fold2,2024,1-step,1,ETS,210.0,471.284
+HCL America,2024-04,fold2,2024,12-step,7,ETS,166.0,341.977
+HCL America,2024-04,fold2,2024,1-step,1,ETS,166.0,137.907
+HCL America,2024-05,fold2,2024,12-step,8,ETS,1304.0,459.591
+HCL America,2024-05,fold2,2024,1-step,1,ETS,1304.0,203.595
+HCL America,2024-06,fold2,2024,12-step,9,ETS,225.0,409.781
+HCL America,2024-06,fold2,2024,1-step,1,ETS,225.0,461.357
+HCL America,2024-07,fold2,2024,12-step,10,ETS,224.0,339.571
+HCL America,2024-07,fold2,2024,1-step,1,ETS,224.0,266.669
+HCL America,2024-08,fold2,2024,12-step,11,ETS,285.0,313.005
+HCL America,2024-08,fold2,2024,1-step,1,ETS,285.0,225.198
+HCL America,2024-09,fold2,2024,12-step,12,ETS,342.0,309.625
+HCL America,2024-09,fold2,2024,1-step,1,ETS,342.0,250.715
+Capgemini America,2023-10,fold2,2024,12-step,1,ETS,284.0,185.676
+Capgemini America,2023-10,fold2,2024,1-step,1,ETS,284.0,185.676
+Capgemini America,2023-11,fold2,2024,12-step,2,ETS,163.0,164.21
+Capgemini America,2023-11,fold2,2024,1-step,1,ETS,163.0,188.216
+Capgemini America,2023-12,fold2,2024,12-step,3,ETS,152.0,146.886
+Capgemini America,2023-12,fold2,2024,1-step,1,ETS,152.0,160.785
+Capgemini America,2024-01,fold2,2024,12-step,4,ETS,114.0,171.494
+Capgemini America,2024-01,fold2,2024,1-step,1,ETS,114.0,184.359
+Capgemini America,2024-02,fold2,2024,12-step,5,ETS,202.0,276.254
+Capgemini America,2024-02,fold2,2024,1-step,1,ETS,202.0,254.648
+Capgemini America,2024-03,fold2,2024,12-step,6,ETS,77.0,388.56
+Capgemini America,2024-03,fold2,2024,1-step,1,ETS,77.0,332.597
+Capgemini America,2024-04,fold2,2024,12-step,7,ETS,56.0,212.912
+Capgemini America,2024-04,fold2,2024,1-step,1,ETS,56.0,113.947
+Capgemini America,2024-05,fold2,2024,12-step,8,ETS,278.0,187.01
+Capgemini America,2024-05,fold2,2024,1-step,1,ETS,278.0,79.675
+Capgemini America,2024-06,fold2,2024,12-step,9,ETS,665.0,328.891
+Capgemini America,2024-06,fold2,2024,1-step,1,ETS,665.0,209.711
+Capgemini America,2024-07,fold2,2024,12-step,10,ETS,147.0,331.839
+Capgemini America,2024-07,fold2,2024,1-step,1,ETS,147.0,306.465
+Capgemini America,2024-08,fold2,2024,12-step,11,ETS,276.0,320.291
+Capgemini America,2024-08,fold2,2024,1-step,1,ETS,276.0,233.768
+Capgemini America,2024-09,fold2,2024,12-step,12,ETS,255.0,267.734
+Capgemini America,2024-09,fold2,2024,1-step,1,ETS,255.0,206.057
+Accenture,2023-10,fold2,2024,12-step,1,ETS,110.0,252.102
+Accenture,2023-10,fold2,2024,1-step,1,ETS,110.0,252.102
+Accenture,2023-11,fold2,2024,12-step,2,ETS,124.0,204.903
+Accenture,2023-11,fold2,2024,1-step,1,ETS,124.0,151.116
+Accenture,2023-12,fold2,2024,12-step,3,ETS,139.0,189.786
+Accenture,2023-12,fold2,2024,1-step,1,ETS,139.0,130.137
+Accenture,2024-01,fold2,2024,12-step,4,ETS,163.0,378.236
+Accenture,2024-01,fold2,2024,1-step,1,ETS,163.0,265.998
+Accenture,2024-02,fold2,2024,12-step,5,ETS,193.0,599.786
+Accenture,2024-02,fold2,2024,1-step,1,ETS,193.0,352.637
+Accenture,2024-03,fold2,2024,12-step,6,ETS,164.0,878.615
+Accenture,2024-03,fold2,2024,1-step,1,ETS,164.0,414.272
+Accenture,2024-04,fold2,2024,12-step,7,ETS,896.0,431.7
+Accenture,2024-04,fold2,2024,1-step,1,ETS,896.0,144.533
+Accenture,2024-05,fold2,2024,12-step,8,ETS,344.0,353.913
+Accenture,2024-05,fold2,2024,1-step,1,ETS,344.0,231.796
+Accenture,2024-06,fold2,2024,12-step,9,ETS,242.0,299.646
+Accenture,2024-06,fold2,2024,1-step,1,ETS,242.0,226.851
+Accenture,2024-07,fold2,2024,12-step,10,ETS,210.0,227.14
+Accenture,2024-07,fold2,2024,1-step,1,ETS,210.0,176.036
+Accenture,2024-08,fold2,2024,12-step,11,ETS,314.0,235.986
+Accenture,2024-08,fold2,2024,1-step,1,ETS,314.0,195.145
+Accenture,2024-09,fold2,2024,12-step,12,ETS,246.0,235.452
+Accenture,2024-09,fold2,2024,1-step,1,ETS,246.0,231.898
+Compunnel Software,2023-10,fold2,2024,12-step,1,ETS,143.0,133.065
+Compunnel Software,2023-10,fold2,2024,1-step,1,ETS,143.0,133.065
+Compunnel Software,2023-11,fold2,2024,12-step,2,ETS,102.0,125.796
+Compunnel Software,2023-11,fold2,2024,1-step,1,ETS,102.0,128.313
+Compunnel Software,2023-12,fold2,2024,12-step,3,ETS,105.0,104.591
+Compunnel Software,2023-12,fold2,2024,1-step,1,ETS,105.0,100.225
+Compunnel Software,2024-01,fold2,2024,12-step,4,ETS,113.0,121.979
+Compunnel Software,2024-01,fold2,2024,1-step,1,ETS,113.0,118.206
+Compunnel Software,2024-02,fold2,2024,12-step,5,ETS,136.0,149.331
+Compunnel Software,2024-02,fold2,2024,1-step,1,ETS,136.0,142.818
+Compunnel Software,2024-03,fold2,2024,12-step,6,ETS,134.0,264.784
+Compunnel Software,2024-03,fold2,2024,1-step,1,ETS,134.0,249.618
+Compunnel Software,2024-04,fold2,2024,12-step,7,ETS,136.0,169.233
+Compunnel Software,2024-04,fold2,2024,1-step,1,ETS,136.0,134.228
+Compunnel Software,2024-05,fold2,2024,12-step,8,ETS,201.0,182.338
+Compunnel Software,2024-05,fold2,2024,1-step,1,ETS,201.0,144.152
+Compunnel Software,2024-06,fold2,2024,12-step,9,ETS,136.0,186.512
+Compunnel Software,2024-06,fold2,2024,1-step,1,ETS,136.0,160.7
+Compunnel Software,2024-07,fold2,2024,12-step,10,ETS,160.0,170.519
+Compunnel Software,2024-07,fold2,2024,1-step,1,ETS,160.0,140.147
+Compunnel Software,2024-08,fold2,2024,12-step,11,ETS,145.0,175.04
+Compunnel Software,2024-08,fold2,2024,1-step,1,ETS,145.0,148.826
+Compunnel Software,2024-09,fold2,2024,12-step,12,ETS,154.0,148.156
+Compunnel Software,2024-09,fold2,2024,1-step,1,ETS,154.0,124.946
+Tech Mahindra,2023-10,fold2,2024,12-step,1,ETS,83.0,73.052
+Tech Mahindra,2023-10,fold2,2024,1-step,1,ETS,83.0,73.052
+Tech Mahindra,2023-11,fold2,2024,12-step,2,ETS,49.0,72.34
+Tech Mahindra,2023-11,fold2,2024,1-step,1,ETS,49.0,74.017
+Tech Mahindra,2023-12,fold2,2024,12-step,3,ETS,43.0,56.323
+Tech Mahindra,2023-12,fold2,2024,1-step,1,ETS,43.0,53.52
+Tech Mahindra,2024-01,fold2,2024,12-step,4,ETS,55.0,68.626
+Tech Mahindra,2024-01,fold2,2024,1-step,1,ETS,55.0,62.722
+Tech Mahindra,2024-02,fold2,2024,12-step,5,ETS,57.0,93.662
+Tech Mahindra,2024-02,fold2,2024,1-step,1,ETS,57.0,83.651
+Tech Mahindra,2024-03,fold2,2024,12-step,6,ETS,78.0,128.136
+Tech Mahindra,2024-03,fold2,2024,1-step,1,ETS,78.0,106.907
+Tech Mahindra,2024-04,fold2,2024,12-step,7,ETS,103.0,118.613
+Tech Mahindra,2024-04,fold2,2024,1-step,1,ETS,103.0,93.512
+Tech Mahindra,2024-05,fold2,2024,12-step,8,ETS,405.0,288.541
+Tech Mahindra,2024-05,fold2,2024,1-step,1,ETS,405.0,231.734
+Tech Mahindra,2024-06,fold2,2024,12-step,9,ETS,194.0,185.423
+Tech Mahindra,2024-06,fold2,2024,1-step,1,ETS,194.0,164.57
+Tech Mahindra,2024-07,fold2,2024,12-step,10,ETS,75.0,92.422
+Tech Mahindra,2024-07,fold2,2024,1-step,1,ETS,75.0,84.442
+Tech Mahindra,2024-08,fold2,2024,12-step,11,ETS,68.0,91.728
+Tech Mahindra,2024-08,fold2,2024,1-step,1,ETS,68.0,82.044
+Tech Mahindra,2024-09,fold2,2024,12-step,12,ETS,99.0,138.738
+Tech Mahindra,2024-09,fold2,2024,1-step,1,ETS,99.0,120.055
+Infosys,2023-10,fold2,2024,12-step,1,SARIMA,1198.0,2177.122
+Infosys,2023-10,fold2,2024,1-step,1,SARIMA,1198.0,2177.122
+Infosys,2023-11,fold2,2024,12-step,2,SARIMA,1003.0,2154.225
+Infosys,2023-11,fold2,2024,1-step,1,SARIMA,1003.0,1740.069
+Infosys,2023-12,fold2,2024,12-step,3,SARIMA,508.0,2185.572
+Infosys,2023-12,fold2,2024,1-step,1,SARIMA,508.0,1663.074
+Infosys,2024-01,fold2,2024,12-step,4,SARIMA,698.0,1474.773
+Infosys,2024-01,fold2,2024,1-step,1,SARIMA,698.0,875.456
+Infosys,2024-02,fold2,2024,12-step,5,SARIMA,826.0,2171.108
+Infosys,2024-02,fold2,2024,1-step,1,SARIMA,826.0,1661.914
+Infosys,2024-03,fold2,2024,12-step,6,SARIMA,1224.0,2477.88
+Infosys,2024-03,fold2,2024,1-step,1,SARIMA,1224.0,1754.273
+Infosys,2024-04,fold2,2024,12-step,7,SARIMA,3448.0,2982.103
+Infosys,2024-04,fold2,2024,1-step,1,SARIMA,3448.0,2317.688
+Infosys,2024-05,fold2,2024,12-step,8,SARIMA,3622.0,2751.691
+Infosys,2024-05,fold2,2024,1-step,1,SARIMA,3622.0,2898.256
+Infosys,2024-06,fold2,2024,12-step,9,SARIMA,1249.0,2042.424
+Infosys,2024-06,fold2,2024,1-step,1,SARIMA,1249.0,2253.279
+Infosys,2024-07,fold2,2024,12-step,10,SARIMA,488.0,1884.381
+Infosys,2024-07,fold2,2024,1-step,1,SARIMA,488.0,1580.61
+Infosys,2024-08,fold2,2024,12-step,11,SARIMA,373.0,2382.477
+Infosys,2024-08,fold2,2024,1-step,1,SARIMA,373.0,1470.317
+Infosys,2024-09,fold2,2024,12-step,12,SARIMA,745.0,2075.395
+Infosys,2024-09,fold2,2024,1-step,1,SARIMA,745.0,1070.0
+Cognizant,2023-10,fold2,2024,12-step,1,SARIMA,624.0,1671.783
+Cognizant,2023-10,fold2,2024,1-step,1,SARIMA,624.0,1671.783
+Cognizant,2023-11,fold2,2024,12-step,2,SARIMA,502.0,1730.341
+Cognizant,2023-11,fold2,2024,1-step,1,SARIMA,502.0,1261.207
+Cognizant,2023-12,fold2,2024,12-step,3,SARIMA,376.0,1678.828
+Cognizant,2023-12,fold2,2024,1-step,1,SARIMA,376.0,1128.641
+Cognizant,2024-01,fold2,2024,12-step,4,SARIMA,409.0,1774.381
+Cognizant,2024-01,fold2,2024,1-step,1,SARIMA,409.0,1097.953
+Cognizant,2024-02,fold2,2024,12-step,5,SARIMA,532.0,1792.456
+Cognizant,2024-02,fold2,2024,1-step,1,SARIMA,532.0,1119.376
+Cognizant,2024-03,fold2,2024,12-step,6,SARIMA,747.0,1856.523
+Cognizant,2024-03,fold2,2024,1-step,1,SARIMA,747.0,1257.266
+Cognizant,2024-04,fold2,2024,12-step,7,SARIMA,1006.0,1790.916
+Cognizant,2024-04,fold2,2024,1-step,1,SARIMA,1006.0,1337.157
+Cognizant,2024-05,fold2,2024,12-step,8,SARIMA,2449.0,2014.092
+Cognizant,2024-05,fold2,2024,1-step,1,SARIMA,2449.0,1673.747
+Cognizant,2024-06,fold2,2024,12-step,9,SARIMA,1631.0,1852.102
+Cognizant,2024-06,fold2,2024,1-step,1,SARIMA,1631.0,1972.077
+Cognizant,2024-07,fold2,2024,12-step,10,SARIMA,927.0,1761.564
+Cognizant,2024-07,fold2,2024,1-step,1,SARIMA,927.0,1691.122
+Cognizant,2024-08,fold2,2024,12-step,11,SARIMA,922.0,1817.354
+Cognizant,2024-08,fold2,2024,1-step,1,SARIMA,922.0,1478.944
+Cognizant,2024-09,fold2,2024,12-step,12,SARIMA,773.0,1905.803
+Cognizant,2024-09,fold2,2024,1-step,1,SARIMA,773.0,1532.823
+Tata Consultancy Services,2023-10,fold2,2024,12-step,1,SARIMA,447.0,606.315
+Tata Consultancy Services,2023-10,fold2,2024,1-step,1,SARIMA,447.0,606.315
+Tata Consultancy Services,2023-11,fold2,2024,12-step,2,SARIMA,381.0,604.833
+Tata Consultancy Services,2023-11,fold2,2024,1-step,1,SARIMA,381.0,494.385
+Tata Consultancy Services,2023-12,fold2,2024,12-step,3,SARIMA,375.0,603.842
+Tata Consultancy Services,2023-12,fold2,2024,1-step,1,SARIMA,375.0,444.808
+Tata Consultancy Services,2024-01,fold2,2024,12-step,4,SARIMA,642.0,581.184
+Tata Consultancy Services,2024-01,fold2,2024,1-step,1,SARIMA,642.0,424.097
+Tata Consultancy Services,2024-02,fold2,2024,12-step,5,SARIMA,851.0,622.53
+Tata Consultancy Services,2024-02,fold2,2024,1-step,1,SARIMA,851.0,664.89
+Tata Consultancy Services,2024-03,fold2,2024,12-step,6,SARIMA,1947.0,697.815
+Tata Consultancy Services,2024-03,fold2,2024,1-step,1,SARIMA,1947.0,858.116
+Tata Consultancy Services,2024-04,fold2,2024,12-step,7,SARIMA,560.0,693.333
+Tata Consultancy Services,2024-04,fold2,2024,1-step,1,SARIMA,560.0,1367.016
+Tata Consultancy Services,2024-05,fold2,2024,12-step,8,SARIMA,1997.0,805.402
+Tata Consultancy Services,2024-05,fold2,2024,1-step,1,SARIMA,1997.0,699.312
+Tata Consultancy Services,2024-06,fold2,2024,12-step,9,SARIMA,1084.0,734.805
+Tata Consultancy Services,2024-06,fold2,2024,1-step,1,SARIMA,1084.0,1339.997
+Tata Consultancy Services,2024-07,fold2,2024,12-step,10,SARIMA,510.0,548.942
+Tata Consultancy Services,2024-07,fold2,2024,1-step,1,SARIMA,510.0,710.037
+Tata Consultancy Services,2024-08,fold2,2024,12-step,11,SARIMA,454.0,536.06
+Tata Consultancy Services,2024-08,fold2,2024,1-step,1,SARIMA,454.0,510.592
+Tata Consultancy Services,2024-09,fold2,2024,12-step,12,SARIMA,588.0,626.93
+Tata Consultancy Services,2024-09,fold2,2024,1-step,1,SARIMA,588.0,561.697
+Wipro,2023-10,fold2,2024,12-step,1,SARIMA,387.0,1062.268
+Wipro,2023-10,fold2,2024,1-step,1,SARIMA,387.0,1062.268
+Wipro,2023-11,fold2,2024,12-step,2,SARIMA,423.0,1057.362
+Wipro,2023-11,fold2,2024,1-step,1,SARIMA,423.0,529.039
+Wipro,2023-12,fold2,2024,12-step,3,SARIMA,215.0,1021.403
+Wipro,2023-12,fold2,2024,1-step,1,SARIMA,215.0,544.892
+Wipro,2024-01,fold2,2024,12-step,4,SARIMA,191.0,1043.949
+Wipro,2024-01,fold2,2024,1-step,1,SARIMA,191.0,358.706
+Wipro,2024-02,fold2,2024,12-step,5,SARIMA,332.0,992.831
+Wipro,2024-02,fold2,2024,1-step,1,SARIMA,332.0,309.869
+Wipro,2024-03,fold2,2024,12-step,6,SARIMA,320.0,890.051
+Wipro,2024-03,fold2,2024,1-step,1,SARIMA,320.0,419.878
+Wipro,2024-04,fold2,2024,12-step,7,SARIMA,1244.0,1448.486
+Wipro,2024-04,fold2,2024,1-step,1,SARIMA,1244.0,718.541
+Wipro,2024-05,fold2,2024,12-step,8,SARIMA,640.0,1123.61
+Wipro,2024-05,fold2,2024,1-step,1,SARIMA,640.0,1012.204
+Wipro,2024-06,fold2,2024,12-step,9,SARIMA,351.0,773.432
+Wipro,2024-06,fold2,2024,1-step,1,SARIMA,351.0,525.632
+Wipro,2024-07,fold2,2024,12-step,10,SARIMA,359.0,769.467
+Wipro,2024-07,fold2,2024,1-step,1,SARIMA,359.0,447.59
+Wipro,2024-08,fold2,2024,12-step,11,SARIMA,534.0,1030.271
+Wipro,2024-08,fold2,2024,1-step,1,SARIMA,534.0,610.916
+Wipro,2024-09,fold2,2024,12-step,12,SARIMA,295.0,1191.705
+Wipro,2024-09,fold2,2024,1-step,1,SARIMA,295.0,759.358
+Mastech Digital,2023-10,fold2,2024,12-step,1,SARIMA,570.0,340.893
+Mastech Digital,2023-10,fold2,2024,1-step,1,SARIMA,570.0,340.893
+Mastech Digital,2023-11,fold2,2024,12-step,2,SARIMA,222.0,343.098
+Mastech Digital,2023-11,fold2,2024,1-step,1,SARIMA,222.0,545.851
+Mastech Digital,2023-12,fold2,2024,12-step,3,SARIMA,144.0,318.828
+Mastech Digital,2023-12,fold2,2024,1-step,1,SARIMA,144.0,215.158
+Mastech Digital,2024-01,fold2,2024,12-step,4,SARIMA,144.0,337.69
+Mastech Digital,2024-01,fold2,2024,1-step,1,SARIMA,144.0,164.769
+Mastech Digital,2024-02,fold2,2024,12-step,5,SARIMA,186.0,331.887
+Mastech Digital,2024-02,fold2,2024,1-step,1,SARIMA,186.0,153.711
+Mastech Digital,2024-03,fold2,2024,12-step,6,SARIMA,156.0,312.974
+Mastech Digital,2024-03,fold2,2024,1-step,1,SARIMA,156.0,185.5
+Mastech Digital,2024-04,fold2,2024,12-step,7,SARIMA,204.0,290.519
+Mastech Digital,2024-04,fold2,2024,1-step,1,SARIMA,204.0,154.885
+Mastech Digital,2024-05,fold2,2024,12-step,8,SARIMA,276.0,296.402
+Mastech Digital,2024-05,fold2,2024,1-step,1,SARIMA,276.0,215.387
+Mastech Digital,2024-06,fold2,2024,12-step,9,SARIMA,240.0,295.262
+Mastech Digital,2024-06,fold2,2024,1-step,1,SARIMA,240.0,276.843
+Mastech Digital,2024-07,fold2,2024,12-step,10,SARIMA,318.0,287.792
+Mastech Digital,2024-07,fold2,2024,1-step,1,SARIMA,318.0,238.665
+Mastech Digital,2024-08,fold2,2024,12-step,11,SARIMA,282.0,327.762
+Mastech Digital,2024-08,fold2,2024,1-step,1,SARIMA,282.0,358.671
+Mastech Digital,2024-09,fold2,2024,12-step,12,SARIMA,240.0,313.788
+Mastech Digital,2024-09,fold2,2024,1-step,1,SARIMA,240.0,273.931
+HCL America,2023-10,fold2,2024,12-step,1,SARIMA,178.0,383.891
+HCL America,2023-10,fold2,2024,1-step,1,SARIMA,178.0,383.891
+HCL America,2023-11,fold2,2024,12-step,2,SARIMA,243.0,380.04
+HCL America,2023-11,fold2,2024,1-step,1,SARIMA,243.0,230.826
+HCL America,2023-12,fold2,2024,12-step,3,SARIMA,151.0,368.15
+HCL America,2023-12,fold2,2024,1-step,1,SARIMA,151.0,275.41
+HCL America,2024-01,fold2,2024,12-step,4,SARIMA,177.0,380.347
+HCL America,2024-01,fold2,2024,1-step,1,SARIMA,177.0,213.384
+HCL America,2024-02,fold2,2024,12-step,5,SARIMA,156.0,366.127
+HCL America,2024-02,fold2,2024,1-step,1,SARIMA,156.0,222.891
+HCL America,2024-03,fold2,2024,12-step,6,SARIMA,210.0,397.898
+HCL America,2024-03,fold2,2024,1-step,1,SARIMA,210.0,228.829
+HCL America,2024-04,fold2,2024,12-step,7,SARIMA,166.0,383.947
+HCL America,2024-04,fold2,2024,1-step,1,SARIMA,166.0,253.612
+HCL America,2024-05,fold2,2024,12-step,8,SARIMA,1304.0,469.81
+HCL America,2024-05,fold2,2024,1-step,1,SARIMA,1304.0,272.801
+HCL America,2024-06,fold2,2024,12-step,9,SARIMA,225.0,379.399
+HCL America,2024-06,fold2,2024,1-step,1,SARIMA,225.0,736.275
+HCL America,2024-07,fold2,2024,12-step,10,SARIMA,224.0,354.353
+HCL America,2024-07,fold2,2024,1-step,1,SARIMA,224.0,252.444
+HCL America,2024-08,fold2,2024,12-step,11,SARIMA,285.0,381.422
+HCL America,2024-08,fold2,2024,1-step,1,SARIMA,285.0,283.259
+HCL America,2024-09,fold2,2024,12-step,12,SARIMA,342.0,423.177
+HCL America,2024-09,fold2,2024,1-step,1,SARIMA,342.0,350.276
+Capgemini America,2023-10,fold2,2024,12-step,1,SARIMA,284.0,350.09
+Capgemini America,2023-10,fold2,2024,1-step,1,SARIMA,284.0,350.09
+Capgemini America,2023-11,fold2,2024,12-step,2,SARIMA,163.0,364.28
+Capgemini America,2023-11,fold2,2024,1-step,1,SARIMA,163.0,312.034
+Capgemini America,2023-12,fold2,2024,12-step,3,SARIMA,152.0,389.099
+Capgemini America,2023-12,fold2,2024,1-step,1,SARIMA,152.0,214.664
+Capgemini America,2024-01,fold2,2024,12-step,4,SARIMA,114.0,390.285
+Capgemini America,2024-01,fold2,2024,1-step,1,SARIMA,114.0,194.728
+Capgemini America,2024-02,fold2,2024,12-step,5,SARIMA,202.0,377.376
+Capgemini America,2024-02,fold2,2024,1-step,1,SARIMA,202.0,151.876
+Capgemini America,2024-03,fold2,2024,12-step,6,SARIMA,77.0,491.551
+Capgemini America,2024-03,fold2,2024,1-step,1,SARIMA,77.0,309.674
+Capgemini America,2024-04,fold2,2024,12-step,7,SARIMA,56.0,505.075
+Capgemini America,2024-04,fold2,2024,1-step,1,SARIMA,56.0,128.379
+Capgemini America,2024-05,fold2,2024,12-step,8,SARIMA,278.0,482.955
+Capgemini America,2024-05,fold2,2024,1-step,1,SARIMA,278.0,95.146
+Capgemini America,2024-06,fold2,2024,12-step,9,SARIMA,665.0,661.929
+Capgemini America,2024-06,fold2,2024,1-step,1,SARIMA,665.0,439.994
+Capgemini America,2024-07,fold2,2024,12-step,10,SARIMA,147.0,403.776
+Capgemini America,2024-07,fold2,2024,1-step,1,SARIMA,147.0,405.163
+Capgemini America,2024-08,fold2,2024,12-step,11,SARIMA,276.0,440.28
+Capgemini America,2024-08,fold2,2024,1-step,1,SARIMA,276.0,208.566
+Capgemini America,2024-09,fold2,2024,12-step,12,SARIMA,255.0,520.587
+Capgemini America,2024-09,fold2,2024,1-step,1,SARIMA,255.0,368.532
+Accenture,2023-10,fold2,2024,12-step,1,SARIMA,110.0,268.334
+Accenture,2023-10,fold2,2024,1-step,1,SARIMA,110.0,268.334
+Accenture,2023-11,fold2,2024,12-step,2,SARIMA,124.0,259.456
+Accenture,2023-11,fold2,2024,1-step,1,SARIMA,124.0,133.985
+Accenture,2023-12,fold2,2024,12-step,3,SARIMA,139.0,235.325
+Accenture,2023-12,fold2,2024,1-step,1,SARIMA,139.0,136.122
+Accenture,2024-01,fold2,2024,12-step,4,SARIMA,163.0,217.912
+Accenture,2024-01,fold2,2024,1-step,1,SARIMA,163.0,147.481
+Accenture,2024-02,fold2,2024,12-step,5,SARIMA,193.0,243.485
+Accenture,2024-02,fold2,2024,1-step,1,SARIMA,193.0,196.356
+Accenture,2024-03,fold2,2024,12-step,6,SARIMA,164.0,267.3
+Accenture,2024-03,fold2,2024,1-step,1,SARIMA,164.0,225.016
+Accenture,2024-04,fold2,2024,12-step,7,SARIMA,896.0,382.862
+Accenture,2024-04,fold2,2024,1-step,1,SARIMA,896.0,266.684
+Accenture,2024-05,fold2,2024,12-step,8,SARIMA,344.0,258.968
+Accenture,2024-05,fold2,2024,1-step,1,SARIMA,344.0,486.8
+Accenture,2024-06,fold2,2024,12-step,9,SARIMA,242.0,247.232
+Accenture,2024-06,fold2,2024,1-step,1,SARIMA,242.0,305.186
+Accenture,2024-07,fold2,2024,12-step,10,SARIMA,210.0,228.138
+Accenture,2024-07,fold2,2024,1-step,1,SARIMA,210.0,224.547
+Accenture,2024-08,fold2,2024,12-step,11,SARIMA,314.0,333.848
+Accenture,2024-08,fold2,2024,1-step,1,SARIMA,314.0,313.987
+Accenture,2024-09,fold2,2024,12-step,12,SARIMA,246.0,273.678
+Accenture,2024-09,fold2,2024,1-step,1,SARIMA,246.0,261.511
+Compunnel Software,2023-10,fold2,2024,12-step,1,SARIMA,143.0,129.149
+Compunnel Software,2023-10,fold2,2024,1-step,1,SARIMA,143.0,129.149
+Compunnel Software,2023-11,fold2,2024,12-step,2,SARIMA,102.0,116.327
+Compunnel Software,2023-11,fold2,2024,1-step,1,SARIMA,102.0,126.098
+Compunnel Software,2023-12,fold2,2024,12-step,3,SARIMA,105.0,110.872
+Compunnel Software,2023-12,fold2,2024,1-step,1,SARIMA,105.0,99.922
+Compunnel Software,2024-01,fold2,2024,12-step,4,SARIMA,113.0,103.171
+Compunnel Software,2024-01,fold2,2024,1-step,1,SARIMA,113.0,98.822
+Compunnel Software,2024-02,fold2,2024,12-step,5,SARIMA,136.0,118.404
+Compunnel Software,2024-02,fold2,2024,1-step,1,SARIMA,136.0,127.23
+Compunnel Software,2024-03,fold2,2024,12-step,6,SARIMA,134.0,117.053
+Compunnel Software,2024-03,fold2,2024,1-step,1,SARIMA,134.0,130.613
+Compunnel Software,2024-04,fold2,2024,12-step,7,SARIMA,136.0,105.223
+Compunnel Software,2024-04,fold2,2024,1-step,1,SARIMA,136.0,117.113
+Compunnel Software,2024-05,fold2,2024,12-step,8,SARIMA,201.0,115.778
+Compunnel Software,2024-05,fold2,2024,1-step,1,SARIMA,201.0,141.809
+Compunnel Software,2024-06,fold2,2024,12-step,9,SARIMA,136.0,102.787
+Compunnel Software,2024-06,fold2,2024,1-step,1,SARIMA,136.0,159.093
+Compunnel Software,2024-07,fold2,2024,12-step,10,SARIMA,160.0,102.466
+Compunnel Software,2024-07,fold2,2024,1-step,1,SARIMA,160.0,127.874
+Compunnel Software,2024-08,fold2,2024,12-step,11,SARIMA,145.0,100.548
+Compunnel Software,2024-08,fold2,2024,1-step,1,SARIMA,145.0,143.062
+Compunnel Software,2024-09,fold2,2024,12-step,12,SARIMA,154.0,95.221
+Compunnel Software,2024-09,fold2,2024,1-step,1,SARIMA,154.0,127.227
+Tech Mahindra,2023-10,fold2,2024,12-step,1,SARIMA,83.0,156.263
+Tech Mahindra,2023-10,fold2,2024,1-step,1,SARIMA,83.0,156.263
+Tech Mahindra,2023-11,fold2,2024,12-step,2,SARIMA,49.0,127.988
+Tech Mahindra,2023-11,fold2,2024,1-step,1,SARIMA,49.0,91.767
+Tech Mahindra,2023-12,fold2,2024,12-step,3,SARIMA,43.0,126.401
+Tech Mahindra,2023-12,fold2,2024,1-step,1,SARIMA,43.0,76.417
+Tech Mahindra,2024-01,fold2,2024,12-step,4,SARIMA,55.0,118.021
+Tech Mahindra,2024-01,fold2,2024,1-step,1,SARIMA,55.0,67.066
+Tech Mahindra,2024-02,fold2,2024,12-step,5,SARIMA,57.0,138.32
+Tech Mahindra,2024-02,fold2,2024,1-step,1,SARIMA,57.0,92.735
+Tech Mahindra,2024-03,fold2,2024,12-step,6,SARIMA,78.0,131.614
+Tech Mahindra,2024-03,fold2,2024,1-step,1,SARIMA,78.0,82.665
+Tech Mahindra,2024-04,fold2,2024,12-step,7,SARIMA,103.0,149.922
+Tech Mahindra,2024-04,fold2,2024,1-step,1,SARIMA,103.0,113.949
+Tech Mahindra,2024-05,fold2,2024,12-step,8,SARIMA,405.0,237.899
+Tech Mahindra,2024-05,fold2,2024,1-step,1,SARIMA,405.0,195.43
+Tech Mahindra,2024-06,fold2,2024,12-step,9,SARIMA,194.0,178.729
+Tech Mahindra,2024-06,fold2,2024,1-step,1,SARIMA,194.0,236.508
+Tech Mahindra,2024-07,fold2,2024,12-step,10,SARIMA,75.0,144.413
+Tech Mahindra,2024-07,fold2,2024,1-step,1,SARIMA,75.0,150.782
+Tech Mahindra,2024-08,fold2,2024,12-step,11,SARIMA,68.0,141.448
+Tech Mahindra,2024-08,fold2,2024,1-step,1,SARIMA,68.0,100.283
+Tech Mahindra,2024-09,fold2,2024,12-step,12,SARIMA,99.0,213.28
+Tech Mahindra,2024-09,fold2,2024,1-step,1,SARIMA,99.0,145.39
+Accenture,2023-10,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",110.0,241.603
+Accenture,2023-10,fold2,2024,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",110.0,241.603
+Accenture,2023-11,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",124.0,152.497
+Accenture,2023-11,fold2,2024,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",124.0,215.851
+Accenture,2023-12,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",139.0,151.998
+Accenture,2023-12,fold2,2024,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",139.0,216.38
+Accenture,2024-01,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",163.0,192.264
+Accenture,2024-01,fold2,2024,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",163.0,270.586
+Accenture,2024-02,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",193.0,238.415
+Accenture,2024-02,fold2,2024,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",193.0,311.061
+Accenture,2024-03,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",164.0,280.781
+Accenture,2024-03,fold2,2024,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",164.0,433.989
+Accenture,2024-04,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",896.0,224.627
+Accenture,2024-04,fold2,2024,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",896.0,470.261
+Accenture,2024-05,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",344.0,421.804
+Accenture,2024-05,fold2,2024,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",344.0,316.207
+Accenture,2024-06,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",242.0,283.685
+Accenture,2024-06,fold2,2024,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",242.0,286.815
+Accenture,2024-07,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",210.0,219.526
+Accenture,2024-07,fold2,2024,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",210.0,257.953
+Accenture,2024-08,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",314.0,238.408
+Accenture,2024-08,fold2,2024,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",314.0,295.282
+Accenture,2024-09,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",246.0,258.95
+Accenture,2024-09,fold2,2024,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",246.0,256.609
+Capgemini America,2023-10,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",284.0,271.787
+Capgemini America,2023-10,fold2,2024,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",284.0,271.787
+Capgemini America,2023-11,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",163.0,254.897
+Capgemini America,2023-11,fold2,2024,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",163.0,242.717
+Capgemini America,2023-12,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",152.0,196.524
+Capgemini America,2023-12,fold2,2024,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",152.0,246.06
+Capgemini America,2024-01,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",114.0,208.039
+Capgemini America,2024-01,fold2,2024,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",114.0,263.207
+Capgemini America,2024-02,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",202.0,206.742
+Capgemini America,2024-02,fold2,2024,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",202.0,301.68
+Capgemini America,2024-03,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",77.0,309.147
+Capgemini America,2024-03,fold2,2024,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",77.0,401.856
+Capgemini America,2024-04,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",56.0,159.658
+Capgemini America,2024-04,fold2,2024,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",56.0,377.325
+Capgemini America,2024-05,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",278.0,110.376
+Capgemini America,2024-05,fold2,2024,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",278.0,363.305
+Capgemini America,2024-06,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",665.0,317.806
+Capgemini America,2024-06,fold2,2024,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",665.0,508.184
+Capgemini America,2024-07,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",147.0,385.082
+Capgemini America,2024-07,fold2,2024,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",147.0,370.203
+Capgemini America,2024-08,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",276.0,200.822
+Capgemini America,2024-08,fold2,2024,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",276.0,360.719
+Capgemini America,2024-09,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",255.0,266.269
+Capgemini America,2024-09,fold2,2024,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",255.0,360.384
+Cognizant,2023-10,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",624.0,1085.077
+Cognizant,2023-10,fold2,2024,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",624.0,1085.077
+Cognizant,2023-11,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",502.0,801.136
+Cognizant,2023-11,fold2,2024,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",502.0,921.806
+Cognizant,2023-12,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",376.0,816.905
+Cognizant,2023-12,fold2,2024,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",376.0,945.391
+Cognizant,2024-01,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",409.0,905.887
+Cognizant,2024-01,fold2,2024,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",409.0,1294.37
+Cognizant,2024-02,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",532.0,907.579
+Cognizant,2024-02,fold2,2024,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",532.0,1355.745
+Cognizant,2024-03,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",747.0,1005.672
+Cognizant,2024-03,fold2,2024,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",747.0,1421.385
+Cognizant,2024-04,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1006.0,949.45
+Cognizant,2024-04,fold2,2024,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",1006.0,1384.305
+Cognizant,2024-05,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",2449.0,1119.067
+Cognizant,2024-05,fold2,2024,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",2449.0,1550.576
+Cognizant,2024-06,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1631.0,1223.301
+Cognizant,2024-06,fold2,2024,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",1631.0,1173.774
+Cognizant,2024-07,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",927.0,993.666
+Cognizant,2024-07,fold2,2024,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",927.0,1058.572
+Cognizant,2024-08,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",922.0,940.802
+Cognizant,2024-08,fold2,2024,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",922.0,1146.695
+Cognizant,2024-09,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",773.0,925.65
+Cognizant,2024-09,fold2,2024,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",773.0,1075.204
+Compunnel Software,2023-10,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",143.0,135.288
+Compunnel Software,2023-10,fold2,2024,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",143.0,135.288
+Compunnel Software,2023-11,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",102.0,133.347
+Compunnel Software,2023-11,fold2,2024,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",102.0,122.097
+Compunnel Software,2023-12,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",105.0,116.188
+Compunnel Software,2023-12,fold2,2024,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",105.0,126.191
+Compunnel Software,2024-01,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",113.0,117.414
+Compunnel Software,2024-01,fold2,2024,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",113.0,130.465
+Compunnel Software,2024-02,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",136.0,135.042
+Compunnel Software,2024-02,fold2,2024,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",136.0,152.084
+Compunnel Software,2024-03,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",134.0,170.47
+Compunnel Software,2024-03,fold2,2024,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",134.0,194.462
+Compunnel Software,2024-04,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",136.0,143.117
+Compunnel Software,2024-04,fold2,2024,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",136.0,160.188
+Compunnel Software,2024-05,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",201.0,155.022
+Compunnel Software,2024-05,fold2,2024,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",201.0,167.025
+Compunnel Software,2024-06,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",136.0,166.02
+Compunnel Software,2024-06,fold2,2024,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",136.0,158.017
+Compunnel Software,2024-07,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",160.0,137.794
+Compunnel Software,2024-07,fold2,2024,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",160.0,148.356
+Compunnel Software,2024-08,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",145.0,144.697
+Compunnel Software,2024-08,fold2,2024,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",145.0,142.503
+Compunnel Software,2024-09,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",154.0,130.665
+Compunnel Software,2024-09,fold2,2024,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",154.0,130.248
+HCL America,2023-10,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",178.0,318.345
+HCL America,2023-10,fold2,2024,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",178.0,318.345
+HCL America,2023-11,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",243.0,206.63
+HCL America,2023-11,fold2,2024,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",243.0,283.238
+HCL America,2023-12,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",151.0,240.473
+HCL America,2023-12,fold2,2024,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",151.0,274.662
+HCL America,2024-01,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",177.0,204.496
+HCL America,2024-01,fold2,2024,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",177.0,290.683
+HCL America,2024-02,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",156.0,228.152
+HCL America,2024-02,fold2,2024,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",156.0,312.479
+HCL America,2024-03,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",210.0,286.236
+HCL America,2024-03,fold2,2024,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",210.0,463.092
+HCL America,2024-04,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",166.0,221.074
+HCL America,2024-04,fold2,2024,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",166.0,384.224
+HCL America,2024-05,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1304.0,239.865
+HCL America,2024-05,fold2,2024,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",1304.0,474.866
+HCL America,2024-06,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",225.0,589.035
+HCL America,2024-06,fold2,2024,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",225.0,381.454
+HCL America,2024-07,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",224.0,245.401
+HCL America,2024-07,fold2,2024,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",224.0,343.807
+HCL America,2024-08,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",285.0,246.705
+HCL America,2024-08,fold2,2024,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",285.0,331.976
+HCL America,2024-09,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",342.0,279.849
+HCL America,2024-09,fold2,2024,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",342.0,327.63
+Infosys,2023-10,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1198.0,1806.365
+Infosys,2023-10,fold2,2024,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",1198.0,1806.365
+Infosys,2023-11,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1003.0,1542.38
+Infosys,2023-11,fold2,2024,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",1003.0,1677.684
+Infosys,2023-12,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",508.0,1542.543
+Infosys,2023-12,fold2,2024,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",508.0,1834.527
+Infosys,2024-01,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",698.0,973.121
+Infosys,2024-01,fold2,2024,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",698.0,1579.565
+Infosys,2024-02,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",826.0,1800.443
+Infosys,2024-02,fold2,2024,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",826.0,2689.296
+Infosys,2024-03,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1224.0,1904.728
+Infosys,2024-03,fold2,2024,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",1224.0,3164.855
+Infosys,2024-04,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",3448.0,2245.411
+Infosys,2024-04,fold2,2024,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",3448.0,3956.499
+Infosys,2024-05,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",3622.0,2598.434
+Infosys,2024-05,fold2,2024,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",3622.0,2966.346
+Infosys,2024-06,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1249.0,1843.817
+Infosys,2024-06,fold2,2024,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",1249.0,1953.815
+Infosys,2024-07,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",488.0,1131.542
+Infosys,2024-07,fold2,2024,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",488.0,1617.566
+Infosys,2024-08,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",373.0,1055.869
+Infosys,2024-08,fold2,2024,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",373.0,2069.628
+Infosys,2024-09,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",745.0,754.112
+Infosys,2024-09,fold2,2024,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",745.0,1742.362
+Mastech Digital,2023-10,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",570.0,309.078
+Mastech Digital,2023-10,fold2,2024,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",570.0,309.078
+Mastech Digital,2023-11,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",222.0,410.706
+Mastech Digital,2023-11,fold2,2024,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",222.0,261.763
+Mastech Digital,2023-12,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",144.0,238.0
+Mastech Digital,2023-12,fold2,2024,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",144.0,265.672
+Mastech Digital,2024-01,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",144.0,200.842
+Mastech Digital,2024-01,fold2,2024,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",144.0,292.19
+Mastech Digital,2024-02,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",186.0,192.24
+Mastech Digital,2024-02,fold2,2024,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",186.0,296.693
+Mastech Digital,2024-03,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",156.0,241.976
+Mastech Digital,2024-03,fold2,2024,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",156.0,371.324
+Mastech Digital,2024-04,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",204.0,191.12
+Mastech Digital,2024-04,fold2,2024,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",204.0,349.598
+Mastech Digital,2024-05,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",276.0,219.913
+Mastech Digital,2024-05,fold2,2024,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",276.0,342.408
+Mastech Digital,2024-06,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",240.0,252.971
+Mastech Digital,2024-06,fold2,2024,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",240.0,317.866
+Mastech Digital,2024-07,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",318.0,243.176
+Mastech Digital,2024-07,fold2,2024,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",318.0,323.626
+Mastech Digital,2024-08,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",282.0,314.959
+Mastech Digital,2024-08,fold2,2024,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",282.0,356.265
+Mastech Digital,2024-09,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",240.0,262.617
+Mastech Digital,2024-09,fold2,2024,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",240.0,329.713
+Tata Consultancy Services,2023-10,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",447.0,523.179
+Tata Consultancy Services,2023-10,fold2,2024,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",447.0,523.179
+Tata Consultancy Services,2023-11,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",381.0,452.978
+Tata Consultancy Services,2023-11,fold2,2024,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",381.0,468.317
+Tata Consultancy Services,2023-12,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",375.0,419.506
+Tata Consultancy Services,2023-12,fold2,2024,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",375.0,472.217
+Tata Consultancy Services,2024-01,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",642.0,499.331
+Tata Consultancy Services,2024-01,fold2,2024,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",642.0,589.522
+Tata Consultancy Services,2024-02,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",851.0,731.601
+Tata Consultancy Services,2024-02,fold2,2024,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",851.0,729.654
+Tata Consultancy Services,2024-03,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1947.0,1069.352
+Tata Consultancy Services,2024-03,fold2,2024,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",1947.0,1006.076
+Tata Consultancy Services,2024-04,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",560.0,1153.607
+Tata Consultancy Services,2024-04,fold2,2024,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",560.0,897.915
+Tata Consultancy Services,2024-05,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1997.0,787.325
+Tata Consultancy Services,2024-05,fold2,2024,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",1997.0,987.436
+Tata Consultancy Services,2024-06,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1084.0,1082.469
+Tata Consultancy Services,2024-06,fold2,2024,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",1084.0,819.741
+Tata Consultancy Services,2024-07,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",510.0,671.766
+Tata Consultancy Services,2024-07,fold2,2024,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",510.0,578.77
+Tata Consultancy Services,2024-08,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",454.0,515.731
+Tata Consultancy Services,2024-08,fold2,2024,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",454.0,551.901
+Tata Consultancy Services,2024-09,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",588.0,535.699
+Tata Consultancy Services,2024-09,fold2,2024,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",588.0,605.592
+Tech Mahindra,2023-10,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",83.0,123.857
+Tech Mahindra,2023-10,fold2,2024,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",83.0,123.857
+Tech Mahindra,2023-11,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",49.0,92.022
+Tech Mahindra,2023-11,fold2,2024,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",49.0,99.768
+Tech Mahindra,2023-12,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",43.0,70.4
+Tech Mahindra,2023-12,fold2,2024,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",43.0,99.873
+Tech Mahindra,2024-01,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",55.0,65.399
+Tech Mahindra,2024-01,fold2,2024,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",55.0,101.764
+Tech Mahindra,2024-02,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",57.0,79.958
+Tech Mahindra,2024-02,fold2,2024,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",57.0,128.045
+Tech Mahindra,2024-03,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",78.0,86.123
+Tech Mahindra,2024-03,fold2,2024,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",78.0,151.96
+Tech Mahindra,2024-04,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",103.0,99.53
+Tech Mahindra,2024-04,fold2,2024,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",103.0,157.115
+Tech Mahindra,2024-05,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",405.0,156.686
+Tech Mahindra,2024-05,fold2,2024,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",405.0,231.642
+Tech Mahindra,2024-06,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",194.0,226.127
+Tech Mahindra,2024-06,fold2,2024,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",194.0,191.487
+Tech Mahindra,2024-07,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",75.0,128.375
+Tech Mahindra,2024-07,fold2,2024,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",75.0,148.632
+Tech Mahindra,2024-08,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",68.0,100.904
+Tech Mahindra,2024-08,fold2,2024,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",68.0,135.816
+Tech Mahindra,2024-09,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",99.0,109.314
+Tech Mahindra,2024-09,fold2,2024,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",99.0,175.261
+Wipro,2023-10,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",387.0,753.998
+Wipro,2023-10,fold2,2024,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",387.0,753.998
+Wipro,2023-11,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",423.0,435.012
+Wipro,2023-11,fold2,2024,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",423.0,583.817
+Wipro,2023-12,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",215.0,571.791
+Wipro,2023-12,fold2,2024,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",215.0,697.352
+Wipro,2024-01,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",191.0,383.8
+Wipro,2024-01,fold2,2024,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",191.0,737.425
+Wipro,2024-02,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",332.0,405.334
+Wipro,2024-02,fold2,2024,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",332.0,965.726
+Wipro,2024-03,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",320.0,503.738
+Wipro,2024-03,fold2,2024,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",320.0,989.458
+Wipro,2024-04,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1244.0,601.916
+Wipro,2024-04,fold2,2024,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",1244.0,1513.47
+Wipro,2024-05,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",640.0,821.769
+Wipro,2024-05,fold2,2024,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",640.0,1009.65
+Wipro,2024-06,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",351.0,452.065
+Wipro,2024-06,fold2,2024,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",351.0,627.212
+Wipro,2024-07,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",359.0,434.424
+Wipro,2024-07,fold2,2024,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",359.0,710.578
+Wipro,2024-08,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",534.0,499.885
+Wipro,2024-08,fold2,2024,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",534.0,869.683
+Wipro,2024-09,fold2,2024,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",295.0,582.653
+Wipro,2024-09,fold2,2024,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",295.0,875.481

@@ -40,6 +40,31 @@ to_confirm:
   - {name: CGI Technologies and Solutions, pattern: '^CGI TECHNOLOGIES AND SOLUTIONS'}
   - {name: Zensar Technologies,            pattern: '^ZENSAR TECHNOLOGIES'}
 
+# Phase 9c: ten more IT services firms for the "20 companies" test. Chosen on FY2020-FY2022 positions only
+# (largest consulting / IT-services names after the top 10; product companies such as Amazon, Qualcomm, Oracle left out).
+extra_targets:
+  - {name: Deloitte,                 pattern: '^DELOITTE'}
+  - {name: Kforce,                   pattern: '^KFORCE'}
+  - {name: Ernst & Young,            pattern: '^ERNST YOUNG'}
+  - {name: CGI,                      pattern: '^CGI TECHNOLOGIES AND SOLUTIONS'}
+  - {name: Zensar,                   pattern: '^ZENSAR TECHNOLOGIES'}
+  - {name: DXC Technology (CSC),     pattern: '^(COMPUTER SCIENCES|CSC COVANSYS|DXC TECHNOLOG)'}
+  - {name: IBM,                      pattern: '^(IBM$|INTERNATIONAL BUSINESS MACHINES)'}
+  - {name: LTIMindtree,              pattern: '^(LARSEN TOUBRO INFOTECH|LTIMINDTREE|LTI MINDTREE|MINDTREE)'}   # L&T Infotech and Mindtree merged in 2022
+  - {name: Mphasis,                  pattern: '^MPHASIS'}
+  - {name: Atos Syntel,              pattern: '^(ATOS SYNTEL|SYNTEL)'}
+
+# Phase 9b: older history (FY2010-FY2019) used only to lengthen the TRAINING window; test years do not change.
+# extra_patterns merge company renames that happened before FY2020 (matched against Client Key in the old file only).
+history:
+  monthly_file: data/processed/h1b_fy2010_2019/workforce_demand_monthly.csv.gz
+  start: "2009-10"
+  extra_patterns:
+    Infosys:           ['^INFOSYS TECHNOLOGIES$']                      # renamed Infosys Limited in 2011
+    Mastech Digital:   ['^MASTECH INC', '^MASTECH ALLIANCE', '^MASTECH RESOURCING']   # Mastech Holdings, before the 2015-16 rename
+    Capgemini America: ['^CAPGEMINI FINANCIAL SERVICES', '^CAPGEMINI$', '^IGATE TECHNOLOGIES$', '^IGATE AMERICAS$', '^IGATE GLOBAL SOLUTIONS']   # iGate was bought by Capgemini in 2015
+    Tech Mahindra:     ['^SATYAM COMPUTER SERVICES$']                  # Mahindra Satyam merged into Tech Mahindra in 2013
+
 # Small stacks (each under 1% of positions) are grouped so the series are forecastable. Default; open decision.
 stack_groups:
   Dev-other: [BE, FE, FullStack, Mobile]

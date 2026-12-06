@@ -1,0 +1,20 @@
+variant,1-step,12-step,1-step_vs_avg,12-step_vs_avg
+"phase3-style:Average of Ridge, GBM, ETS, SARIMA",45.845,48.027,0.0,0.0
+phase3-style:Naive,38.905,40.765,-6.94,-7.261
+phase3-style:Ridge,62.084,61.676,16.239,13.649
+pool1000_market:Average of 4,40.95,41.141,-4.895,-6.886
+pool1000_market:Ridge,37.406,42.791,-8.439,-5.236
+pool1000_mktseason:Average of 4,41.438,41.934,-4.407,-6.092
+pool1000_mktseason:Ridge,40.42,40.95,-5.425,-7.076
+pool1000_none:Average of 4,40.844,42.162,-5.001,-5.864
+pool1000_none:Ridge,38.627,42.012,-7.218,-6.015
+pool1000_phase1:Average of 4,41.222,42.995,-4.623,-5.031
+pool1000_phase1:Ridge,38.805,42.373,-7.04,-5.654
+pool3000_market:Average of 4,41.211,40.643,-4.634,-7.384
+pool3000_market:Ridge,39.476,45.773,-6.369,-2.254
+pool3000_none:Average of 4,41.209,41.763,-4.636,-6.263
+pool3000_none:Ridge,41.006,45.453,-4.839,-2.574
+pool9284_market:Average of 4,41.179,40.609,-4.666,-7.418
+pool9284_market:Ridge,40.462,44.051,-5.383,-3.976
+pool9284_none:Average of 4,41.238,41.338,-4.607,-6.689
+pool9284_none:Ridge,41.771,44.994,-4.074,-3.033

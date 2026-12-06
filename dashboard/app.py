@@ -25,7 +25,8 @@ CALL_COLOR = {"Rising": BLUE, "Stable": NEUTRAL, "Uncertain": YELLOW, "Declining
 CALL_TINT = {"Rising": "#e3effc", "Stable": "#f1f2f4", "Uncertain": "#fdf1d6", "Declining": "#fde6e6"}
 FONT = "Inter, -apple-system, 'Segoe UI', Roboto, sans-serif"
 
-PAGES = ["Overview", "Company forecast", "Stack calls (Target B)", "Client risk (churn proxy)", "How to read this"]
+PAGES = ["Overview", "Company forecast", "Month, quarter or year?", "Stack calls (Target B)", "Client risk (churn proxy)", "How to read this"]
+MODEL_COLOR = {"Average of 4 (wide-pool Ridge)": BLUE, "Average of Ridge, GBM, ETS, SARIMA": ORANGE, "Ridge": YELLOW, "Naive": NEUTRAL}
 GAP = pd.DataFrame({"start": [pd.Timestamp("2025-10-01")], "end": [pd.Timestamp("2026-06-30")],
                     "mid": [pd.Timestamp("2026-02-15")], "label": ["No data\nOct–Jun"]})
 
@@ -249,6 +250,97 @@ def page_company(d):
     footer()
 
 
+def page_horizon(d):
+    header("Planning level · same forecasts, read at three levels", "Month, quarter or year?",
+           "Forecasting each month is noisy. Adding the same monthly forecasts into quarters and years cancels part of that noise, "
+           "so the error falls. Pick a company and the models to compare.")
+    c1, c2 = st.columns([2, 3])
+    with c1:
+        scope = st.selectbox("Show errors for", ["All ten companies"] + D.companies(d))
+    with c2:
+        models = st.multiselect("Models to compare", D.HORIZON_MODELS, default=[D.ADOPTED, "Naive"])
+    if not models:
+        st.info("Pick at least one model.")
+        footer()
+        return
+    company = None if scope.startswith("All") else scope
+    e = D.horizon_errors(d, company)
+    e = e[e.model.isin(models)]
+    main_model = models[0]
+    em = e[e.model == main_model].set_index("level").error
+    cols = st.columns(len(em))
+    for col, (lvl, val) in zip(cols, em.items()):
+        col.metric(str(lvl), f"{val:.1f}%", None if lvl == D.LEVELS[0] else f"{val - em[D.LEVELS[0]]:+.1f} points vs month", delta_color="inverse")
+    falls = em[D.LEVELS[2]] < em[D.LEVELS[0]]
+    title = (f"{scope}: {main_model} error falls from {em[D.LEVELS[0]]:.0f}% by month to {em[D.LEVELS[1]]:.0f}% by quarter and {em[D.LEVELS[2]]:.0f}% by year"
+             if falls else f"{scope}: {main_model} error does not fall at the yearly level ({em[D.LEVELS[0]]:.0f}% by month, {em[D.LEVELS[2]]:.0f}% by year)")
+    chart_title(title, "Error of the 12-month plan made each September, test years FY2023 to FY2025 (lower is better). Quarter and year are sums of the same monthly forecasts.")
+    ch = e.assign(level=e.level.astype(str), label=e.error.round(1).astype(str) + "%")
+    order = [lv for lv in D.LEVELS if lv in set(ch.level)]
+    base = alt.Chart(ch).encode(x=alt.X("level:N", sort=order, title=None, axis=alt.Axis(labelAngle=0, labelLimit=170)),
+                                xOffset=alt.XOffset("model:N", sort=models),
+                                y=alt.Y("error:Q", title="Error (sMAPE %)"),
+                                color=alt.Color("model:N", scale=alt.Scale(domain=models, range=[MODEL_COLOR[m] for m in models]), title=None),
+                                tooltip=[alt.Tooltip("model:N", title="Model"), alt.Tooltip("level:N", title="Level"), alt.Tooltip("error:Q", title="Error %", format=".1f")])
+    chart = base.mark_bar() + base.mark_text(dy=-6, fontSize=11, color=TEXT).encode(text="label:N")
+    show_chart(style(chart, 340))
+    tab = ch.pivot(index="model", columns="level", values="error").reindex(models)[order].reset_index().rename(columns={"model": "Model"})
+    show_table(tab.style.format({c: "{:.1f}%" for c in order}))
+    st.markdown("""
+**What this means.** One month of one company is hard to call, because H-1B filings arrive in bursts. A quarter or a year smooths those bursts,
+so the same model looks better. Use monthly numbers as a rough guide only, and use quarterly or yearly numbers for planning.
+
+**Limits.** Quarter and year are the monthly forecasts added together. A model trained directly on quarters or years, a top-down split of the
+total and extra calendar features were all tried (table below) and none beat this way. Yearly results rest on only three test years
+(the yearly total for the ten companies was 22% off in FY2025 for Ridge), so treat them as indicative.
+Even at the yearly level the error stays well above 5%.
+""")
+    range_section(d, company)
+    tried_section(d)
+    footer()
+
+
+def range_section(d, company):
+    chart_title("How wide is the range?", "80 % range for the adopted average. The range comes from the size of the errors in EARLIER test years only, "
+                                          "so it is a fair check on FY2023 to FY2025.")
+    cov = D.range_coverage(d)
+    c1, c2, c3 = st.columns(3)
+    for col, r in zip((c1, c2, c3), cov.itertuples()):
+        col.metric(f"{r.level}: actuals inside the range", f"{r.coverage:.0%}", f"target 80% · {r.n} checks", delta_color="off")
+    if company is None:
+        st.caption("Pick one company above to see its ranges against what happened.")
+        return
+    level = st.radio("Range level", D.RANGE_LEVELS, index=2, horizontal=True)
+    r = D.range_rows(d, company, level)
+    order = list(r.label)
+    base = alt.Chart(r).encode(x=alt.X("label:N", sort=order, title=None, axis=alt.Axis(labelAngle=-45 if level != "Year" else 0)))
+    rule = base.mark_rule(size=8, opacity=0.35, color=BLUE).encode(y=alt.Y("lower:Q", title="Positions"), y2="upper:Q")
+    fc = base.mark_tick(color=BLUE, size=22, thickness=3).encode(y="yhat:Q", tooltip=[alt.Tooltip("label:N", title="Period"),
+                                                                                       alt.Tooltip("yhat:Q", title="Forecast", format=",.0f"),
+                                                                                       alt.Tooltip("lower:Q", title="Low", format=",.0f"),
+                                                                                       alt.Tooltip("upper:Q", title="High", format=",.0f")])
+    act = base.mark_point(filled=True, size=70, color=TEXT).encode(y="y:Q", tooltip=[alt.Tooltip("label:N", title="Period"), alt.Tooltip("y:Q", title="Actual", format=",.0f")])
+    inside = int(r.covered.sum())
+    chart_title(f"{company}: {inside} of {len(r)} actual {level.lower()} values fell inside the 80% range",
+                "Line = range, tick = forecast, dot = what happened.")
+    show_chart(style(rule + fc + act, 330))
+    show_table(r[["label", "lower", "yhat", "upper", "y", "covered"]].rename(columns={"label": "Period", "lower": "Low", "yhat": "Forecast", "upper": "High",
+                                                                                      "y": "Actual", "covered": "Inside range"}).style.format(
+        {"Low": "{:,.0f}", "Forecast": "{:,.0f}", "High": "{:,.0f}", "Actual": "{:,.0f}"}))
+    st.caption("Ranges are wide: the high end is roughly two to three times the low end. That is the honest size of the uncertainty, not a flaw in the chart.")
+
+
+def tried_section(d):
+    with st.expander("Other ways of getting the quarter and the year that were tried (Phase 9f)"):
+        t = D.planning_tried(d)
+        show_table(t.style.format({c: "{:.1f}" for c in t.columns[1:]}))
+        st.markdown("""
+Rows are scored on the same three test years. **Summed adopted average** is the way used on this page. **Direct** models are trained on the
+quarterly or yearly total itself; **top-down** forecasts the total of the ten companies and splits it by last year's shares.
+A direct Ridge beats the same Ridge summed from months, but none of the new ways beats the adopted average.
+""")
+
+
 def page_stacks(d):
     header("Target B · field demand", "Stack calls",
            "Each IT stack is called <b>Rising</b>, <b>Stable</b> or <b>Declining</b> by comparing the forecast of the next 12 months "
@@ -386,11 +478,16 @@ October 2025 to June 2026 is missing and is never filled with zeros.
 Company selection and tuning use training years only.
 
 **Models.** Naive baselines, Ridge, Lasso, Gradient Boosting, ETS, SARIMA and an average of four. Parent-company revenue was tested and did not help.
+
+**Accuracy optimization (Phase 9).** Wider training pools and extra features were tested on the same folds. The one change that held up is training the Ridge member of the average on the top 3,000 employers instead of the ten consultancies: **Average of 4 (wide-pool Ridge)**. It lowers next-month error by about 0.6 points and the monthly error of the 12-month plan by about 2 points. Ridge alone did not improve.
+
+**Planning level.** The page "Month, quarter or year?" reads the same 12-month plan at three levels. The error falls from about 32% by month to about 27% by quarter and about 19% by year (each company), and about 16% for the yearly total of the ten companies.
 """)
     with t3:
         st.markdown("""
 - Three test years and 27 Target B labels: indicative only.
-- 2026 is a policy-shift quarter; normal-year models over-forecast it, and their 80% ranges are too narrow.
+- Quarter and year errors come from adding up monthly forecasts. A model trained directly on quarters or years, a top-down split and extra calendar features were tested (Phase 9f) and did not beat it. The 80% ranges rest on 30 yearly and 120 quarterly checks.
+- 2026 is a policy-shift quarter; normal-year models over-forecast it, and their 80% ranges are too narrow. The 2026 forecasts shown are still the Phase 5 Ridge ones; the Phase 9 model is scored on the three test years.
 - Stack and level come from keyword rules; most positions have generic titles.
 - Churn is a proxy; name changes count as churn.
 - The hire / hold / reskill table is a rule, not a tested prediction.
@@ -401,6 +498,13 @@ Company selection and tuning use training years only.
             with col:
                 chart_title(name)
                 show_table(d[key].rename(columns={"model": "Model"}).style.format(precision=2, thousands=","))
+        chart_title("Phase 9: adopted model against the average it replaces")
+        a = d["adopted_summary"].rename(columns={"model": "Model", "next_month_sMAPE": "Next-month sMAPE %", "next_month_MAE": "Next-month MAE",
+                                                 "planning_monthly_sMAPE": "Plan, monthly sMAPE %", "planning_quarterly_sMAPE": "Plan, quarterly sMAPE %",
+                                                 "planning_yearly_portfolio_error_%": "Plan, yearly total error % (10)"})
+        a = a[a.Model.isin([D.ADOPTED, D.AVG])]
+        show_table(a[["Model", "Next-month sMAPE %", "Next-month MAE", "Plan, monthly sMAPE %", "Plan, quarterly sMAPE %", "Plan, yearly total error % (10)"]]
+                   .style.format(precision=1, thousands=","))
     footer()
 
 
@@ -415,7 +519,7 @@ def main():
     st.sidebar.caption("**Coverage** Oct 2019 – Sep 2025, plus Jul – Sep 2026\n\n"
                        "**Test years** FY2023 – FY2025 (walk-forward)\n\n"
                        "Reads saved results from `results/`; nothing is re-trained.")
-    {"Overview": page_overview, "Company forecast": page_company, "Stack calls (Target B)": page_stacks,
+    {"Overview": page_overview, "Company forecast": page_company, "Month, quarter or year?": page_horizon, "Stack calls (Target B)": page_stacks,
      "Client risk (churn proxy)": page_clients, "How to read this": page_help}[page](d)
 
 

@@ -1,0 +1,43 @@
+folds,model,ref,level,delta_sMAPE,ci_low,ci_high,folds_better,n_folds,n_blocks,delta_fold1,delta_fold2,delta_fold3,delta_fold0
+select,Summed Ridge (wide pool),Summed adopted average,quarter,12.174,2.983,21.494,0,3,12,8.821,11.241,16.461,
+check,Summed Ridge (wide pool),Summed adopted average,quarter,2.786,-1.552,6.826,0,1,4,,,,2.786
+select,Summed Ridge (wide pool),Summed adopted average,year,20.228,11.235,32.387,0,3,3,11.235,17.061,32.387,
+check,Summed Ridge (wide pool),Summed adopted average,year,9.273,9.273,9.273,0,1,1,,,,9.273
+select,Summed Phase 3 average,Summed adopted average,quarter,1.242,-1.253,3.663,0,3,12,0.809,2.477,0.44,
+check,Summed Phase 3 average,Summed adopted average,quarter,6.872,1.12,13.327,0,1,4,,,,6.872
+select,Summed Phase 3 average,Summed adopted average,year,-1.692,-4.776,0.39,2,3,3,-0.691,0.39,-4.776,
+check,Summed Phase 3 average,Summed adopted average,year,0.153,0.153,0.153,0,1,1,,,,0.153
+select,Summed naive,Summed adopted average,quarter,15.35,7.172,24.006,0,3,12,6.533,25.877,13.64,
+check,Summed naive,Summed adopted average,quarter,0.44,-12.21,11.396,0,1,4,,,,0.44
+select,Summed naive,Summed adopted average,year,9.671,3.924,18.822,0,3,3,3.924,18.822,6.267,
+check,Summed naive,Summed adopted average,year,-1.762,-1.762,-1.762,1,1,1,,,,-1.762
+select,Direct Ridge (wide pool),Summed adopted average,quarter,4.053,-0.082,8.148,0,3,12,3.27,4.953,3.936,
+check,Direct Ridge (wide pool),Summed adopted average,quarter,1.094,-9.707,7.646,0,1,4,,,,1.094
+select,Direct Ridge (wide pool),Summed adopted average,year,5.166,-0.871,12.846,1,3,3,12.846,3.523,-0.871,
+check,Direct Ridge (wide pool),Summed adopted average,year,3.847,3.847,3.847,0,1,1,,,,3.847
+select,Blend: direct Ridge + summed average,Summed adopted average,quarter,1.144,-0.893,3.184,0,3,12,0.655,1.057,1.72,
+check,Blend: direct Ridge + summed average,Summed adopted average,quarter,-0.76,-5.201,2.017,1,1,4,,,,-0.76
+select,Blend: direct Ridge + summed average,Summed adopted average,year,2.251,-0.82,6.248,1,3,3,6.248,1.326,-0.82,
+check,Blend: direct Ridge + summed average,Summed adopted average,year,-5.44,-5.44,-5.44,1,1,1,,,,-5.44
+select,Average of 4 with direct Ridge,Summed adopted average,quarter,0.287,-1.333,1.837,2,3,12,-0.368,1.278,-0.049,
+check,Average of 4 with direct Ridge,Summed adopted average,quarter,0.56,-3.941,6.038,0,1,4,,,,0.56
+select,Average of 4 with direct Ridge,Summed adopted average,year,-0.029,-6.994,3.789,1,3,3,3.789,3.12,-6.994,
+check,Average of 4 with direct Ridge,Summed adopted average,year,-3.178,-3.178,-3.178,1,1,1,,,,-3.178
+select,Top-down (total of adopted average),Summed adopted average,quarter,8.092,4.163,12.861,0,3,12,15.953,3.164,5.159,
+check,Top-down (total of adopted average),Summed adopted average,quarter,13.744,9.064,21.203,0,1,4,,,,13.744
+select,Top-down (total of adopted average),Summed adopted average,year,7.374,2.048,17.747,0,3,3,17.747,2.327,2.048,
+check,Top-down (total of adopted average),Summed adopted average,year,14.552,14.552,14.552,0,1,1,,,,14.552
+select,Top-down (total of wide-pool Ridge),Summed adopted average,quarter,25.724,15.626,35.781,0,3,12,27.119,22.402,27.652,
+check,Top-down (total of wide-pool Ridge),Summed adopted average,quarter,10.453,5.784,15.122,0,1,4,,,,10.453
+select,Top-down (total of wide-pool Ridge),Summed adopted average,year,34.552,29.929,41.341,0,3,3,29.929,32.387,41.341,
+check,Top-down (total of wide-pool Ridge),Summed adopted average,year,9.695,9.695,9.695,0,1,1,,,,9.695
+select,Top-down (total of direct Ridge),Summed adopted average,quarter,12.158,5.23,18.791,0,3,12,17.345,8.447,10.684,
+check,Top-down (total of direct Ridge),Summed adopted average,quarter,2.989,-8.873,13.869,0,1,4,,,,2.989
+select,Top-down (total of direct Ridge),Summed adopted average,year,2.503,-1.663,7.269,1,3,3,7.269,1.904,-1.663,
+check,Top-down (total of direct Ridge),Summed adopted average,year,18.236,18.236,18.236,0,1,1,,,,18.236
+select,"Mix: half top-down, half adopted average",Summed adopted average,quarter,2.46,1.245,3.862,0,3,12,4.024,1.12,2.235,
+check,"Mix: half top-down, half adopted average",Summed adopted average,quarter,5.322,4.127,6.67,0,1,4,,,,5.322
+select,"Mix: half top-down, half adopted average",Summed adopted average,year,2.684,0.533,6.969,0,3,3,6.969,0.551,0.533,
+check,"Mix: half top-down, half adopted average",Summed adopted average,year,6.544,6.544,6.544,0,1,1,,,,6.544
+all four,Direct Ridge (wide pool),Summed Ridge (wide pool),quarter,-6.514,-11.4,-1.807,4,4,16,-5.551,-6.288,-12.526,-1.692
+all four,Direct Ridge (wide pool),Summed Ridge (wide pool),year,-12.653,-26.3,-1.908,3,4,4,1.61,-13.538,-33.258,-5.426

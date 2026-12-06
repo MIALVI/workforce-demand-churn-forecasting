@@ -1,0 +1,19 @@
+group,task,model,sMAPE,MAE
+first 10,1-step,Naive,36.324,270.669
+first 10,1-step,Ridge,29.917,197.51
+first 10,1-step,"Average of Ridge, GBM, ETS, SARIMA",29.184,201.7
+first 10,12-step,Naive,45.797,305.042
+first 10,12-step,Ridge,32.156,212.471
+first 10,12-step,"Average of Ridge, GBM, ETS, SARIMA",32.67,237.156
+extra 10,1-step,Naive,42.877,113.328
+extra 10,1-step,Ridge,39.155,96.729
+extra 10,1-step,"Average of Ridge, GBM, ETS, SARIMA",37.74,91.41
+extra 10,12-step,Naive,52.447,145.158
+extra 10,12-step,Ridge,44.18,112.541
+extra 10,12-step,"Average of Ridge, GBM, ETS, SARIMA",43.37,111.555
+all 20,1-step,Naive,39.6,191.999
+all 20,1-step,Ridge,34.536,147.119
+all 20,1-step,"Average of Ridge, GBM, ETS, SARIMA",33.462,146.555
+all 20,12-step,Naive,49.122,225.1
+all 20,12-step,Ridge,38.168,162.506
+all 20,12-step,"Average of Ridge, GBM, ETS, SARIMA",38.02,174.355

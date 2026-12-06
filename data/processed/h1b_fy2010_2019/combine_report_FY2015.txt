@@ -1,0 +1,234 @@
+====================================================================================================
+H-1B (DOL LCA) - DATA COMBINATION REPORT
+====================================================================================================
+Run started      : 2026-12-06T15:07:47.392245Z
+Java             : 11.0.33.1
+Input            : /sessions/rcw-01l5jjctkj7b4jo65xcypupn/mnt/H1bolddata/H-1B_Disclosure_Data_FY15_Q4 (1).xlsx
+Output folder    : /tmp/old_full/FY2015
+Options          : include-non-tech=false, date-basis=decision, year-basis=fiscal (Oct-Sep), all-visa-classes=false, trace=false, revenue-file=none
+
+----------------------------------------------------------------------------------------------------
+[+    0.1s] STEP 1 - Input files
+----------------------------------------------------------------------------------------------------
+  H-1B_Disclosure_Data_FY15_Q4 (1).xlsx                            150,875,842 bytes
+
+----------------------------------------------------------------------------------------------------
+[+    0.1s] STEP 2 - Read files (newest first; each quarterly file holds only its own quarter, duplicates removed by CASE_NUMBER)
+----------------------------------------------------------------------------------------------------
+
+  FILE H-1B_Disclosure_Data_FY15_Q4 (1).xlsx
+      columns in file: 40
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-CASE_SUBMITTED  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_NAME  workers<-TOTAL_WORKERS  employer<-EMPLOYER_NAME  naics<-NAIC_CODE  dependent<-H-1B_DEPENDENT  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+WARNING       optional field missing: new_emp (handled with defaults, see limitations)
+WARNING       optional field missing: cont_emp (handled with defaults, see limitations)
+WARNING       optional field missing: wage_from (handled with defaults, see limitations)
+      sheet rows read : 618,804  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 536,585
+      dropped - case_status not CERTIFIED (CERTIFIED-WITHDRAWN): 41,068
+      dropped - case_status not CERTIFIED (DENIED): 10,983
+      dropped - case_status not CERTIFIED (WITHDRAWN): 19,450
+      dropped - duplicate case_number (already read from a newer/other file): 133
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 9,067
+      dropped - visa_class H-1B1 CHILE (not H-1B): 598
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 920
+
+----------------------------------------------------------------------------------------------------
+[+   24.6s] STEP 3 - Records, filters and classification summary
+----------------------------------------------------------------------------------------------------
+  Rows with data (all files)              : 618,804
+  Empty formatting-only rows ignored      : 0
+  Certified H-1B records kept             : 536,585
+  Dropped records                         : 82,219
+      dropped - case_status not CERTIFIED (CERTIFIED-WITHDRAWN): 41,068
+      dropped - case_status not CERTIFIED (WITHDRAWN): 19,450
+      dropped - case_status not CERTIFIED (DENIED): 10,983
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 9,067
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 920
+      dropped - visa_class H-1B1 CHILE (not H-1B): 598
+      dropped - duplicate case_number (already read from a newer/other file): 133
+  CASE_STATUS values seen (after de-duplication):
+      CERTIFIED: 547,170
+      CERTIFIED-WITHDRAWN: 41,068
+      WITHDRAWN: 19,450
+      DENIED: 10,983
+  VISA_CLASS values seen among certified records:
+      H-1B: 536,585
+      E-3 AUSTRALIAN: 9,067
+      H-1B1 SINGAPORE: 920
+      H-1B1 CHILE: 598
+  Designation level - how decided (records):
+         211,757  DOL prevailing wage level I
+         147,049  title keyword
+         124,505  DOL prevailing wage level II
+          26,420  DOL prevailing wage level III
+          14,883  no title keyword and no wage level
+          11,971  DOL prevailing wage level IV
+  Stack - how decided (records):
+         189,214  title
+         119,554  soc (generic title, IT occupation code)
+          99,790  no title rule and SOC not IT
+          57,121  soc (no title rule)
+          46,847  generic title, SOC not IT
+          20,477  soc (more specific than generic software title)
+           2,137  title matched Software-Other but SOC not IT
+             724  title matched QA but SOC not IT
+             448  title matched Data-AI but SOC not IT
+             147  title matched IT-Ops but SOC not IT
+              53  title matched DevOps but SOC not IT
+              28  title matched Data-Eng but SOC not IT
+              17  title matched FE but SOC not IT
+              12  title matched Security but SOC not IT
+               6  title matched BE but SOC not IT
+               6  title matched Mobile but SOC not IT
+               4  title matched FullStack but SOC not IT
+  Stack rule hits (title rules, top 20):
+         154,642  Software-Other <- \b((software|application|applications|systems?|firmware|embedded) (engineer|developer|archit...
+         119,554  ?GATE <- \b(developer|engineer|programmer|architect|analyst|consultant|technical lead)\b
+          17,462  QA <- \b(qa|sdet|quality assurance (engineer|analyst|tester|automation)|test automation|software (test|quality...
+           8,845  Data-Eng <- \b(data engineer|etl|big data|data warehouse|dba|database (administrator|engineer|developer)|snowf...
+           8,016  IT-Ops <- \b(it (support|manager|specialist|technician|administrator|analyst|director)|help ?desk|systems? adm...
+           6,660  ERP-CRM <- \b(sap|salesforce|servicenow|workday|netsuite|dynamics 365|ms dynamics|oracle (ebs|fusion|erp|hcm|a...
+           4,550  BE <- \b(back[ -]?end|java (developer|engineer)|python (developer|engineer)|node(\.?js)? (developer|engineer)|...
+           4,151  Data-AI <- \b(data scien\w*|machine learning|ml engineer|ml|ai engineer|artificial intelligence|deep learning|...
+           2,669  FullStack <- \b(full[ -]?stack|web developer|web engineer)\b
+             735  DevOps <- \b(devops|devsecops|sre|site reliability|platform engineer|cloud (engineer|architect|developer|opera...
+             725  Mobile <- \b(ios|android|mobile (developer|engineer|app)|flutter|react native|swift (developer|engineer)|kotli...
+             717  Security <- \b(cyber ?security|information security|infosec|security (engineer|architect)|security analyst|pen...
+             519  FE <- \b(front[ -]?end|ui (developer|engineer)|ux engineer|react(js)?( developer| engineer)?|angular|vue(js)?|...
+  Stack distribution of certified worker positions (before tech filter):
+      Software-Other        434,325
+      IT-Analyst            320,633
+      Non-Tech              263,370
+      IT-Ops                 43,602
+      QA                     31,506
+      Data-Eng               17,464
+      FullStack              11,406
+      ERP-CRM                10,275
+      Data-AI                 6,567
+      BE                      4,840
+      Security                2,260
+      DevOps                  1,200
+      Mobile                    762
+      FE                        650
+  Non-tech records excluded from main output: 150,219 (263,370 positions)
+
+----------------------------------------------------------------------------------------------------
+[+   24.6s] STEP 4 - Aggregate and write outputs
+----------------------------------------------------------------------------------------------------
+  workforce_demand_h1b_dependent.csv    : 17,663 rows (employers DOL flags as H-1B dependent: typical outsourcing/consulting firms)
+  workforce_demand.csv                  : 60,925 rows (client x year x level x stack)
+  workforce_demand_it_consulting.csv    : 37,395 rows (NAICS 5415/5416 or H-1B dependent employers)
+  workforce_demand_monthly.csv          : 119,108 rows (client x month x level x stack) - for time-series models
+  client_year_summary.csv               : 23,034 rows (client x year)
+  revenue_lookup_template.csv           : top 150 IT/consulting employers x 1 years - fill revenue from annual reports, then re-run with --revenue=<file>
+  title_stack_audit.csv                 : top 5000 of 93,608 distinct title+SOC combinations with the stack each received - review this with the advisor
+  classification_sample.csv             : random sample of 3000 certified records with every decision
+
+----------------------------------------------------------------------------------------------------
+[+   26.0s] STEP 5 - Result summary (main output = included records)
+----------------------------------------------------------------------------------------------------
+  Worker positions in output : 885,490   distinct employers: 23,034   years: [2015]
+  Employers flagged IT/consulting by NAICS: 11851, H-1B dependent: 3025
+  New vs continued employment positions: new=0, continued=0
+
+  Resource Count by year
+      Year      Positions  LCA filings  New positions
+      2015        885,490      386,366              0
+
+  Resource Count by Stack x Year (rising / declining stacks)
+      Stack                  2015
+      Software-Other      434,325
+      IT-Analyst          320,633
+      IT-Ops               43,602
+      QA                   31,506
+      Data-Eng             17,464
+      FullStack            11,406
+      ERP-CRM              10,275
+      Data-AI               6,567
+      BE                    4,840
+      Security              2,260
+      DevOps                1,200
+      Mobile                  762
+      FE                      650
+
+  Resource Count by Designation Level x Year
+      Level              2015
+      Architect        22,056
+      Senior          246,422
+      Mid             211,899
+      Junior          303,521
+      Management       80,618
+      Unspecified      20,974
+
+  Top 15 employers by Resource Count (all years)
+         95,742  DELOITTE CONSULTING LLP [IT-NAICS]
+         81,518  COGNIZANT TECHNOLOGY SOLUTIONS U.S. CORPORATION [IT-NAICS] [H-1B-dependent]
+         43,127  TATA CONSULTANCY SERVICES LIMITED [IT-NAICS] [H-1B-dependent]
+         34,704  IGATE TECHNOLOGIES INC. [IT-NAICS] [H-1B-dependent]
+         32,471  WIPRO LIMITED [IT-NAICS] [H-1B-dependent]
+         32,440  INFOSYS LIMITED [IT-NAICS] [H-1B-dependent]
+         23,345  MINDTREE LIMITED [IT-NAICS] [H-1B-dependent]
+         23,056  SYNTEL CONSULTING INC. [IT-NAICS] [H-1B-dependent]
+         18,633  MPHASIS CORPORATION [IT-NAICS] [H-1B-dependent]
+         16,801  ACCENTURE LLP [IT-NAICS]
+         15,038  HCL AMERICA, INC. [IT-NAICS] [H-1B-dependent]
+         12,162  CAPGEMINI FINANCIAL SERVICES USA INC [IT-NAICS] [H-1B-dependent]
+         10,479  SYNTEL INC [IT-NAICS] [H-1B-dependent]
+          9,466  TECH MAHINDRA (AMERICAS),INC. [IT-NAICS] [H-1B-dependent]
+          9,402  IBM INDIA PRIVATE LIMITED [IT-NAICS]
+  Top 15 H-1B-dependent employers (DOL flag; typical outsourcing/consulting firms)
+         81,518  COGNIZANT TECHNOLOGY SOLUTIONS U.S. CORPORATION [IT-NAICS] [H-1B-dependent]
+         43,127  TATA CONSULTANCY SERVICES LIMITED [IT-NAICS] [H-1B-dependent]
+         34,704  IGATE TECHNOLOGIES INC. [IT-NAICS] [H-1B-dependent]
+         32,471  WIPRO LIMITED [IT-NAICS] [H-1B-dependent]
+         32,440  INFOSYS LIMITED [IT-NAICS] [H-1B-dependent]
+         23,345  MINDTREE LIMITED [IT-NAICS] [H-1B-dependent]
+         23,056  SYNTEL CONSULTING INC. [IT-NAICS] [H-1B-dependent]
+         18,633  MPHASIS CORPORATION [IT-NAICS] [H-1B-dependent]
+         15,038  HCL AMERICA, INC. [IT-NAICS] [H-1B-dependent]
+         12,162  CAPGEMINI FINANCIAL SERVICES USA INC [IT-NAICS] [H-1B-dependent]
+         10,479  SYNTEL INC [IT-NAICS] [H-1B-dependent]
+          9,466  TECH MAHINDRA (AMERICAS),INC. [IT-NAICS] [H-1B-dependent]
+          4,836  BIRLASOFT INC [IT-NAICS] [H-1B-dependent]
+          4,673  DAZ SYSTEMS, INC. [IT-NAICS] [H-1B-dependent]
+          4,451  ITELLIGENCE, INC. [IT-NAICS] [H-1B-dependent]
+  Top 15 employers with IT/consulting NAICS code (5415/5416; also includes software product companies)
+         95,742  DELOITTE CONSULTING LLP [IT-NAICS]
+         81,518  COGNIZANT TECHNOLOGY SOLUTIONS U.S. CORPORATION [IT-NAICS] [H-1B-dependent]
+         43,127  TATA CONSULTANCY SERVICES LIMITED [IT-NAICS] [H-1B-dependent]
+         34,704  IGATE TECHNOLOGIES INC. [IT-NAICS] [H-1B-dependent]
+         32,471  WIPRO LIMITED [IT-NAICS] [H-1B-dependent]
+         32,440  INFOSYS LIMITED [IT-NAICS] [H-1B-dependent]
+         23,345  MINDTREE LIMITED [IT-NAICS] [H-1B-dependent]
+         23,056  SYNTEL CONSULTING INC. [IT-NAICS] [H-1B-dependent]
+         18,633  MPHASIS CORPORATION [IT-NAICS] [H-1B-dependent]
+         16,801  ACCENTURE LLP [IT-NAICS]
+         15,038  HCL AMERICA, INC. [IT-NAICS] [H-1B-dependent]
+         12,162  CAPGEMINI FINANCIAL SERVICES USA INC [IT-NAICS] [H-1B-dependent]
+         10,479  SYNTEL INC [IT-NAICS] [H-1B-dependent]
+          9,466  TECH MAHINDRA (AMERICAS),INC. [IT-NAICS] [H-1B-dependent]
+          9,402  IBM INDIA PRIVATE LIMITED [IT-NAICS]
+
+----------------------------------------------------------------------------------------------------
+[+   26.1s] COVERAGE CHECK - months with certified H-1B records per fiscal year (Oct-Sep, by decision date)
+----------------------------------------------------------------------------------------------------
+  FY2015: 12 of 12 months  [2014-10, 2014-11, 2014-12, 2015-01, 2015-02, 2015-03, 2015-04, 2015-05, 2015-06, 2015-07, 2015-08, 2015-09]
+
+----------------------------------------------------------------------------------------------------
+[+   26.1s] DATA LIMITATIONS - read before presenting
+----------------------------------------------------------------------------------------------------
+  1. Yearly Revenue is not in DOL data -> 'NA' unless --revenue=<file> is supplied (see revenue_lookup_template.csv).
+  2. Resource Count = certified worker positions requested on LCAs. An LCA is an attestation to hire an H-1B worker; it is NOT proof
+     the person was hired/deployed, and it covers only visa-dependent hiring in the US, not a firm's whole workforce.
+  3. Client = the employer on the LCA. For consultancies/staffing firms this is the consultancy; end-client names are not in this data.
+  4. Client churn is NOT observable here. Declining/ceasing filings by an employer is only a weak proxy for lost demand.
+  5. Designation Level: title keywords first (architect, manager/director, senior/lead/principal/staff, junior/intern), then DOL prevailing-wage
+     level (I=Junior, II=Mid, III/IV=Senior). Wage level reflects the offered job's requirements, not the person's seniority.
+  6. Stack: LCAs have no job description. Stack comes from the job-title rules plus the SOC occupation code; generic titles such as
+     'Software Developer' cannot be split into FE/BE and land in Software-Other. Review title_stack_audit.csv.
+  7. Employer names are normalised (case, punctuation, legal suffixes such as INC/LLC/LTD, trailing US/USA) so spellings merge;
+     different legal entities of one group (e.g. separate US and India subsidiaries) can still appear as separate clients.
+  8. Put ALL quarterly files (Q1-Q4) of every fiscal year in the input folder: the DOL files seen so far hold only their own quarter, with
+     thousands of empty formatted rows after the data. Duplicates across files are removed by CASE_NUMBER (newer file wins). See COVERAGE CHECK.
+
+DONE. Report: /tmp/old_full/FY2015/combine_report.txt

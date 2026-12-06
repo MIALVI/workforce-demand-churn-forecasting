@@ -1,6 +1,6 @@
 # PROGRESS
 
-Hand-over note for whoever (person or Claude thread) continues this project. Last updated: 2026-11-29.
+Hand-over note for whoever (person or Claude thread) continues this project. Last updated: 2026-12-06.
 Project: **Workforce Demand and Client Churn Forecasting for Consultancies** (R&D semester project, advisor: Sir Waqas).
 Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 
@@ -12,7 +12,7 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 | Combined dataset FY2020 - FY2026 | Done. FY2020-FY2025 complete (12/12 months) after the two damaged files were replaced on 2026-11-29; FY2026 has Jul-Sep only |
 | EDA notebook (`notebooks/00_eda.ipynb`) | Done: 13 sections, runs top to bottom with no errors |
 | EDA findings (`results/EDA_FINDINGS.md`), feature profile (`results/raw_feature_profile.csv`) | Done |
-| README as project report | First full version written; results sections still "to be filled" |
+| README as project report | Section 4 (Key results) and section 5 (Challenges) filled in for Phases 1-9; final read-through pending |
 | Project plan | v3 (`PROJECT_PLAN.md`) |
 | Phase 1: panels and features (`config.yaml`, `src/panels.py`, `notebooks/01_build_panel.ipynb`, `tests/test_panels.py`) | Done 2026-11-29: `data/processed/panels/`, 8 tests pass |
 | Phase 2: baselines (`src/evaluate.py`, `notebooks/02_baselines.ipynb`, `results/phase2/`) | Done 2026-11-29: naive, seasonal naive, 3-month average on 3 walk-forward folds; best baseline sMAPE 36% |
@@ -21,7 +21,13 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 | Phase 6: joint targets (`src/targetb.py`, `split.py`, `churn.py`, `run_phase6.py`, `notebooks/05_joint_targets.ipynb`, `results/phase6/`) | Done 2026-11-29: Target B (27 labels), company-by-stack split, churn proxy, hire/hold/reskill rule table; 7 tests |
 | Phase 7: optional revenue (`src/revenue.py`, `data/external/revenue_annual.csv`, `notebooks/06_revenue.ipynb`, `results/phase7/`) | Done 2026-11-29: no gain from revenue (8 companies); not used in the final model |
 | Phase 8: dashboard (`dashboard/app.py`, `dashboard/data.py`, `tests/test_dashboard.py`, `results/phase8/`) | Done 2026-11-29: Streamlit, 5 pages, reads saved results only; 9 tests (every page and every company runs) |
-| **Phase 9** (final README, submission) | **Not started** |
+| Phase 9a: accuracy optimization (`src/optimize.py`, `src/run_optimize.py`, `notebooks/07_accuracy_optimization.ipynb`, `results/optimization/`, `results/baseline/`, `tests/test_optimize.py`) | Done 2026-12-06: wider training pool, extra features, Huber and ensemble variants compared with a paired bootstrap; adopted "Average of 4 (wide-pool Ridge)" (next month sMAPE 29.3 to 28.7, 12-month plan 33.7 to 31.8); confirmed on an extra FY2022 fold; 10 tests; dashboard shows it |
+| Phase 9b: longer history (`src/history.py`, `src/run_history.py`, `results/history/`, `data/processed/h1b_fy2010_2019/`, `tests/test_history.py`) | Done 2026-12-06: FY2010-FY2019 files combined (12/12 months each, no gap before FY2020), renames merged, same models trained from FY2016, FY2013, FY2010. No gain, older starts are worse (average, next month: 29.3 / 29.8 / 30.6 / 31.8); window stays FY2020-FY2025; 7 tests |
+| Phase 9c: 20 target companies (`src/more_targets.py`, `src/run_targets20.py`, `results/targets20/`, `tests/test_targets20.py`) | Done 2026-12-06: ten more IT services firms (chosen on FY2020-22 positions), pooled models trained on 20. Method beats naive on the new firms too; first-ten gain is small (Ridge plan 34.4 to 32.2, average plan 33.7 to 32.7) and does not beat the wide-pool model; 5 tests |
+| Phase 9d: planning-level view (dashboard page "Month, quarter or year?", `dashboard/data.py` `horizon_errors`, 3 new dashboard tests) | Done 2026-12-06: same 12-month plan read at month / quarter / year; adopted model 31.8 / 26.9 / 19.2 % (10 together 15.6 %); pick a company and models; limits stated on the page. Pushed to `main` (commit 015f507); local run on a Mac uses a virtual environment (see README step 8); `venv/`, `.agents/` and `.claude/` are git-ignored |
+| Phase 9f: planning ideas (`src/planning.py`, `src/run_planning.py`, `results/planning/`, `tests/test_planning.py`, notebook section 8, dashboard ranges + "tried" table) | Done 2026-12-06: direct quarter/year Ridge, top-down split, calendar / COVID / year-on-year features and 80% ranges tested with a fixed rule; none beats the adopted model (direct Ridge beats the same Ridge summed, not the adopted average); ranges contain 83% / 86% / 87% of actuals (month / quarter / year); 18 new tests (87 passed, 1 xfailed in total) |
+| Phase 9g: Target B with a longer training history (`src/targetb_history.py`, `src/run_targetb_history.py`, `results/targetb_history/`, `tests/test_targetb_history.py`) | Done 2026-12-07: stack series rebuilt from FY2010 (192 months) and Target B retrained with starts FY2020 / FY2016 / FY2013 / FY2010 on the same 27 labels; best accuracy stays 55.6% at every start (macro-F1 0.389 for FY2020 down to 0.362); not adopted; 9 new tests (96 passed, 1 xfailed in total) |
+| **Phase 9e** (final README read-through, submission checklist, contribution documents) | **Not started** |
 | GitHub repo | Not created or pushed yet (team lead creates it; repo name: `workforce-demand-churn-forecasting`) |
 | Contribution documents (one per member, named by roll number) | Not written |
 
@@ -60,15 +66,32 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 4. ~~Phases 3-4: learned models and walk-forward validation~~ Done (`python -m src.run_models`, results in `results/phase3/`). Plan numbering: Phase 5 = 2026 stress test, Phase 6 = joint targets (Target A by stack group, Target B rising/declining stacks), Phase 7 = optional revenue, Phase 8 = dashboard, Phase 9 = final README and submission.
 5. ~~Phases 5-7: stress test, joint targets, revenue~~ Done (`python -m src.run_stress`, `python -m src.run_phase6`; revenue test runs inside `notebooks/06_revenue.ipynb`).
 6. ~~Phase 8: dashboard~~ Done: `streamlit run dashboard/app.py`.
-   **Phase 9 next:** final README (fill results and process log), submission checklist, contribution documents.
+   **Phase 9a done:** accuracy optimization (`python -m src.run_optimize run|compare|confirm|adopt`).
+   **Phase 9b done:** longer history tested, no gain (`python -m src.run_history`).
+   **Phase 9c done:** 20 target companies tested (`python -m src.run_targets20`).
+   **Phase 9d done:** dashboard page "Month, quarter or year?".
+   **Phase 9f done:** planning ideas and forecast ranges (`python -m src.run_planning ...`).
+   **Phase 9g done:** Target B with the whole decade of history, no gain (`python -m src.run_targetb_history run|dense|compare`).
+   **Phase 9e next:** final README read-through, submission checklist, contribution documents.
 7. Later: final README and submission (Phase 9), contribution documents.
-8. Fill the README "Key results" and "Challenges" tables as results arrive.
+8. ~~Fill the README "Key results" and "Challenges" tables~~ Done for Phases 1-8.
+
+### FY2026 data: steps to add a fourth test year
+Needed: the FY2026 Q1, Q2 and Q3 LCA disclosure files (Oct 2025 to Jun 2026) from the DOL OFLC performance page (`https://www.dol.gov/agencies/eta/foreign-labor/performance`, section LCA programs). The repository already has Jul-Sep 2026 (Q4). OFLC released Q3 on 2026-08-14 and Q4 later.
+1. Download the three xlsx files and put them with the other quarterly files in the raw folder; run `java -Xmx8g combiner/H1BCombiner.java <raw_folder> <output_folder>`.
+2. Check `combine_report.txt`: FY2026 should show 12 of 12 months.
+3. Then, as a separate change: set `windows.complete_end` to `2026-09`, add a `fold4` (train FY2020-FY2025, test FY2026) to `config.yaml`, and make the 72-month constants in `src/models.py` and `src/optimize.py` follow the config (they are fixed at 72 today). Re-run Phases 3 to 9f and the tests. This also turns the FY2026 stress test into a normal fold.
+Not done yet: it changes every saved result, so it needs the team's decision first.
 
 ## 6. Open decisions (need an answer from the team or advisor)
 - Revenue: tested, no gain (Phase 7); keep it out? (Compunnel and TCS have no usable series.)
 - Add earlier years (FY2018-19)?
 - How to group small stacks (`Dev-other`)?
 - Threshold for Declining (plan says +/-10%); Phase 6 shows the best model changes with +-5% / +-15%.
+- Quarterly forecasting as its own target: Phase 9f tested a direct quarterly / yearly Ridge; it does not beat the summed adopted forecasts (quarter 30.9% against 26.9%). Keep the summed way as the headline?
+- Add earlier years (FY2018-19)? Answered: FY2010-FY2019 were added and tested (Phase 9b); older training data made the models worse, so we do not use it.
+- Target list: 10 companies (plan) or 20 (Phase 9c shows the method works for both; the extra ten are listed in `config.yaml`, `extra_targets`)? Which one is the headline?
+- Phase 9 gain is small and several variants were compared; keep the adopted model as the headline, or keep Phase 3 as the headline and show Phase 9 as an extra?
 - Dashboard tool: Streamlit chosen and built (Phase 8).
 - Proposal items not yet in the plan: survival analysis (discrete-time hazard), MASE/WAPE/AUC/C-index, deep models (LSTM/DeepAR/PatchTST/TFT), layoffs data, organisation client data/bench. Which of these to add?
 

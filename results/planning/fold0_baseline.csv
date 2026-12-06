@@ -1,0 +1,2161 @@
+Company,Month,fold,test_fy,task,horizon,model,y,yhat
+Infosys,2021-10,fold0,2022,1-step,1,Naive,5684.0,5351.0
+Infosys,2021-10,fold0,2022,1-step,1,Seasonal naive,5684.0,2010.0
+Infosys,2021-10,fold0,2022,1-step,1,3-month average,5684.0,6336.667
+Infosys,2021-10,fold0,2022,12-step,1,Naive,5684.0,5351.0
+Infosys,2021-10,fold0,2022,12-step,1,Seasonal naive,5684.0,2010.0
+Infosys,2021-10,fold0,2022,12-step,1,3-month average,5684.0,6336.667
+Infosys,2021-11,fold0,2022,1-step,1,Naive,4645.0,5684.0
+Infosys,2021-11,fold0,2022,1-step,1,Seasonal naive,4645.0,0.0
+Infosys,2021-11,fold0,2022,1-step,1,3-month average,4645.0,6455.667
+Infosys,2021-11,fold0,2022,12-step,2,Naive,4645.0,5351.0
+Infosys,2021-11,fold0,2022,12-step,2,Seasonal naive,4645.0,0.0
+Infosys,2021-11,fold0,2022,12-step,2,3-month average,4645.0,6336.667
+Infosys,2021-12,fold0,2022,1-step,1,Naive,7437.0,4645.0
+Infosys,2021-12,fold0,2022,1-step,1,Seasonal naive,7437.0,739.0
+Infosys,2021-12,fold0,2022,1-step,1,3-month average,7437.0,5226.667
+Infosys,2021-12,fold0,2022,12-step,3,Naive,7437.0,5351.0
+Infosys,2021-12,fold0,2022,12-step,3,Seasonal naive,7437.0,739.0
+Infosys,2021-12,fold0,2022,12-step,3,3-month average,7437.0,6336.667
+Infosys,2022-01,fold0,2022,1-step,1,Naive,6763.0,7437.0
+Infosys,2022-01,fold0,2022,1-step,1,Seasonal naive,6763.0,14305.0
+Infosys,2022-01,fold0,2022,1-step,1,3-month average,6763.0,5922.0
+Infosys,2022-01,fold0,2022,12-step,4,Naive,6763.0,5351.0
+Infosys,2022-01,fold0,2022,12-step,4,Seasonal naive,6763.0,14305.0
+Infosys,2022-01,fold0,2022,12-step,4,3-month average,6763.0,6336.667
+Infosys,2022-02,fold0,2022,1-step,1,Naive,6351.0,6763.0
+Infosys,2022-02,fold0,2022,1-step,1,Seasonal naive,6351.0,6388.0
+Infosys,2022-02,fold0,2022,1-step,1,3-month average,6351.0,6281.667
+Infosys,2022-02,fold0,2022,12-step,5,Naive,6351.0,5351.0
+Infosys,2022-02,fold0,2022,12-step,5,Seasonal naive,6351.0,6388.0
+Infosys,2022-02,fold0,2022,12-step,5,3-month average,6351.0,6336.667
+Infosys,2022-03,fold0,2022,1-step,1,Naive,7315.0,6351.0
+Infosys,2022-03,fold0,2022,1-step,1,Seasonal naive,7315.0,7691.0
+Infosys,2022-03,fold0,2022,1-step,1,3-month average,7315.0,6850.333
+Infosys,2022-03,fold0,2022,12-step,6,Naive,7315.0,5351.0
+Infosys,2022-03,fold0,2022,12-step,6,Seasonal naive,7315.0,7691.0
+Infosys,2022-03,fold0,2022,12-step,6,3-month average,7315.0,6336.667
+Infosys,2022-04,fold0,2022,1-step,1,Naive,39894.0,7315.0
+Infosys,2022-04,fold0,2022,1-step,1,Seasonal naive,39894.0,13427.0
+Infosys,2022-04,fold0,2022,1-step,1,3-month average,39894.0,6809.667
+Infosys,2022-04,fold0,2022,12-step,7,Naive,39894.0,5351.0
+Infosys,2022-04,fold0,2022,12-step,7,Seasonal naive,39894.0,13427.0
+Infosys,2022-04,fold0,2022,12-step,7,3-month average,39894.0,6336.667
+Infosys,2022-05,fold0,2022,1-step,1,Naive,9143.0,39894.0
+Infosys,2022-05,fold0,2022,1-step,1,Seasonal naive,9143.0,18702.0
+Infosys,2022-05,fold0,2022,1-step,1,3-month average,9143.0,17853.333
+Infosys,2022-05,fold0,2022,12-step,8,Naive,9143.0,5351.0
+Infosys,2022-05,fold0,2022,12-step,8,Seasonal naive,9143.0,18702.0
+Infosys,2022-05,fold0,2022,12-step,8,3-month average,9143.0,6336.667
+Infosys,2022-06,fold0,2022,1-step,1,Naive,3044.0,9143.0
+Infosys,2022-06,fold0,2022,1-step,1,Seasonal naive,3044.0,5339.0
+Infosys,2022-06,fold0,2022,1-step,1,3-month average,3044.0,18784.0
+Infosys,2022-06,fold0,2022,12-step,9,Naive,3044.0,5351.0
+Infosys,2022-06,fold0,2022,12-step,9,Seasonal naive,3044.0,5339.0
+Infosys,2022-06,fold0,2022,12-step,9,3-month average,3044.0,6336.667
+Infosys,2022-07,fold0,2022,1-step,1,Naive,513.0,3044.0
+Infosys,2022-07,fold0,2022,1-step,1,Seasonal naive,513.0,5327.0
+Infosys,2022-07,fold0,2022,1-step,1,3-month average,513.0,17360.333
+Infosys,2022-07,fold0,2022,12-step,10,Naive,513.0,5351.0
+Infosys,2022-07,fold0,2022,12-step,10,Seasonal naive,513.0,5327.0
+Infosys,2022-07,fold0,2022,12-step,10,3-month average,513.0,6336.667
+Infosys,2022-08,fold0,2022,1-step,1,Naive,4605.0,513.0
+Infosys,2022-08,fold0,2022,1-step,1,Seasonal naive,4605.0,8332.0
+Infosys,2022-08,fold0,2022,1-step,1,3-month average,4605.0,4233.333
+Infosys,2022-08,fold0,2022,12-step,11,Naive,4605.0,5351.0
+Infosys,2022-08,fold0,2022,12-step,11,Seasonal naive,4605.0,8332.0
+Infosys,2022-08,fold0,2022,12-step,11,3-month average,4605.0,6336.667
+Infosys,2022-09,fold0,2022,1-step,1,Naive,2792.0,4605.0
+Infosys,2022-09,fold0,2022,1-step,1,Seasonal naive,2792.0,5351.0
+Infosys,2022-09,fold0,2022,1-step,1,3-month average,2792.0,2720.667
+Infosys,2022-09,fold0,2022,12-step,12,Naive,2792.0,5351.0
+Infosys,2022-09,fold0,2022,12-step,12,Seasonal naive,2792.0,5351.0
+Infosys,2022-09,fold0,2022,12-step,12,3-month average,2792.0,6336.667
+Cognizant,2021-10,fold0,2022,1-step,1,Naive,999.0,947.0
+Cognizant,2021-10,fold0,2022,1-step,1,Seasonal naive,999.0,712.0
+Cognizant,2021-10,fold0,2022,1-step,1,3-month average,999.0,1051.667
+Cognizant,2021-10,fold0,2022,12-step,1,Naive,999.0,947.0
+Cognizant,2021-10,fold0,2022,12-step,1,Seasonal naive,999.0,712.0
+Cognizant,2021-10,fold0,2022,12-step,1,3-month average,999.0,1051.667
+Cognizant,2021-11,fold0,2022,1-step,1,Naive,734.0,999.0
+Cognizant,2021-11,fold0,2022,1-step,1,Seasonal naive,734.0,231.0
+Cognizant,2021-11,fold0,2022,1-step,1,3-month average,734.0,993.667
+Cognizant,2021-11,fold0,2022,12-step,2,Naive,734.0,947.0
+Cognizant,2021-11,fold0,2022,12-step,2,Seasonal naive,734.0,231.0
+Cognizant,2021-11,fold0,2022,12-step,2,3-month average,734.0,1051.667
+Cognizant,2021-12,fold0,2022,1-step,1,Naive,709.0,734.0
+Cognizant,2021-12,fold0,2022,1-step,1,Seasonal naive,709.0,1203.0
+Cognizant,2021-12,fold0,2022,1-step,1,3-month average,709.0,893.333
+Cognizant,2021-12,fold0,2022,12-step,3,Naive,709.0,947.0
+Cognizant,2021-12,fold0,2022,12-step,3,Seasonal naive,709.0,1203.0
+Cognizant,2021-12,fold0,2022,12-step,3,3-month average,709.0,1051.667
+Cognizant,2022-01,fold0,2022,1-step,1,Naive,934.0,709.0
+Cognizant,2022-01,fold0,2022,1-step,1,Seasonal naive,934.0,542.0
+Cognizant,2022-01,fold0,2022,1-step,1,3-month average,934.0,814.0
+Cognizant,2022-01,fold0,2022,12-step,4,Naive,934.0,947.0
+Cognizant,2022-01,fold0,2022,12-step,4,Seasonal naive,934.0,542.0
+Cognizant,2022-01,fold0,2022,12-step,4,3-month average,934.0,1051.667
+Cognizant,2022-02,fold0,2022,1-step,1,Naive,768.0,934.0
+Cognizant,2022-02,fold0,2022,1-step,1,Seasonal naive,768.0,635.0
+Cognizant,2022-02,fold0,2022,1-step,1,3-month average,768.0,792.333
+Cognizant,2022-02,fold0,2022,12-step,5,Naive,768.0,947.0
+Cognizant,2022-02,fold0,2022,12-step,5,Seasonal naive,768.0,635.0
+Cognizant,2022-02,fold0,2022,12-step,5,3-month average,768.0,1051.667
+Cognizant,2022-03,fold0,2022,1-step,1,Naive,894.0,768.0
+Cognizant,2022-03,fold0,2022,1-step,1,Seasonal naive,894.0,768.0
+Cognizant,2022-03,fold0,2022,1-step,1,3-month average,894.0,803.667
+Cognizant,2022-03,fold0,2022,12-step,6,Naive,894.0,947.0
+Cognizant,2022-03,fold0,2022,12-step,6,Seasonal naive,894.0,768.0
+Cognizant,2022-03,fold0,2022,12-step,6,3-month average,894.0,1051.667
+Cognizant,2022-04,fold0,2022,1-step,1,Naive,897.0,894.0
+Cognizant,2022-04,fold0,2022,1-step,1,Seasonal naive,897.0,967.0
+Cognizant,2022-04,fold0,2022,1-step,1,3-month average,897.0,865.333
+Cognizant,2022-04,fold0,2022,12-step,7,Naive,897.0,947.0
+Cognizant,2022-04,fold0,2022,12-step,7,Seasonal naive,897.0,967.0
+Cognizant,2022-04,fold0,2022,12-step,7,3-month average,897.0,1051.667
+Cognizant,2022-05,fold0,2022,1-step,1,Naive,2427.0,897.0
+Cognizant,2022-05,fold0,2022,1-step,1,Seasonal naive,2427.0,1807.0
+Cognizant,2022-05,fold0,2022,1-step,1,3-month average,2427.0,853.0
+Cognizant,2022-05,fold0,2022,12-step,8,Naive,2427.0,947.0
+Cognizant,2022-05,fold0,2022,12-step,8,Seasonal naive,2427.0,1807.0
+Cognizant,2022-05,fold0,2022,12-step,8,3-month average,2427.0,1051.667
+Cognizant,2022-06,fold0,2022,1-step,1,Naive,1738.0,2427.0
+Cognizant,2022-06,fold0,2022,1-step,1,Seasonal naive,1738.0,2071.0
+Cognizant,2022-06,fold0,2022,1-step,1,3-month average,1738.0,1406.0
+Cognizant,2022-06,fold0,2022,12-step,9,Naive,1738.0,947.0
+Cognizant,2022-06,fold0,2022,12-step,9,Seasonal naive,1738.0,2071.0
+Cognizant,2022-06,fold0,2022,12-step,9,3-month average,1738.0,1051.667
+Cognizant,2022-07,fold0,2022,1-step,1,Naive,817.0,1738.0
+Cognizant,2022-07,fold0,2022,1-step,1,Seasonal naive,817.0,1173.0
+Cognizant,2022-07,fold0,2022,1-step,1,3-month average,817.0,1687.333
+Cognizant,2022-07,fold0,2022,12-step,10,Naive,817.0,947.0
+Cognizant,2022-07,fold0,2022,12-step,10,Seasonal naive,817.0,1173.0
+Cognizant,2022-07,fold0,2022,12-step,10,3-month average,817.0,1051.667
+Cognizant,2022-08,fold0,2022,1-step,1,Naive,1059.0,817.0
+Cognizant,2022-08,fold0,2022,1-step,1,Seasonal naive,1059.0,1035.0
+Cognizant,2022-08,fold0,2022,1-step,1,3-month average,1059.0,1660.667
+Cognizant,2022-08,fold0,2022,12-step,11,Naive,1059.0,947.0
+Cognizant,2022-08,fold0,2022,12-step,11,Seasonal naive,1059.0,1035.0
+Cognizant,2022-08,fold0,2022,12-step,11,3-month average,1059.0,1051.667
+Cognizant,2022-09,fold0,2022,1-step,1,Naive,1030.0,1059.0
+Cognizant,2022-09,fold0,2022,1-step,1,Seasonal naive,1030.0,947.0
+Cognizant,2022-09,fold0,2022,1-step,1,3-month average,1030.0,1204.667
+Cognizant,2022-09,fold0,2022,12-step,12,Naive,1030.0,947.0
+Cognizant,2022-09,fold0,2022,12-step,12,Seasonal naive,1030.0,947.0
+Cognizant,2022-09,fold0,2022,12-step,12,3-month average,1030.0,1051.667
+Tata Consultancy Services,2021-10,fold0,2022,1-step,1,Naive,761.0,1281.0
+Tata Consultancy Services,2021-10,fold0,2022,1-step,1,Seasonal naive,761.0,316.0
+Tata Consultancy Services,2021-10,fold0,2022,1-step,1,3-month average,761.0,900.667
+Tata Consultancy Services,2021-10,fold0,2022,12-step,1,Naive,761.0,1281.0
+Tata Consultancy Services,2021-10,fold0,2022,12-step,1,Seasonal naive,761.0,316.0
+Tata Consultancy Services,2021-10,fold0,2022,12-step,1,3-month average,761.0,900.667
+Tata Consultancy Services,2021-11,fold0,2022,1-step,1,Naive,698.0,761.0
+Tata Consultancy Services,2021-11,fold0,2022,1-step,1,Seasonal naive,698.0,19.0
+Tata Consultancy Services,2021-11,fold0,2022,1-step,1,3-month average,698.0,979.333
+Tata Consultancy Services,2021-11,fold0,2022,12-step,2,Naive,698.0,1281.0
+Tata Consultancy Services,2021-11,fold0,2022,12-step,2,Seasonal naive,698.0,19.0
+Tata Consultancy Services,2021-11,fold0,2022,12-step,2,3-month average,698.0,900.667
+Tata Consultancy Services,2021-12,fold0,2022,1-step,1,Naive,663.0,698.0
+Tata Consultancy Services,2021-12,fold0,2022,1-step,1,Seasonal naive,663.0,102.0
+Tata Consultancy Services,2021-12,fold0,2022,1-step,1,3-month average,663.0,913.333
+Tata Consultancy Services,2021-12,fold0,2022,12-step,3,Naive,663.0,1281.0
+Tata Consultancy Services,2021-12,fold0,2022,12-step,3,Seasonal naive,663.0,102.0
+Tata Consultancy Services,2021-12,fold0,2022,12-step,3,3-month average,663.0,900.667
+Tata Consultancy Services,2022-01,fold0,2022,1-step,1,Naive,877.0,663.0
+Tata Consultancy Services,2022-01,fold0,2022,1-step,1,Seasonal naive,877.0,272.0
+Tata Consultancy Services,2022-01,fold0,2022,1-step,1,3-month average,877.0,707.333
+Tata Consultancy Services,2022-01,fold0,2022,12-step,4,Naive,877.0,1281.0
+Tata Consultancy Services,2022-01,fold0,2022,12-step,4,Seasonal naive,877.0,272.0
+Tata Consultancy Services,2022-01,fold0,2022,12-step,4,3-month average,877.0,900.667
+Tata Consultancy Services,2022-02,fold0,2022,1-step,1,Naive,1050.0,877.0
+Tata Consultancy Services,2022-02,fold0,2022,1-step,1,Seasonal naive,1050.0,415.0
+Tata Consultancy Services,2022-02,fold0,2022,1-step,1,3-month average,1050.0,746.0
+Tata Consultancy Services,2022-02,fold0,2022,12-step,5,Naive,1050.0,1281.0
+Tata Consultancy Services,2022-02,fold0,2022,12-step,5,Seasonal naive,1050.0,415.0
+Tata Consultancy Services,2022-02,fold0,2022,12-step,5,3-month average,1050.0,900.667
+Tata Consultancy Services,2022-03,fold0,2022,1-step,1,Naive,873.0,1050.0
+Tata Consultancy Services,2022-03,fold0,2022,1-step,1,Seasonal naive,873.0,2809.0
+Tata Consultancy Services,2022-03,fold0,2022,1-step,1,3-month average,873.0,863.333
+Tata Consultancy Services,2022-03,fold0,2022,12-step,6,Naive,873.0,1281.0
+Tata Consultancy Services,2022-03,fold0,2022,12-step,6,Seasonal naive,873.0,2809.0
+Tata Consultancy Services,2022-03,fold0,2022,12-step,6,3-month average,873.0,900.667
+Tata Consultancy Services,2022-04,fold0,2022,1-step,1,Naive,1597.0,873.0
+Tata Consultancy Services,2022-04,fold0,2022,1-step,1,Seasonal naive,1597.0,2526.0
+Tata Consultancy Services,2022-04,fold0,2022,1-step,1,3-month average,1597.0,933.333
+Tata Consultancy Services,2022-04,fold0,2022,12-step,7,Naive,1597.0,1281.0
+Tata Consultancy Services,2022-04,fold0,2022,12-step,7,Seasonal naive,1597.0,2526.0
+Tata Consultancy Services,2022-04,fold0,2022,12-step,7,3-month average,1597.0,900.667
+Tata Consultancy Services,2022-05,fold0,2022,1-step,1,Naive,1417.0,1597.0
+Tata Consultancy Services,2022-05,fold0,2022,1-step,1,Seasonal naive,1417.0,1472.0
+Tata Consultancy Services,2022-05,fold0,2022,1-step,1,3-month average,1417.0,1173.333
+Tata Consultancy Services,2022-05,fold0,2022,12-step,8,Naive,1417.0,1281.0
+Tata Consultancy Services,2022-05,fold0,2022,12-step,8,Seasonal naive,1417.0,1472.0
+Tata Consultancy Services,2022-05,fold0,2022,12-step,8,3-month average,1417.0,900.667
+Tata Consultancy Services,2022-06,fold0,2022,1-step,1,Naive,1787.0,1417.0
+Tata Consultancy Services,2022-06,fold0,2022,1-step,1,Seasonal naive,1787.0,1986.0
+Tata Consultancy Services,2022-06,fold0,2022,1-step,1,3-month average,1787.0,1295.667
+Tata Consultancy Services,2022-06,fold0,2022,12-step,9,Naive,1787.0,1281.0
+Tata Consultancy Services,2022-06,fold0,2022,12-step,9,Seasonal naive,1787.0,1986.0
+Tata Consultancy Services,2022-06,fold0,2022,12-step,9,3-month average,1787.0,900.667
+Tata Consultancy Services,2022-07,fold0,2022,1-step,1,Naive,747.0,1787.0
+Tata Consultancy Services,2022-07,fold0,2022,1-step,1,Seasonal naive,747.0,525.0
+Tata Consultancy Services,2022-07,fold0,2022,1-step,1,3-month average,747.0,1600.333
+Tata Consultancy Services,2022-07,fold0,2022,12-step,10,Naive,747.0,1281.0
+Tata Consultancy Services,2022-07,fold0,2022,12-step,10,Seasonal naive,747.0,525.0
+Tata Consultancy Services,2022-07,fold0,2022,12-step,10,3-month average,747.0,900.667
+Tata Consultancy Services,2022-08,fold0,2022,1-step,1,Naive,660.0,747.0
+Tata Consultancy Services,2022-08,fold0,2022,1-step,1,Seasonal naive,660.0,896.0
+Tata Consultancy Services,2022-08,fold0,2022,1-step,1,3-month average,660.0,1317.0
+Tata Consultancy Services,2022-08,fold0,2022,12-step,11,Naive,660.0,1281.0
+Tata Consultancy Services,2022-08,fold0,2022,12-step,11,Seasonal naive,660.0,896.0
+Tata Consultancy Services,2022-08,fold0,2022,12-step,11,3-month average,660.0,900.667
+Tata Consultancy Services,2022-09,fold0,2022,1-step,1,Naive,617.0,660.0
+Tata Consultancy Services,2022-09,fold0,2022,1-step,1,Seasonal naive,617.0,1281.0
+Tata Consultancy Services,2022-09,fold0,2022,1-step,1,3-month average,617.0,1064.667
+Tata Consultancy Services,2022-09,fold0,2022,12-step,12,Naive,617.0,1281.0
+Tata Consultancy Services,2022-09,fold0,2022,12-step,12,Seasonal naive,617.0,1281.0
+Tata Consultancy Services,2022-09,fold0,2022,12-step,12,3-month average,617.0,900.667
+Wipro,2021-10,fold0,2022,1-step,1,Naive,395.0,528.0
+Wipro,2021-10,fold0,2022,1-step,1,Seasonal naive,395.0,254.0
+Wipro,2021-10,fold0,2022,1-step,1,3-month average,395.0,761.667
+Wipro,2021-10,fold0,2022,12-step,1,Naive,395.0,528.0
+Wipro,2021-10,fold0,2022,12-step,1,Seasonal naive,395.0,254.0
+Wipro,2021-10,fold0,2022,12-step,1,3-month average,395.0,761.667
+Wipro,2021-11,fold0,2022,1-step,1,Naive,355.0,395.0
+Wipro,2021-11,fold0,2022,1-step,1,Seasonal naive,355.0,0.0
+Wipro,2021-11,fold0,2022,1-step,1,3-month average,355.0,758.667
+Wipro,2021-11,fold0,2022,12-step,2,Naive,355.0,528.0
+Wipro,2021-11,fold0,2022,12-step,2,Seasonal naive,355.0,0.0
+Wipro,2021-11,fold0,2022,12-step,2,3-month average,355.0,761.667
+Wipro,2021-12,fold0,2022,1-step,1,Naive,817.0,355.0
+Wipro,2021-12,fold0,2022,1-step,1,Seasonal naive,817.0,446.0
+Wipro,2021-12,fold0,2022,1-step,1,3-month average,817.0,426.0
+Wipro,2021-12,fold0,2022,12-step,3,Naive,817.0,528.0
+Wipro,2021-12,fold0,2022,12-step,3,Seasonal naive,817.0,446.0
+Wipro,2021-12,fold0,2022,12-step,3,3-month average,817.0,761.667
+Wipro,2022-01,fold0,2022,1-step,1,Naive,92.0,817.0
+Wipro,2022-01,fold0,2022,1-step,1,Seasonal naive,92.0,245.0
+Wipro,2022-01,fold0,2022,1-step,1,3-month average,92.0,522.333
+Wipro,2022-01,fold0,2022,12-step,4,Naive,92.0,528.0
+Wipro,2022-01,fold0,2022,12-step,4,Seasonal naive,92.0,245.0
+Wipro,2022-01,fold0,2022,12-step,4,3-month average,92.0,761.667
+Wipro,2022-02,fold0,2022,1-step,1,Naive,144.0,92.0
+Wipro,2022-02,fold0,2022,1-step,1,Seasonal naive,144.0,3777.0
+Wipro,2022-02,fold0,2022,1-step,1,3-month average,144.0,421.333
+Wipro,2022-02,fold0,2022,12-step,5,Naive,144.0,528.0
+Wipro,2022-02,fold0,2022,12-step,5,Seasonal naive,144.0,3777.0
+Wipro,2022-02,fold0,2022,12-step,5,3-month average,144.0,761.667
+Wipro,2022-03,fold0,2022,1-step,1,Naive,600.0,144.0
+Wipro,2022-03,fold0,2022,1-step,1,Seasonal naive,600.0,712.0
+Wipro,2022-03,fold0,2022,1-step,1,3-month average,600.0,351.0
+Wipro,2022-03,fold0,2022,12-step,6,Naive,600.0,528.0
+Wipro,2022-03,fold0,2022,12-step,6,Seasonal naive,600.0,712.0
+Wipro,2022-03,fold0,2022,12-step,6,3-month average,600.0,761.667
+Wipro,2022-04,fold0,2022,1-step,1,Naive,3767.0,600.0
+Wipro,2022-04,fold0,2022,1-step,1,Seasonal naive,3767.0,2342.0
+Wipro,2022-04,fold0,2022,1-step,1,3-month average,3767.0,278.667
+Wipro,2022-04,fold0,2022,12-step,7,Naive,3767.0,528.0
+Wipro,2022-04,fold0,2022,12-step,7,Seasonal naive,3767.0,2342.0
+Wipro,2022-04,fold0,2022,12-step,7,3-month average,3767.0,761.667
+Wipro,2022-05,fold0,2022,1-step,1,Naive,1073.0,3767.0
+Wipro,2022-05,fold0,2022,1-step,1,Seasonal naive,1073.0,2077.0
+Wipro,2022-05,fold0,2022,1-step,1,3-month average,1073.0,1503.667
+Wipro,2022-05,fold0,2022,12-step,8,Naive,1073.0,528.0
+Wipro,2022-05,fold0,2022,12-step,8,Seasonal naive,1073.0,2077.0
+Wipro,2022-05,fold0,2022,12-step,8,3-month average,1073.0,761.667
+Wipro,2022-06,fold0,2022,1-step,1,Naive,421.0,1073.0
+Wipro,2022-06,fold0,2022,1-step,1,Seasonal naive,421.0,420.0
+Wipro,2022-06,fold0,2022,1-step,1,3-month average,421.0,1813.333
+Wipro,2022-06,fold0,2022,12-step,9,Naive,421.0,528.0
+Wipro,2022-06,fold0,2022,12-step,9,Seasonal naive,421.0,420.0
+Wipro,2022-06,fold0,2022,12-step,9,3-month average,421.0,761.667
+Wipro,2022-07,fold0,2022,1-step,1,Naive,352.0,421.0
+Wipro,2022-07,fold0,2022,1-step,1,Seasonal naive,352.0,404.0
+Wipro,2022-07,fold0,2022,1-step,1,3-month average,352.0,1753.667
+Wipro,2022-07,fold0,2022,12-step,10,Naive,352.0,528.0
+Wipro,2022-07,fold0,2022,12-step,10,Seasonal naive,352.0,404.0
+Wipro,2022-07,fold0,2022,12-step,10,3-month average,352.0,761.667
+Wipro,2022-08,fold0,2022,1-step,1,Naive,179.0,352.0
+Wipro,2022-08,fold0,2022,1-step,1,Seasonal naive,179.0,1353.0
+Wipro,2022-08,fold0,2022,1-step,1,3-month average,179.0,615.333
+Wipro,2022-08,fold0,2022,12-step,11,Naive,179.0,528.0
+Wipro,2022-08,fold0,2022,12-step,11,Seasonal naive,179.0,1353.0
+Wipro,2022-08,fold0,2022,12-step,11,3-month average,179.0,761.667
+Wipro,2022-09,fold0,2022,1-step,1,Naive,525.0,179.0
+Wipro,2022-09,fold0,2022,1-step,1,Seasonal naive,525.0,528.0
+Wipro,2022-09,fold0,2022,1-step,1,3-month average,525.0,317.333
+Wipro,2022-09,fold0,2022,12-step,12,Naive,525.0,528.0
+Wipro,2022-09,fold0,2022,12-step,12,Seasonal naive,525.0,528.0
+Wipro,2022-09,fold0,2022,12-step,12,3-month average,525.0,761.667
+Mastech Digital,2021-10,fold0,2022,1-step,1,Naive,450.0,486.0
+Mastech Digital,2021-10,fold0,2022,1-step,1,Seasonal naive,450.0,790.0
+Mastech Digital,2021-10,fold0,2022,1-step,1,3-month average,450.0,570.0
+Mastech Digital,2021-10,fold0,2022,12-step,1,Naive,450.0,486.0
+Mastech Digital,2021-10,fold0,2022,12-step,1,Seasonal naive,450.0,790.0
+Mastech Digital,2021-10,fold0,2022,12-step,1,3-month average,450.0,570.0
+Mastech Digital,2021-11,fold0,2022,1-step,1,Naive,336.0,450.0
+Mastech Digital,2021-11,fold0,2022,1-step,1,Seasonal naive,336.0,150.0
+Mastech Digital,2021-11,fold0,2022,1-step,1,3-month average,336.0,512.0
+Mastech Digital,2021-11,fold0,2022,12-step,2,Naive,336.0,486.0
+Mastech Digital,2021-11,fold0,2022,12-step,2,Seasonal naive,336.0,150.0
+Mastech Digital,2021-11,fold0,2022,12-step,2,3-month average,336.0,570.0
+Mastech Digital,2021-12,fold0,2022,1-step,1,Naive,360.0,336.0
+Mastech Digital,2021-12,fold0,2022,1-step,1,Seasonal naive,360.0,486.0
+Mastech Digital,2021-12,fold0,2022,1-step,1,3-month average,360.0,424.0
+Mastech Digital,2021-12,fold0,2022,12-step,3,Naive,360.0,486.0
+Mastech Digital,2021-12,fold0,2022,12-step,3,Seasonal naive,360.0,486.0
+Mastech Digital,2021-12,fold0,2022,12-step,3,3-month average,360.0,570.0
+Mastech Digital,2022-01,fold0,2022,1-step,1,Naive,630.0,360.0
+Mastech Digital,2022-01,fold0,2022,1-step,1,Seasonal naive,630.0,462.0
+Mastech Digital,2022-01,fold0,2022,1-step,1,3-month average,630.0,382.0
+Mastech Digital,2022-01,fold0,2022,12-step,4,Naive,630.0,486.0
+Mastech Digital,2022-01,fold0,2022,12-step,4,Seasonal naive,630.0,462.0
+Mastech Digital,2022-01,fold0,2022,12-step,4,3-month average,630.0,570.0
+Mastech Digital,2022-02,fold0,2022,1-step,1,Naive,648.0,630.0
+Mastech Digital,2022-02,fold0,2022,1-step,1,Seasonal naive,648.0,534.0
+Mastech Digital,2022-02,fold0,2022,1-step,1,3-month average,648.0,442.0
+Mastech Digital,2022-02,fold0,2022,12-step,5,Naive,648.0,486.0
+Mastech Digital,2022-02,fold0,2022,12-step,5,Seasonal naive,648.0,534.0
+Mastech Digital,2022-02,fold0,2022,12-step,5,3-month average,648.0,570.0
+Mastech Digital,2022-03,fold0,2022,1-step,1,Naive,702.0,648.0
+Mastech Digital,2022-03,fold0,2022,1-step,1,Seasonal naive,702.0,564.0
+Mastech Digital,2022-03,fold0,2022,1-step,1,3-month average,702.0,546.0
+Mastech Digital,2022-03,fold0,2022,12-step,6,Naive,702.0,486.0
+Mastech Digital,2022-03,fold0,2022,12-step,6,Seasonal naive,702.0,564.0
+Mastech Digital,2022-03,fold0,2022,12-step,6,3-month average,702.0,570.0
+Mastech Digital,2022-04,fold0,2022,1-step,1,Naive,690.0,702.0
+Mastech Digital,2022-04,fold0,2022,1-step,1,Seasonal naive,690.0,462.0
+Mastech Digital,2022-04,fold0,2022,1-step,1,3-month average,690.0,660.0
+Mastech Digital,2022-04,fold0,2022,12-step,7,Naive,690.0,486.0
+Mastech Digital,2022-04,fold0,2022,12-step,7,Seasonal naive,690.0,462.0
+Mastech Digital,2022-04,fold0,2022,12-step,7,3-month average,690.0,570.0
+Mastech Digital,2022-05,fold0,2022,1-step,1,Naive,510.0,690.0
+Mastech Digital,2022-05,fold0,2022,1-step,1,Seasonal naive,510.0,468.0
+Mastech Digital,2022-05,fold0,2022,1-step,1,3-month average,510.0,680.0
+Mastech Digital,2022-05,fold0,2022,12-step,8,Naive,510.0,486.0
+Mastech Digital,2022-05,fold0,2022,12-step,8,Seasonal naive,510.0,468.0
+Mastech Digital,2022-05,fold0,2022,12-step,8,3-month average,510.0,570.0
+Mastech Digital,2022-06,fold0,2022,1-step,1,Naive,342.0,510.0
+Mastech Digital,2022-06,fold0,2022,1-step,1,Seasonal naive,342.0,630.0
+Mastech Digital,2022-06,fold0,2022,1-step,1,3-month average,342.0,634.0
+Mastech Digital,2022-06,fold0,2022,12-step,9,Naive,342.0,486.0
+Mastech Digital,2022-06,fold0,2022,12-step,9,Seasonal naive,342.0,630.0
+Mastech Digital,2022-06,fold0,2022,12-step,9,3-month average,342.0,570.0
+Mastech Digital,2022-07,fold0,2022,1-step,1,Naive,420.0,342.0
+Mastech Digital,2022-07,fold0,2022,1-step,1,Seasonal naive,420.0,624.0
+Mastech Digital,2022-07,fold0,2022,1-step,1,3-month average,420.0,514.0
+Mastech Digital,2022-07,fold0,2022,12-step,10,Naive,420.0,486.0
+Mastech Digital,2022-07,fold0,2022,12-step,10,Seasonal naive,420.0,624.0
+Mastech Digital,2022-07,fold0,2022,12-step,10,3-month average,420.0,570.0
+Mastech Digital,2022-08,fold0,2022,1-step,1,Naive,396.0,420.0
+Mastech Digital,2022-08,fold0,2022,1-step,1,Seasonal naive,396.0,600.0
+Mastech Digital,2022-08,fold0,2022,1-step,1,3-month average,396.0,424.0
+Mastech Digital,2022-08,fold0,2022,12-step,11,Naive,396.0,486.0
+Mastech Digital,2022-08,fold0,2022,12-step,11,Seasonal naive,396.0,600.0
+Mastech Digital,2022-08,fold0,2022,12-step,11,3-month average,396.0,570.0
+Mastech Digital,2022-09,fold0,2022,1-step,1,Naive,366.0,396.0
+Mastech Digital,2022-09,fold0,2022,1-step,1,Seasonal naive,366.0,486.0
+Mastech Digital,2022-09,fold0,2022,1-step,1,3-month average,366.0,386.0
+Mastech Digital,2022-09,fold0,2022,12-step,12,Naive,366.0,486.0
+Mastech Digital,2022-09,fold0,2022,12-step,12,Seasonal naive,366.0,486.0
+Mastech Digital,2022-09,fold0,2022,12-step,12,3-month average,366.0,570.0
+HCL America,2021-10,fold0,2022,1-step,1,Naive,191.0,382.0
+HCL America,2021-10,fold0,2022,1-step,1,Seasonal naive,191.0,583.0
+HCL America,2021-10,fold0,2022,1-step,1,3-month average,191.0,3680.667
+HCL America,2021-10,fold0,2022,12-step,1,Naive,191.0,382.0
+HCL America,2021-10,fold0,2022,12-step,1,Seasonal naive,191.0,583.0
+HCL America,2021-10,fold0,2022,12-step,1,3-month average,191.0,3680.667
+HCL America,2021-11,fold0,2022,1-step,1,Naive,223.0,191.0
+HCL America,2021-11,fold0,2022,1-step,1,Seasonal naive,223.0,120.0
+HCL America,2021-11,fold0,2022,1-step,1,3-month average,223.0,262.0
+HCL America,2021-11,fold0,2022,12-step,2,Naive,223.0,382.0
+HCL America,2021-11,fold0,2022,12-step,2,Seasonal naive,223.0,120.0
+HCL America,2021-11,fold0,2022,12-step,2,3-month average,223.0,3680.667
+HCL America,2021-12,fold0,2022,1-step,1,Naive,244.0,223.0
+HCL America,2021-12,fold0,2022,1-step,1,Seasonal naive,244.0,279.0
+HCL America,2021-12,fold0,2022,1-step,1,3-month average,244.0,265.333
+HCL America,2021-12,fold0,2022,12-step,3,Naive,244.0,382.0
+HCL America,2021-12,fold0,2022,12-step,3,Seasonal naive,244.0,279.0
+HCL America,2021-12,fold0,2022,12-step,3,3-month average,244.0,3680.667
+HCL America,2022-01,fold0,2022,1-step,1,Naive,303.0,244.0
+HCL America,2022-01,fold0,2022,1-step,1,Seasonal naive,303.0,236.0
+HCL America,2022-01,fold0,2022,1-step,1,3-month average,303.0,219.333
+HCL America,2022-01,fold0,2022,12-step,4,Naive,303.0,382.0
+HCL America,2022-01,fold0,2022,12-step,4,Seasonal naive,303.0,236.0
+HCL America,2022-01,fold0,2022,12-step,4,3-month average,303.0,3680.667
+HCL America,2022-02,fold0,2022,1-step,1,Naive,238.0,303.0
+HCL America,2022-02,fold0,2022,1-step,1,Seasonal naive,238.0,185.0
+HCL America,2022-02,fold0,2022,1-step,1,3-month average,238.0,256.667
+HCL America,2022-02,fold0,2022,12-step,5,Naive,238.0,382.0
+HCL America,2022-02,fold0,2022,12-step,5,Seasonal naive,238.0,185.0
+HCL America,2022-02,fold0,2022,12-step,5,3-month average,238.0,3680.667
+HCL America,2022-03,fold0,2022,1-step,1,Naive,285.0,238.0
+HCL America,2022-03,fold0,2022,1-step,1,Seasonal naive,285.0,190.0
+HCL America,2022-03,fold0,2022,1-step,1,3-month average,285.0,261.667
+HCL America,2022-03,fold0,2022,12-step,6,Naive,285.0,382.0
+HCL America,2022-03,fold0,2022,12-step,6,Seasonal naive,285.0,190.0
+HCL America,2022-03,fold0,2022,12-step,6,3-month average,285.0,3680.667
+HCL America,2022-04,fold0,2022,1-step,1,Naive,213.0,285.0
+HCL America,2022-04,fold0,2022,1-step,1,Seasonal naive,213.0,224.0
+HCL America,2022-04,fold0,2022,1-step,1,3-month average,213.0,275.333
+HCL America,2022-04,fold0,2022,12-step,7,Naive,213.0,382.0
+HCL America,2022-04,fold0,2022,12-step,7,Seasonal naive,213.0,224.0
+HCL America,2022-04,fold0,2022,12-step,7,3-month average,213.0,3680.667
+HCL America,2022-05,fold0,2022,1-step,1,Naive,788.0,213.0
+HCL America,2022-05,fold0,2022,1-step,1,Seasonal naive,788.0,396.0
+HCL America,2022-05,fold0,2022,1-step,1,3-month average,788.0,245.333
+HCL America,2022-05,fold0,2022,12-step,8,Naive,788.0,382.0
+HCL America,2022-05,fold0,2022,12-step,8,Seasonal naive,788.0,396.0
+HCL America,2022-05,fold0,2022,12-step,8,3-month average,788.0,3680.667
+HCL America,2022-06,fold0,2022,1-step,1,Naive,345.0,788.0
+HCL America,2022-06,fold0,2022,1-step,1,Seasonal naive,345.0,564.0
+HCL America,2022-06,fold0,2022,1-step,1,3-month average,345.0,428.667
+HCL America,2022-06,fold0,2022,12-step,9,Naive,345.0,382.0
+HCL America,2022-06,fold0,2022,12-step,9,Seasonal naive,345.0,564.0
+HCL America,2022-06,fold0,2022,12-step,9,3-month average,345.0,3680.667
+HCL America,2022-07,fold0,2022,1-step,1,Naive,266.0,345.0
+HCL America,2022-07,fold0,2022,1-step,1,Seasonal naive,266.0,10447.0
+HCL America,2022-07,fold0,2022,1-step,1,3-month average,266.0,448.667
+HCL America,2022-07,fold0,2022,12-step,10,Naive,266.0,382.0
+HCL America,2022-07,fold0,2022,12-step,10,Seasonal naive,266.0,10447.0
+HCL America,2022-07,fold0,2022,12-step,10,3-month average,266.0,3680.667
+HCL America,2022-08,fold0,2022,1-step,1,Naive,228.0,266.0
+HCL America,2022-08,fold0,2022,1-step,1,Seasonal naive,228.0,213.0
+HCL America,2022-08,fold0,2022,1-step,1,3-month average,228.0,466.333
+HCL America,2022-08,fold0,2022,12-step,11,Naive,228.0,382.0
+HCL America,2022-08,fold0,2022,12-step,11,Seasonal naive,228.0,213.0
+HCL America,2022-08,fold0,2022,12-step,11,3-month average,228.0,3680.667
+HCL America,2022-09,fold0,2022,1-step,1,Naive,215.0,228.0
+HCL America,2022-09,fold0,2022,1-step,1,Seasonal naive,215.0,382.0
+HCL America,2022-09,fold0,2022,1-step,1,3-month average,215.0,279.667
+HCL America,2022-09,fold0,2022,12-step,12,Naive,215.0,382.0
+HCL America,2022-09,fold0,2022,12-step,12,Seasonal naive,215.0,382.0
+HCL America,2022-09,fold0,2022,12-step,12,3-month average,215.0,3680.667
+Capgemini America,2021-10,fold0,2022,1-step,1,Naive,347.0,289.0
+Capgemini America,2021-10,fold0,2022,1-step,1,Seasonal naive,347.0,142.0
+Capgemini America,2021-10,fold0,2022,1-step,1,3-month average,347.0,244.333
+Capgemini America,2021-10,fold0,2022,12-step,1,Naive,347.0,289.0
+Capgemini America,2021-10,fold0,2022,12-step,1,Seasonal naive,347.0,142.0
+Capgemini America,2021-10,fold0,2022,12-step,1,3-month average,347.0,244.333
+Capgemini America,2021-11,fold0,2022,1-step,1,Naive,275.0,347.0
+Capgemini America,2021-11,fold0,2022,1-step,1,Seasonal naive,275.0,33.0
+Capgemini America,2021-11,fold0,2022,1-step,1,3-month average,275.0,290.0
+Capgemini America,2021-11,fold0,2022,12-step,2,Naive,275.0,289.0
+Capgemini America,2021-11,fold0,2022,12-step,2,Seasonal naive,275.0,33.0
+Capgemini America,2021-11,fold0,2022,12-step,2,3-month average,275.0,244.333
+Capgemini America,2021-12,fold0,2022,1-step,1,Naive,271.0,275.0
+Capgemini America,2021-12,fold0,2022,1-step,1,Seasonal naive,271.0,218.0
+Capgemini America,2021-12,fold0,2022,1-step,1,3-month average,271.0,303.667
+Capgemini America,2021-12,fold0,2022,12-step,3,Naive,271.0,289.0
+Capgemini America,2021-12,fold0,2022,12-step,3,Seasonal naive,271.0,218.0
+Capgemini America,2021-12,fold0,2022,12-step,3,3-month average,271.0,244.333
+Capgemini America,2022-01,fold0,2022,1-step,1,Naive,245.0,271.0
+Capgemini America,2022-01,fold0,2022,1-step,1,Seasonal naive,245.0,233.0
+Capgemini America,2022-01,fold0,2022,1-step,1,3-month average,245.0,297.667
+Capgemini America,2022-01,fold0,2022,12-step,4,Naive,245.0,289.0
+Capgemini America,2022-01,fold0,2022,12-step,4,Seasonal naive,245.0,233.0
+Capgemini America,2022-01,fold0,2022,12-step,4,3-month average,245.0,244.333
+Capgemini America,2022-02,fold0,2022,1-step,1,Naive,250.0,245.0
+Capgemini America,2022-02,fold0,2022,1-step,1,Seasonal naive,250.0,199.0
+Capgemini America,2022-02,fold0,2022,1-step,1,3-month average,250.0,263.667
+Capgemini America,2022-02,fold0,2022,12-step,5,Naive,250.0,289.0
+Capgemini America,2022-02,fold0,2022,12-step,5,Seasonal naive,250.0,199.0
+Capgemini America,2022-02,fold0,2022,12-step,5,3-month average,250.0,244.333
+Capgemini America,2022-03,fold0,2022,1-step,1,Naive,312.0,250.0
+Capgemini America,2022-03,fold0,2022,1-step,1,Seasonal naive,312.0,248.0
+Capgemini America,2022-03,fold0,2022,1-step,1,3-month average,312.0,255.333
+Capgemini America,2022-03,fold0,2022,12-step,6,Naive,312.0,289.0
+Capgemini America,2022-03,fold0,2022,12-step,6,Seasonal naive,312.0,248.0
+Capgemini America,2022-03,fold0,2022,12-step,6,3-month average,312.0,244.333
+Capgemini America,2022-04,fold0,2022,1-step,1,Naive,261.0,312.0
+Capgemini America,2022-04,fold0,2022,1-step,1,Seasonal naive,261.0,228.0
+Capgemini America,2022-04,fold0,2022,1-step,1,3-month average,261.0,269.0
+Capgemini America,2022-04,fold0,2022,12-step,7,Naive,261.0,289.0
+Capgemini America,2022-04,fold0,2022,12-step,7,Seasonal naive,261.0,228.0
+Capgemini America,2022-04,fold0,2022,12-step,7,3-month average,261.0,244.333
+Capgemini America,2022-05,fold0,2022,1-step,1,Naive,483.0,261.0
+Capgemini America,2022-05,fold0,2022,1-step,1,Seasonal naive,483.0,338.0
+Capgemini America,2022-05,fold0,2022,1-step,1,3-month average,483.0,274.333
+Capgemini America,2022-05,fold0,2022,12-step,8,Naive,483.0,289.0
+Capgemini America,2022-05,fold0,2022,12-step,8,Seasonal naive,483.0,338.0
+Capgemini America,2022-05,fold0,2022,12-step,8,3-month average,483.0,244.333
+Capgemini America,2022-06,fold0,2022,1-step,1,Naive,1057.0,483.0
+Capgemini America,2022-06,fold0,2022,1-step,1,Seasonal naive,1057.0,739.0
+Capgemini America,2022-06,fold0,2022,1-step,1,3-month average,1057.0,352.0
+Capgemini America,2022-06,fold0,2022,12-step,9,Naive,1057.0,289.0
+Capgemini America,2022-06,fold0,2022,12-step,9,Seasonal naive,1057.0,739.0
+Capgemini America,2022-06,fold0,2022,12-step,9,3-month average,1057.0,244.333
+Capgemini America,2022-07,fold0,2022,1-step,1,Naive,196.0,1057.0
+Capgemini America,2022-07,fold0,2022,1-step,1,Seasonal naive,196.0,210.0
+Capgemini America,2022-07,fold0,2022,1-step,1,3-month average,196.0,600.333
+Capgemini America,2022-07,fold0,2022,12-step,10,Naive,196.0,289.0
+Capgemini America,2022-07,fold0,2022,12-step,10,Seasonal naive,196.0,210.0
+Capgemini America,2022-07,fold0,2022,12-step,10,3-month average,196.0,244.333
+Capgemini America,2022-08,fold0,2022,1-step,1,Naive,280.0,196.0
+Capgemini America,2022-08,fold0,2022,1-step,1,Seasonal naive,280.0,234.0
+Capgemini America,2022-08,fold0,2022,1-step,1,3-month average,280.0,578.667
+Capgemini America,2022-08,fold0,2022,12-step,11,Naive,280.0,289.0
+Capgemini America,2022-08,fold0,2022,12-step,11,Seasonal naive,280.0,234.0
+Capgemini America,2022-08,fold0,2022,12-step,11,3-month average,280.0,244.333
+Capgemini America,2022-09,fold0,2022,1-step,1,Naive,185.0,280.0
+Capgemini America,2022-09,fold0,2022,1-step,1,Seasonal naive,185.0,289.0
+Capgemini America,2022-09,fold0,2022,1-step,1,3-month average,185.0,511.0
+Capgemini America,2022-09,fold0,2022,12-step,12,Naive,185.0,289.0
+Capgemini America,2022-09,fold0,2022,12-step,12,Seasonal naive,185.0,289.0
+Capgemini America,2022-09,fold0,2022,12-step,12,3-month average,185.0,244.333
+Accenture,2021-10,fold0,2022,1-step,1,Naive,225.0,273.0
+Accenture,2021-10,fold0,2022,1-step,1,Seasonal naive,225.0,213.0
+Accenture,2021-10,fold0,2022,1-step,1,3-month average,225.0,294.0
+Accenture,2021-10,fold0,2022,12-step,1,Naive,225.0,273.0
+Accenture,2021-10,fold0,2022,12-step,1,Seasonal naive,225.0,213.0
+Accenture,2021-10,fold0,2022,12-step,1,3-month average,225.0,294.0
+Accenture,2021-11,fold0,2022,1-step,1,Naive,167.0,225.0
+Accenture,2021-11,fold0,2022,1-step,1,Seasonal naive,167.0,116.0
+Accenture,2021-11,fold0,2022,1-step,1,3-month average,167.0,270.667
+Accenture,2021-11,fold0,2022,12-step,2,Naive,167.0,273.0
+Accenture,2021-11,fold0,2022,12-step,2,Seasonal naive,167.0,116.0
+Accenture,2021-11,fold0,2022,12-step,2,3-month average,167.0,294.0
+Accenture,2021-12,fold0,2022,1-step,1,Naive,217.0,167.0
+Accenture,2021-12,fold0,2022,1-step,1,Seasonal naive,217.0,464.0
+Accenture,2021-12,fold0,2022,1-step,1,3-month average,217.0,221.667
+Accenture,2021-12,fold0,2022,12-step,3,Naive,217.0,273.0
+Accenture,2021-12,fold0,2022,12-step,3,Seasonal naive,217.0,464.0
+Accenture,2021-12,fold0,2022,12-step,3,3-month average,217.0,294.0
+Accenture,2022-01,fold0,2022,1-step,1,Naive,190.0,217.0
+Accenture,2022-01,fold0,2022,1-step,1,Seasonal naive,190.0,209.0
+Accenture,2022-01,fold0,2022,1-step,1,3-month average,190.0,203.0
+Accenture,2022-01,fold0,2022,12-step,4,Naive,190.0,273.0
+Accenture,2022-01,fold0,2022,12-step,4,Seasonal naive,190.0,209.0
+Accenture,2022-01,fold0,2022,12-step,4,3-month average,190.0,294.0
+Accenture,2022-02,fold0,2022,1-step,1,Naive,222.0,190.0
+Accenture,2022-02,fold0,2022,1-step,1,Seasonal naive,222.0,309.0
+Accenture,2022-02,fold0,2022,1-step,1,3-month average,222.0,191.333
+Accenture,2022-02,fold0,2022,12-step,5,Naive,222.0,273.0
+Accenture,2022-02,fold0,2022,12-step,5,Seasonal naive,222.0,309.0
+Accenture,2022-02,fold0,2022,12-step,5,3-month average,222.0,294.0
+Accenture,2022-03,fold0,2022,1-step,1,Naive,199.0,222.0
+Accenture,2022-03,fold0,2022,1-step,1,Seasonal naive,199.0,296.0
+Accenture,2022-03,fold0,2022,1-step,1,3-month average,199.0,209.667
+Accenture,2022-03,fold0,2022,12-step,6,Naive,199.0,273.0
+Accenture,2022-03,fold0,2022,12-step,6,Seasonal naive,199.0,296.0
+Accenture,2022-03,fold0,2022,12-step,6,3-month average,199.0,294.0
+Accenture,2022-04,fold0,2022,1-step,1,Naive,293.0,199.0
+Accenture,2022-04,fold0,2022,1-step,1,Seasonal naive,293.0,625.0
+Accenture,2022-04,fold0,2022,1-step,1,3-month average,293.0,203.667
+Accenture,2022-04,fold0,2022,12-step,7,Naive,293.0,273.0
+Accenture,2022-04,fold0,2022,12-step,7,Seasonal naive,293.0,625.0
+Accenture,2022-04,fold0,2022,12-step,7,3-month average,293.0,294.0
+Accenture,2022-05,fold0,2022,1-step,1,Naive,804.0,293.0
+Accenture,2022-05,fold0,2022,1-step,1,Seasonal naive,804.0,273.0
+Accenture,2022-05,fold0,2022,1-step,1,3-month average,804.0,238.0
+Accenture,2022-05,fold0,2022,12-step,8,Naive,804.0,273.0
+Accenture,2022-05,fold0,2022,12-step,8,Seasonal naive,804.0,273.0
+Accenture,2022-05,fold0,2022,12-step,8,3-month average,804.0,294.0
+Accenture,2022-06,fold0,2022,1-step,1,Naive,171.0,804.0
+Accenture,2022-06,fold0,2022,1-step,1,Seasonal naive,171.0,257.0
+Accenture,2022-06,fold0,2022,1-step,1,3-month average,171.0,432.0
+Accenture,2022-06,fold0,2022,12-step,9,Naive,171.0,273.0
+Accenture,2022-06,fold0,2022,12-step,9,Seasonal naive,171.0,257.0
+Accenture,2022-06,fold0,2022,12-step,9,3-month average,171.0,294.0
+Accenture,2022-07,fold0,2022,1-step,1,Naive,151.0,171.0
+Accenture,2022-07,fold0,2022,1-step,1,Seasonal naive,151.0,295.0
+Accenture,2022-07,fold0,2022,1-step,1,3-month average,151.0,422.667
+Accenture,2022-07,fold0,2022,12-step,10,Naive,151.0,273.0
+Accenture,2022-07,fold0,2022,12-step,10,Seasonal naive,151.0,295.0
+Accenture,2022-07,fold0,2022,12-step,10,3-month average,151.0,294.0
+Accenture,2022-08,fold0,2022,1-step,1,Naive,147.0,151.0
+Accenture,2022-08,fold0,2022,1-step,1,Seasonal naive,147.0,314.0
+Accenture,2022-08,fold0,2022,1-step,1,3-month average,147.0,375.333
+Accenture,2022-08,fold0,2022,12-step,11,Naive,147.0,273.0
+Accenture,2022-08,fold0,2022,12-step,11,Seasonal naive,147.0,314.0
+Accenture,2022-08,fold0,2022,12-step,11,3-month average,147.0,294.0
+Accenture,2022-09,fold0,2022,1-step,1,Naive,148.0,147.0
+Accenture,2022-09,fold0,2022,1-step,1,Seasonal naive,148.0,273.0
+Accenture,2022-09,fold0,2022,1-step,1,3-month average,148.0,156.333
+Accenture,2022-09,fold0,2022,12-step,12,Naive,148.0,273.0
+Accenture,2022-09,fold0,2022,12-step,12,Seasonal naive,148.0,273.0
+Accenture,2022-09,fold0,2022,12-step,12,3-month average,148.0,294.0
+Compunnel Software,2021-10,fold0,2022,1-step,1,Naive,212.0,170.0
+Compunnel Software,2021-10,fold0,2022,1-step,1,Seasonal naive,212.0,148.0
+Compunnel Software,2021-10,fold0,2022,1-step,1,3-month average,212.0,183.333
+Compunnel Software,2021-10,fold0,2022,12-step,1,Naive,212.0,170.0
+Compunnel Software,2021-10,fold0,2022,12-step,1,Seasonal naive,212.0,148.0
+Compunnel Software,2021-10,fold0,2022,12-step,1,3-month average,212.0,183.333
+Compunnel Software,2021-11,fold0,2022,1-step,1,Naive,175.0,212.0
+Compunnel Software,2021-11,fold0,2022,1-step,1,Seasonal naive,175.0,115.0
+Compunnel Software,2021-11,fold0,2022,1-step,1,3-month average,175.0,186.333
+Compunnel Software,2021-11,fold0,2022,12-step,2,Naive,175.0,170.0
+Compunnel Software,2021-11,fold0,2022,12-step,2,Seasonal naive,175.0,115.0
+Compunnel Software,2021-11,fold0,2022,12-step,2,3-month average,175.0,183.333
+Compunnel Software,2021-12,fold0,2022,1-step,1,Naive,159.0,175.0
+Compunnel Software,2021-12,fold0,2022,1-step,1,Seasonal naive,159.0,139.0
+Compunnel Software,2021-12,fold0,2022,1-step,1,3-month average,159.0,185.667
+Compunnel Software,2021-12,fold0,2022,12-step,3,Naive,159.0,170.0
+Compunnel Software,2021-12,fold0,2022,12-step,3,Seasonal naive,159.0,139.0
+Compunnel Software,2021-12,fold0,2022,12-step,3,3-month average,159.0,183.333
+Compunnel Software,2022-01,fold0,2022,1-step,1,Naive,159.0,159.0
+Compunnel Software,2022-01,fold0,2022,1-step,1,Seasonal naive,159.0,121.0
+Compunnel Software,2022-01,fold0,2022,1-step,1,3-month average,159.0,182.0
+Compunnel Software,2022-01,fold0,2022,12-step,4,Naive,159.0,170.0
+Compunnel Software,2022-01,fold0,2022,12-step,4,Seasonal naive,159.0,121.0
+Compunnel Software,2022-01,fold0,2022,12-step,4,3-month average,159.0,183.333
+Compunnel Software,2022-02,fold0,2022,1-step,1,Naive,220.0,159.0
+Compunnel Software,2022-02,fold0,2022,1-step,1,Seasonal naive,220.0,184.0
+Compunnel Software,2022-02,fold0,2022,1-step,1,3-month average,220.0,164.333
+Compunnel Software,2022-02,fold0,2022,12-step,5,Naive,220.0,170.0
+Compunnel Software,2022-02,fold0,2022,12-step,5,Seasonal naive,220.0,184.0
+Compunnel Software,2022-02,fold0,2022,12-step,5,3-month average,220.0,183.333
+Compunnel Software,2022-03,fold0,2022,1-step,1,Naive,257.0,220.0
+Compunnel Software,2022-03,fold0,2022,1-step,1,Seasonal naive,257.0,251.0
+Compunnel Software,2022-03,fold0,2022,1-step,1,3-month average,257.0,179.333
+Compunnel Software,2022-03,fold0,2022,12-step,6,Naive,257.0,170.0
+Compunnel Software,2022-03,fold0,2022,12-step,6,Seasonal naive,257.0,251.0
+Compunnel Software,2022-03,fold0,2022,12-step,6,3-month average,257.0,183.333
+Compunnel Software,2022-04,fold0,2022,1-step,1,Naive,201.0,257.0
+Compunnel Software,2022-04,fold0,2022,1-step,1,Seasonal naive,201.0,192.0
+Compunnel Software,2022-04,fold0,2022,1-step,1,3-month average,201.0,212.0
+Compunnel Software,2022-04,fold0,2022,12-step,7,Naive,201.0,170.0
+Compunnel Software,2022-04,fold0,2022,12-step,7,Seasonal naive,201.0,192.0
+Compunnel Software,2022-04,fold0,2022,12-step,7,3-month average,201.0,183.333
+Compunnel Software,2022-05,fold0,2022,1-step,1,Naive,217.0,201.0
+Compunnel Software,2022-05,fold0,2022,1-step,1,Seasonal naive,217.0,194.0
+Compunnel Software,2022-05,fold0,2022,1-step,1,3-month average,217.0,226.0
+Compunnel Software,2022-05,fold0,2022,12-step,8,Naive,217.0,170.0
+Compunnel Software,2022-05,fold0,2022,12-step,8,Seasonal naive,217.0,194.0
+Compunnel Software,2022-05,fold0,2022,12-step,8,3-month average,217.0,183.333
+Compunnel Software,2022-06,fold0,2022,1-step,1,Naive,180.0,217.0
+Compunnel Software,2022-06,fold0,2022,1-step,1,Seasonal naive,180.0,208.0
+Compunnel Software,2022-06,fold0,2022,1-step,1,3-month average,180.0,225.0
+Compunnel Software,2022-06,fold0,2022,12-step,9,Naive,180.0,170.0
+Compunnel Software,2022-06,fold0,2022,12-step,9,Seasonal naive,180.0,208.0
+Compunnel Software,2022-06,fold0,2022,12-step,9,3-month average,180.0,183.333
+Compunnel Software,2022-07,fold0,2022,1-step,1,Naive,156.0,180.0
+Compunnel Software,2022-07,fold0,2022,1-step,1,Seasonal naive,156.0,203.0
+Compunnel Software,2022-07,fold0,2022,1-step,1,3-month average,156.0,199.333
+Compunnel Software,2022-07,fold0,2022,12-step,10,Naive,156.0,170.0
+Compunnel Software,2022-07,fold0,2022,12-step,10,Seasonal naive,156.0,203.0
+Compunnel Software,2022-07,fold0,2022,12-step,10,3-month average,156.0,183.333
+Compunnel Software,2022-08,fold0,2022,1-step,1,Naive,181.0,156.0
+Compunnel Software,2022-08,fold0,2022,1-step,1,Seasonal naive,181.0,177.0
+Compunnel Software,2022-08,fold0,2022,1-step,1,3-month average,181.0,184.333
+Compunnel Software,2022-08,fold0,2022,12-step,11,Naive,181.0,170.0
+Compunnel Software,2022-08,fold0,2022,12-step,11,Seasonal naive,181.0,177.0
+Compunnel Software,2022-08,fold0,2022,12-step,11,3-month average,181.0,183.333
+Compunnel Software,2022-09,fold0,2022,1-step,1,Naive,153.0,181.0
+Compunnel Software,2022-09,fold0,2022,1-step,1,Seasonal naive,153.0,170.0
+Compunnel Software,2022-09,fold0,2022,1-step,1,3-month average,153.0,172.333
+Compunnel Software,2022-09,fold0,2022,12-step,12,Naive,153.0,170.0
+Compunnel Software,2022-09,fold0,2022,12-step,12,Seasonal naive,153.0,170.0
+Compunnel Software,2022-09,fold0,2022,12-step,12,3-month average,153.0,183.333
+Tech Mahindra,2021-10,fold0,2022,1-step,1,Naive,110.0,174.0
+Tech Mahindra,2021-10,fold0,2022,1-step,1,Seasonal naive,110.0,86.0
+Tech Mahindra,2021-10,fold0,2022,1-step,1,3-month average,110.0,137.0
+Tech Mahindra,2021-10,fold0,2022,12-step,1,Naive,110.0,174.0
+Tech Mahindra,2021-10,fold0,2022,12-step,1,Seasonal naive,110.0,86.0
+Tech Mahindra,2021-10,fold0,2022,12-step,1,3-month average,110.0,137.0
+Tech Mahindra,2021-11,fold0,2022,1-step,1,Naive,82.0,110.0
+Tech Mahindra,2021-11,fold0,2022,1-step,1,Seasonal naive,82.0,235.0
+Tech Mahindra,2021-11,fold0,2022,1-step,1,3-month average,82.0,137.667
+Tech Mahindra,2021-11,fold0,2022,12-step,2,Naive,82.0,174.0
+Tech Mahindra,2021-11,fold0,2022,12-step,2,Seasonal naive,82.0,235.0
+Tech Mahindra,2021-11,fold0,2022,12-step,2,3-month average,82.0,137.0
+Tech Mahindra,2021-12,fold0,2022,1-step,1,Naive,62.0,82.0
+Tech Mahindra,2021-12,fold0,2022,1-step,1,Seasonal naive,62.0,60.0
+Tech Mahindra,2021-12,fold0,2022,1-step,1,3-month average,62.0,122.0
+Tech Mahindra,2021-12,fold0,2022,12-step,3,Naive,62.0,174.0
+Tech Mahindra,2021-12,fold0,2022,12-step,3,Seasonal naive,62.0,60.0
+Tech Mahindra,2021-12,fold0,2022,12-step,3,3-month average,62.0,137.0
+Tech Mahindra,2022-01,fold0,2022,1-step,1,Naive,84.0,62.0
+Tech Mahindra,2022-01,fold0,2022,1-step,1,Seasonal naive,84.0,78.0
+Tech Mahindra,2022-01,fold0,2022,1-step,1,3-month average,84.0,84.667
+Tech Mahindra,2022-01,fold0,2022,12-step,4,Naive,84.0,174.0
+Tech Mahindra,2022-01,fold0,2022,12-step,4,Seasonal naive,84.0,78.0
+Tech Mahindra,2022-01,fold0,2022,12-step,4,3-month average,84.0,137.0
+Tech Mahindra,2022-02,fold0,2022,1-step,1,Naive,53.0,84.0
+Tech Mahindra,2022-02,fold0,2022,1-step,1,Seasonal naive,53.0,114.0
+Tech Mahindra,2022-02,fold0,2022,1-step,1,3-month average,53.0,76.0
+Tech Mahindra,2022-02,fold0,2022,12-step,5,Naive,53.0,174.0
+Tech Mahindra,2022-02,fold0,2022,12-step,5,Seasonal naive,53.0,114.0
+Tech Mahindra,2022-02,fold0,2022,12-step,5,3-month average,53.0,137.0
+Tech Mahindra,2022-03,fold0,2022,1-step,1,Naive,88.0,53.0
+Tech Mahindra,2022-03,fold0,2022,1-step,1,Seasonal naive,88.0,142.0
+Tech Mahindra,2022-03,fold0,2022,1-step,1,3-month average,88.0,66.333
+Tech Mahindra,2022-03,fold0,2022,12-step,6,Naive,88.0,174.0
+Tech Mahindra,2022-03,fold0,2022,12-step,6,Seasonal naive,88.0,142.0
+Tech Mahindra,2022-03,fold0,2022,12-step,6,3-month average,88.0,137.0
+Tech Mahindra,2022-04,fold0,2022,1-step,1,Naive,84.0,88.0
+Tech Mahindra,2022-04,fold0,2022,1-step,1,Seasonal naive,84.0,112.0
+Tech Mahindra,2022-04,fold0,2022,1-step,1,3-month average,84.0,75.0
+Tech Mahindra,2022-04,fold0,2022,12-step,7,Naive,84.0,174.0
+Tech Mahindra,2022-04,fold0,2022,12-step,7,Seasonal naive,84.0,112.0
+Tech Mahindra,2022-04,fold0,2022,12-step,7,3-month average,84.0,137.0
+Tech Mahindra,2022-05,fold0,2022,1-step,1,Naive,395.0,84.0
+Tech Mahindra,2022-05,fold0,2022,1-step,1,Seasonal naive,395.0,309.0
+Tech Mahindra,2022-05,fold0,2022,1-step,1,3-month average,395.0,75.0
+Tech Mahindra,2022-05,fold0,2022,12-step,8,Naive,395.0,174.0
+Tech Mahindra,2022-05,fold0,2022,12-step,8,Seasonal naive,395.0,309.0
+Tech Mahindra,2022-05,fold0,2022,12-step,8,3-month average,395.0,137.0
+Tech Mahindra,2022-06,fold0,2022,1-step,1,Naive,170.0,395.0
+Tech Mahindra,2022-06,fold0,2022,1-step,1,Seasonal naive,170.0,233.0
+Tech Mahindra,2022-06,fold0,2022,1-step,1,3-month average,170.0,189.0
+Tech Mahindra,2022-06,fold0,2022,12-step,9,Naive,170.0,174.0
+Tech Mahindra,2022-06,fold0,2022,12-step,9,Seasonal naive,170.0,233.0
+Tech Mahindra,2022-06,fold0,2022,12-step,9,3-month average,170.0,137.0
+Tech Mahindra,2022-07,fold0,2022,1-step,1,Naive,62.0,170.0
+Tech Mahindra,2022-07,fold0,2022,1-step,1,Seasonal naive,62.0,108.0
+Tech Mahindra,2022-07,fold0,2022,1-step,1,3-month average,62.0,216.333
+Tech Mahindra,2022-07,fold0,2022,12-step,10,Naive,62.0,174.0
+Tech Mahindra,2022-07,fold0,2022,12-step,10,Seasonal naive,62.0,108.0
+Tech Mahindra,2022-07,fold0,2022,12-step,10,3-month average,62.0,137.0
+Tech Mahindra,2022-08,fold0,2022,1-step,1,Naive,68.0,62.0
+Tech Mahindra,2022-08,fold0,2022,1-step,1,Seasonal naive,68.0,129.0
+Tech Mahindra,2022-08,fold0,2022,1-step,1,3-month average,68.0,209.0
+Tech Mahindra,2022-08,fold0,2022,12-step,11,Naive,68.0,174.0
+Tech Mahindra,2022-08,fold0,2022,12-step,11,Seasonal naive,68.0,129.0
+Tech Mahindra,2022-08,fold0,2022,12-step,11,3-month average,68.0,137.0
+Tech Mahindra,2022-09,fold0,2022,1-step,1,Naive,83.0,68.0
+Tech Mahindra,2022-09,fold0,2022,1-step,1,Seasonal naive,83.0,174.0
+Tech Mahindra,2022-09,fold0,2022,1-step,1,3-month average,83.0,100.0
+Tech Mahindra,2022-09,fold0,2022,12-step,12,Naive,83.0,174.0
+Tech Mahindra,2022-09,fold0,2022,12-step,12,Seasonal naive,83.0,174.0
+Tech Mahindra,2022-09,fold0,2022,12-step,12,3-month average,83.0,137.0
+Infosys,2021-10,fold0,2022,12-step,1,Ridge,5684.0,1616.922
+Cognizant,2021-10,fold0,2022,12-step,1,Ridge,999.0,289.824
+Tata Consultancy Services,2021-10,fold0,2022,12-step,1,Ridge,761.0,217.515
+Wipro,2021-10,fold0,2022,12-step,1,Ridge,395.0,188.789
+Mastech Digital,2021-10,fold0,2022,12-step,1,Ridge,450.0,271.12
+HCL America,2021-10,fold0,2022,12-step,1,Ridge,191.0,757.292
+Capgemini America,2021-10,fold0,2022,12-step,1,Ridge,347.0,76.431
+Accenture,2021-10,fold0,2022,12-step,1,Ridge,225.0,107.935
+Compunnel Software,2021-10,fold0,2022,12-step,1,Ridge,212.0,87.46
+Tech Mahindra,2021-10,fold0,2022,12-step,1,Ridge,110.0,55.931
+Infosys,2021-10,fold0,2022,1-step,1,Ridge,5684.0,1616.922
+Infosys,2021-11,fold0,2022,1-step,1,Ridge,4645.0,36.859
+Infosys,2021-12,fold0,2022,1-step,1,Ridge,7437.0,910.975
+Infosys,2022-01,fold0,2022,1-step,1,Ridge,6763.0,4946.308
+Infosys,2022-02,fold0,2022,1-step,1,Ridge,6351.0,4055.86
+Infosys,2022-03,fold0,2022,1-step,1,Ridge,7315.0,6189.513
+Infosys,2022-04,fold0,2022,1-step,1,Ridge,39894.0,10902.225
+Infosys,2022-05,fold0,2022,1-step,1,Ridge,9143.0,21446.892
+Infosys,2022-06,fold0,2022,1-step,1,Ridge,3044.0,8092.116
+Infosys,2022-07,fold0,2022,1-step,1,Ridge,513.0,8185.386
+Infosys,2022-08,fold0,2022,1-step,1,Ridge,4605.0,7449.245
+Infosys,2022-09,fold0,2022,1-step,1,Ridge,2792.0,5604.479
+Cognizant,2021-10,fold0,2022,1-step,1,Ridge,999.0,289.824
+Cognizant,2021-11,fold0,2022,1-step,1,Ridge,734.0,146.227
+Cognizant,2021-12,fold0,2022,1-step,1,Ridge,709.0,323.273
+Cognizant,2022-01,fold0,2022,1-step,1,Ridge,934.0,264.973
+Cognizant,2022-02,fold0,2022,1-step,1,Ridge,768.0,394.025
+Cognizant,2022-03,fold0,2022,1-step,1,Ridge,894.0,575.327
+Cognizant,2022-04,fold0,2022,1-step,1,Ridge,897.0,887.65
+Cognizant,2022-05,fold0,2022,1-step,1,Ridge,2427.0,1378.856
+Cognizant,2022-06,fold0,2022,1-step,1,Ridge,1738.0,1684.789
+Cognizant,2022-07,fold0,2022,1-step,1,Ridge,817.0,917.373
+Cognizant,2022-08,fold0,2022,1-step,1,Ridge,1059.0,640.329
+Cognizant,2022-09,fold0,2022,1-step,1,Ridge,1030.0,481.329
+Tata Consultancy Services,2021-10,fold0,2022,1-step,1,Ridge,761.0,217.515
+Tata Consultancy Services,2021-11,fold0,2022,1-step,1,Ridge,698.0,44.532
+Tata Consultancy Services,2021-12,fold0,2022,1-step,1,Ridge,663.0,108.774
+Tata Consultancy Services,2022-01,fold0,2022,1-step,1,Ridge,877.0,207.718
+Tata Consultancy Services,2022-02,fold0,2022,1-step,1,Ridge,1050.0,355.586
+Tata Consultancy Services,2022-03,fold0,2022,1-step,1,Ridge,873.0,1246.91
+Tata Consultancy Services,2022-04,fold0,2022,1-step,1,Ridge,1597.0,1430.594
+Tata Consultancy Services,2022-05,fold0,2022,1-step,1,Ridge,1417.0,1358.44
+Tata Consultancy Services,2022-06,fold0,2022,1-step,1,Ridge,1787.0,1438.847
+Tata Consultancy Services,2022-07,fold0,2022,1-step,1,Ridge,747.0,652.731
+Tata Consultancy Services,2022-08,fold0,2022,1-step,1,Ridge,660.0,595.755
+Tata Consultancy Services,2022-09,fold0,2022,1-step,1,Ridge,617.0,564.383
+Wipro,2021-10,fold0,2022,1-step,1,Ridge,395.0,188.789
+Wipro,2021-11,fold0,2022,1-step,1,Ridge,355.0,11.394
+Wipro,2021-12,fold0,2022,1-step,1,Ridge,817.0,230.491
+Wipro,2022-01,fold0,2022,1-step,1,Ridge,92.0,226.897
+Wipro,2022-02,fold0,2022,1-step,1,Ridge,144.0,966.677
+Wipro,2022-03,fold0,2022,1-step,1,Ridge,600.0,733.361
+Wipro,2022-04,fold0,2022,1-step,1,Ridge,3767.0,1687.579
+Wipro,2022-05,fold0,2022,1-step,1,Ridge,1073.0,2299.93
+Wipro,2022-06,fold0,2022,1-step,1,Ridge,421.0,632.72
+Wipro,2022-07,fold0,2022,1-step,1,Ridge,352.0,596.939
+Wipro,2022-08,fold0,2022,1-step,1,Ridge,179.0,787.605
+Wipro,2022-09,fold0,2022,1-step,1,Ridge,525.0,319.553
+Mastech Digital,2021-10,fold0,2022,1-step,1,Ridge,450.0,271.12
+Mastech Digital,2021-11,fold0,2022,1-step,1,Ridge,336.0,102.679
+Mastech Digital,2021-12,fold0,2022,1-step,1,Ridge,360.0,182.301
+Mastech Digital,2022-01,fold0,2022,1-step,1,Ridge,630.0,216.475
+Mastech Digital,2022-02,fold0,2022,1-step,1,Ridge,648.0,327.067
+Mastech Digital,2022-03,fold0,2022,1-step,1,Ridge,702.0,440.987
+Mastech Digital,2022-04,fold0,2022,1-step,1,Ridge,690.0,534.344
+Mastech Digital,2022-05,fold0,2022,1-step,1,Ridge,510.0,634.431
+Mastech Digital,2022-06,fold0,2022,1-step,1,Ridge,342.0,719.781
+Mastech Digital,2022-07,fold0,2022,1-step,1,Ridge,420.0,604.222
+Mastech Digital,2022-08,fold0,2022,1-step,1,Ridge,396.0,460.137
+Mastech Digital,2022-09,fold0,2022,1-step,1,Ridge,366.0,284.231
+HCL America,2021-10,fold0,2022,1-step,1,Ridge,191.0,757.292
+HCL America,2021-11,fold0,2022,1-step,1,Ridge,223.0,153.231
+HCL America,2021-12,fold0,2022,1-step,1,Ridge,244.0,255.578
+HCL America,2022-01,fold0,2022,1-step,1,Ridge,303.0,269.327
+HCL America,2022-02,fold0,2022,1-step,1,Ridge,238.0,322.72
+HCL America,2022-03,fold0,2022,1-step,1,Ridge,285.0,436.162
+HCL America,2022-04,fold0,2022,1-step,1,Ridge,213.0,656.019
+HCL America,2022-05,fold0,2022,1-step,1,Ridge,788.0,969.822
+HCL America,2022-06,fold0,2022,1-step,1,Ridge,345.0,1404.508
+HCL America,2022-07,fold0,2022,1-step,1,Ridge,266.0,3865.53
+HCL America,2022-08,fold0,2022,1-step,1,Ridge,228.0,270.741
+HCL America,2022-09,fold0,2022,1-step,1,Ridge,215.0,251.538
+Capgemini America,2021-10,fold0,2022,1-step,1,Ridge,347.0,76.431
+Capgemini America,2021-11,fold0,2022,1-step,1,Ridge,275.0,32.602
+Capgemini America,2021-12,fold0,2022,1-step,1,Ridge,271.0,81.218
+Capgemini America,2022-01,fold0,2022,1-step,1,Ridge,245.0,102.953
+Capgemini America,2022-02,fold0,2022,1-step,1,Ridge,250.0,126.24
+Capgemini America,2022-03,fold0,2022,1-step,1,Ridge,312.0,199.173
+Capgemini America,2022-04,fold0,2022,1-step,1,Ridge,261.0,259.683
+Capgemini America,2022-05,fold0,2022,1-step,1,Ridge,483.0,356.098
+Capgemini America,2022-06,fold0,2022,1-step,1,Ridge,1057.0,569.221
+Capgemini America,2022-07,fold0,2022,1-step,1,Ridge,196.0,280.154
+Capgemini America,2022-08,fold0,2022,1-step,1,Ridge,280.0,183.53
+Capgemini America,2022-09,fold0,2022,1-step,1,Ridge,185.0,188.842
+Accenture,2021-10,fold0,2022,1-step,1,Ridge,225.0,107.935
+Accenture,2021-11,fold0,2022,1-step,1,Ridge,167.0,68.807
+Accenture,2021-12,fold0,2022,1-step,1,Ridge,217.0,136.703
+Accenture,2022-01,fold0,2022,1-step,1,Ridge,190.0,111.941
+Accenture,2022-02,fold0,2022,1-step,1,Ridge,222.0,172.308
+Accenture,2022-03,fold0,2022,1-step,1,Ridge,199.0,238.873
+Accenture,2022-04,fold0,2022,1-step,1,Ridge,293.0,437.074
+Accenture,2022-05,fold0,2022,1-step,1,Ridge,804.0,344.47
+Accenture,2022-06,fold0,2022,1-step,1,Ridge,171.0,392.468
+Accenture,2022-07,fold0,2022,1-step,1,Ridge,151.0,282.636
+Accenture,2022-08,fold0,2022,1-step,1,Ridge,147.0,267.105
+Accenture,2022-09,fold0,2022,1-step,1,Ridge,148.0,155.154
+Compunnel Software,2021-10,fold0,2022,1-step,1,Ridge,212.0,87.46
+Compunnel Software,2021-11,fold0,2022,1-step,1,Ridge,175.0,67.993
+Compunnel Software,2021-12,fold0,2022,1-step,1,Ridge,159.0,72.774
+Compunnel Software,2022-01,fold0,2022,1-step,1,Ridge,159.0,82.49
+Compunnel Software,2022-02,fold0,2022,1-step,1,Ridge,220.0,136.849
+Compunnel Software,2022-03,fold0,2022,1-step,1,Ridge,257.0,228.856
+Compunnel Software,2022-04,fold0,2022,1-step,1,Ridge,201.0,261.155
+Compunnel Software,2022-05,fold0,2022,1-step,1,Ridge,217.0,297.358
+Compunnel Software,2022-06,fold0,2022,1-step,1,Ridge,180.0,318.658
+Compunnel Software,2022-07,fold0,2022,1-step,1,Ridge,156.0,257.9
+Compunnel Software,2022-08,fold0,2022,1-step,1,Ridge,181.0,182.001
+Compunnel Software,2022-09,fold0,2022,1-step,1,Ridge,153.0,131.3
+Tech Mahindra,2021-10,fold0,2022,1-step,1,Ridge,110.0,55.931
+Tech Mahindra,2021-11,fold0,2022,1-step,1,Ridge,82.0,72.87
+Tech Mahindra,2021-12,fold0,2022,1-step,1,Ridge,62.0,37.922
+Tech Mahindra,2022-01,fold0,2022,1-step,1,Ridge,84.0,51.211
+Tech Mahindra,2022-02,fold0,2022,1-step,1,Ridge,53.0,86.248
+Tech Mahindra,2022-03,fold0,2022,1-step,1,Ridge,88.0,122.847
+Tech Mahindra,2022-04,fold0,2022,1-step,1,Ridge,84.0,157.809
+Tech Mahindra,2022-05,fold0,2022,1-step,1,Ridge,395.0,280.887
+Tech Mahindra,2022-06,fold0,2022,1-step,1,Ridge,170.0,311.686
+Tech Mahindra,2022-07,fold0,2022,1-step,1,Ridge,62.0,135.904
+Tech Mahindra,2022-08,fold0,2022,1-step,1,Ridge,68.0,116.925
+Tech Mahindra,2022-09,fold0,2022,1-step,1,Ridge,83.0,100.813
+Infosys,2021-11,fold0,2022,12-step,2,Ridge,4645.0,30.659
+Cognizant,2021-11,fold0,2022,12-step,2,Ridge,734.0,128.429
+Tata Consultancy Services,2021-11,fold0,2022,12-step,2,Ridge,698.0,38.705
+Wipro,2021-11,fold0,2022,12-step,2,Ridge,355.0,9.362
+Mastech Digital,2021-11,fold0,2022,12-step,2,Ridge,336.0,90.797
+HCL America,2021-11,fold0,2022,12-step,2,Ridge,223.0,342.613
+Capgemini America,2021-11,fold0,2022,12-step,2,Ridge,275.0,26.675
+Accenture,2021-11,fold0,2022,12-step,2,Ridge,167.0,59.91
+Compunnel Software,2021-11,fold0,2022,12-step,2,Ridge,175.0,57.738
+Tech Mahindra,2021-11,fold0,2022,12-step,2,Ridge,82.0,63.817
+Infosys,2021-12,fold0,2022,12-step,3,Ridge,7437.0,3288.827
+Cognizant,2021-12,fold0,2022,12-step,3,Ridge,709.0,512.717
+Tata Consultancy Services,2021-12,fold0,2022,12-step,3,Ridge,663.0,335.521
+Wipro,2021-12,fold0,2022,12-step,3,Ridge,817.0,584.882
+Mastech Digital,2021-12,fold0,2022,12-step,3,Ridge,360.0,294.254
+HCL America,2021-12,fold0,2022,12-step,3,Ridge,244.0,710.962
+Capgemini America,2021-12,fold0,2022,12-step,3,Ridge,271.0,138.84
+Accenture,2021-12,fold0,2022,12-step,3,Ridge,217.0,191.066
+Compunnel Software,2021-12,fold0,2022,12-step,3,Ridge,159.0,114.912
+Tech Mahindra,2021-12,fold0,2022,12-step,3,Ridge,62.0,70.598
+Infosys,2022-01,fold0,2022,12-step,4,Ridge,6763.0,8499.088
+Cognizant,2022-01,fold0,2022,12-step,4,Ridge,934.0,483.154
+Tata Consultancy Services,2022-01,fold0,2022,12-step,4,Ridge,877.0,534.701
+Wipro,2022-01,fold0,2022,12-step,4,Ridge,92.0,557.529
+Mastech Digital,2022-01,fold0,2022,12-step,4,Ridge,630.0,327.505
+HCL America,2022-01,fold0,2022,12-step,4,Ridge,303.0,899.664
+Capgemini America,2022-01,fold0,2022,12-step,4,Ridge,245.0,158.77
+Accenture,2022-01,fold0,2022,12-step,4,Ridge,190.0,171.541
+Compunnel Software,2022-01,fold0,2022,12-step,4,Ridge,159.0,125.895
+Tech Mahindra,2022-01,fold0,2022,12-step,4,Ridge,84.0,87.293
+Infosys,2022-02,fold0,2022,12-step,5,Ridge,6351.0,8273.906
+Cognizant,2022-02,fold0,2022,12-step,5,Ridge,768.0,612.547
+Tata Consultancy Services,2022-02,fold0,2022,12-step,5,Ridge,1050.0,699.677
+Wipro,2022-02,fold0,2022,12-step,5,Ridge,144.0,1278.133
+Mastech Digital,2022-02,fold0,2022,12-step,5,Ridge,648.0,397.828
+HCL America,2022-02,fold0,2022,12-step,5,Ridge,238.0,1175.859
+Capgemini America,2022-02,fold0,2022,12-step,5,Ridge,250.0,170.511
+Accenture,2022-02,fold0,2022,12-step,5,Ridge,222.0,216.301
+Compunnel Software,2022-02,fold0,2022,12-step,5,Ridge,220.0,158.804
+Tech Mahindra,2022-02,fold0,2022,12-step,5,Ridge,53.0,107.287
+Infosys,2022-03,fold0,2022,12-step,6,Ridge,7315.0,11263.238
+Cognizant,2022-03,fold0,2022,12-step,6,Ridge,894.0,767.559
+Tata Consultancy Services,2022-03,fold0,2022,12-step,6,Ridge,873.0,1449.975
+Wipro,2022-03,fold0,2022,12-step,6,Ridge,600.0,917.151
+Mastech Digital,2022-03,fold0,2022,12-step,6,Ridge,702.0,455.23
+HCL America,2022-03,fold0,2022,12-step,6,Ridge,285.0,1293.885
+Capgemini America,2022-03,fold0,2022,12-step,6,Ridge,312.0,202.141
+Accenture,2022-03,fold0,2022,12-step,6,Ridge,199.0,233.026
+Compunnel Software,2022-03,fold0,2022,12-step,6,Ridge,257.0,181.383
+Tech Mahindra,2022-03,fold0,2022,12-step,6,Ridge,88.0,122.652
+Infosys,2022-04,fold0,2022,12-step,7,Ridge,39894.0,14783.436
+Cognizant,2022-04,fold0,2022,12-step,7,Ridge,897.0,963.03
+Tata Consultancy Services,2022-04,fold0,2022,12-step,7,Ridge,1597.0,1684.953
+Wipro,2022-04,fold0,2022,12-step,7,Ridge,3767.0,1504.255
+Mastech Digital,2022-04,fold0,2022,12-step,7,Ridge,690.0,496.109
+HCL America,2022-04,fold0,2022,12-step,7,Ridge,213.0,1294.156
+Capgemini America,2022-04,fold0,2022,12-step,7,Ridge,261.0,240.191
+Accenture,2022-04,fold0,2022,12-step,7,Ridge,293.0,335.198
+Compunnel Software,2022-04,fold0,2022,12-step,7,Ridge,201.0,191.506
+Tech Mahindra,2022-04,fold0,2022,12-step,7,Ridge,84.0,138.74
+Infosys,2022-05,fold0,2022,12-step,8,Ridge,9143.0,13859.342
+Cognizant,2022-05,fold0,2022,12-step,8,Ridge,2427.0,1227.049
+Tata Consultancy Services,2022-05,fold0,2022,12-step,8,Ridge,1417.0,1386.553
+Wipro,2022-05,fold0,2022,12-step,8,Ridge,1073.0,1361.007
+Mastech Digital,2022-05,fold0,2022,12-step,8,Ridge,510.0,564.334
+HCL America,2022-05,fold0,2022,12-step,8,Ridge,788.0,2071.843
+Capgemini America,2022-05,fold0,2022,12-step,8,Ridge,483.0,306.437
+Accenture,2022-05,fold0,2022,12-step,8,Ridge,804.0,292.57
+Compunnel Software,2022-05,fold0,2022,12-step,8,Ridge,217.0,220.885
+Tech Mahindra,2022-05,fold0,2022,12-step,8,Ridge,395.0,208.414
+Infosys,2022-06,fold0,2022,12-step,9,Ridge,3044.0,7939.515
+Cognizant,2022-06,fold0,2022,12-step,9,Ridge,1738.0,1109.331
+Tata Consultancy Services,2022-06,fold0,2022,12-step,9,Ridge,1787.0,1114.145
+Wipro,2022-06,fold0,2022,12-step,9,Ridge,421.0,809.605
+Mastech Digital,2022-06,fold0,2022,12-step,9,Ridge,342.0,615.89
+HCL America,2022-06,fold0,2022,12-step,9,Ridge,345.0,3389.638
+Capgemini America,2022-06,fold0,2022,12-step,9,Ridge,1057.0,329.671
+Accenture,2022-06,fold0,2022,12-step,9,Ridge,171.0,315.986
+Compunnel Software,2022-06,fold0,2022,12-step,9,Ridge,180.0,238.344
+Tech Mahindra,2022-06,fold0,2022,12-step,9,Ridge,170.0,185.407
+Infosys,2022-07,fold0,2022,12-step,10,Ridge,513.0,6974.065
+Cognizant,2022-07,fold0,2022,12-step,10,Ridge,817.0,932.268
+Tata Consultancy Services,2022-07,fold0,2022,12-step,10,Ridge,747.0,920.092
+Wipro,2022-07,fold0,2022,12-step,10,Ridge,352.0,1029.526
+Mastech Digital,2022-07,fold0,2022,12-step,10,Ridge,420.0,602.09
+HCL America,2022-07,fold0,2022,12-step,10,Ridge,266.0,1538.436
+Capgemini America,2022-07,fold0,2022,12-step,10,Ridge,196.0,279.533
+Accenture,2022-07,fold0,2022,12-step,10,Ridge,151.0,342.831
+Compunnel Software,2022-07,fold0,2022,12-step,10,Ridge,156.0,238.674
+Tech Mahindra,2022-07,fold0,2022,12-step,10,Ridge,62.0,181.377
+Infosys,2022-08,fold0,2022,12-step,11,Ridge,4605.0,6639.459
+Cognizant,2022-08,fold0,2022,12-step,11,Ridge,1059.0,828.018
+Tata Consultancy Services,2022-08,fold0,2022,12-step,11,Ridge,660.0,1009.606
+Wipro,2022-08,fold0,2022,12-step,11,Ridge,179.0,879.843
+Mastech Digital,2022-08,fold0,2022,12-step,11,Ridge,396.0,499.09
+HCL America,2022-08,fold0,2022,12-step,11,Ridge,228.0,669.946
+Capgemini America,2022-08,fold0,2022,12-step,11,Ridge,280.0,256.159
+Accenture,2022-08,fold0,2022,12-step,11,Ridge,147.0,282.283
+Compunnel Software,2022-08,fold0,2022,12-step,11,Ridge,181.0,185.452
+Tech Mahindra,2022-08,fold0,2022,12-step,11,Ridge,68.0,163.067
+Infosys,2022-09,fold0,2022,12-step,12,Ridge,2792.0,3422.38
+Cognizant,2022-09,fold0,2022,12-step,12,Ridge,1030.0,746.705
+Tata Consultancy Services,2022-09,fold0,2022,12-step,12,Ridge,617.0,820.196
+Wipro,2022-09,fold0,2022,12-step,12,Ridge,525.0,611.531
+Mastech Digital,2022-09,fold0,2022,12-step,12,Ridge,366.0,480.6
+HCL America,2022-09,fold0,2022,12-step,12,Ridge,215.0,815.469
+Capgemini America,2022-09,fold0,2022,12-step,12,Ridge,185.0,283.657
+Accenture,2022-09,fold0,2022,12-step,12,Ridge,148.0,300.167
+Compunnel Software,2022-09,fold0,2022,12-step,12,Ridge,153.0,214.577
+Tech Mahindra,2022-09,fold0,2022,12-step,12,Ridge,83.0,193.381
+Infosys,2021-10,fold0,2022,12-step,1,Lasso,5684.0,1532.729
+Cognizant,2021-10,fold0,2022,12-step,1,Lasso,999.0,249.648
+Tata Consultancy Services,2021-10,fold0,2022,12-step,1,Lasso,761.0,173.082
+Wipro,2021-10,fold0,2022,12-step,1,Lasso,395.0,146.605
+Mastech Digital,2021-10,fold0,2022,12-step,1,Lasso,450.0,256.463
+HCL America,2021-10,fold0,2022,12-step,1,Lasso,191.0,1048.207
+Capgemini America,2021-10,fold0,2022,12-step,1,Lasso,347.0,62.31
+Accenture,2021-10,fold0,2022,12-step,1,Lasso,225.0,98.932
+Compunnel Software,2021-10,fold0,2022,12-step,1,Lasso,212.0,85.468
+Tech Mahindra,2021-10,fold0,2022,12-step,1,Lasso,110.0,49.382
+Infosys,2021-10,fold0,2022,1-step,1,Lasso,5684.0,1532.729
+Infosys,2021-11,fold0,2022,1-step,1,Lasso,4645.0,9.499
+Infosys,2021-12,fold0,2022,1-step,1,Lasso,7437.0,676.245
+Infosys,2022-01,fold0,2022,1-step,1,Lasso,6763.0,5694.254
+Infosys,2022-02,fold0,2022,1-step,1,Lasso,6351.0,4084.541
+Infosys,2022-03,fold0,2022,1-step,1,Lasso,7315.0,6605.678
+Infosys,2022-04,fold0,2022,1-step,1,Lasso,39894.0,13274.306
+Infosys,2022-05,fold0,2022,1-step,1,Lasso,9143.0,29402.402
+Infosys,2022-06,fold0,2022,1-step,1,Lasso,3044.0,9002.133
+Infosys,2022-07,fold0,2022,1-step,1,Lasso,513.0,10626.419
+Infosys,2022-08,fold0,2022,1-step,1,Lasso,4605.0,11275.306
+Infosys,2022-09,fold0,2022,1-step,1,Lasso,2792.0,7683.43
+Cognizant,2021-10,fold0,2022,1-step,1,Lasso,999.0,249.648
+Cognizant,2021-11,fold0,2022,1-step,1,Lasso,734.0,100.2
+Cognizant,2021-12,fold0,2022,1-step,1,Lasso,709.0,275.684
+Cognizant,2022-01,fold0,2022,1-step,1,Lasso,934.0,198.598
+Cognizant,2022-02,fold0,2022,1-step,1,Lasso,768.0,301.068
+Cognizant,2022-03,fold0,2022,1-step,1,Lasso,894.0,460.566
+Cognizant,2022-04,fold0,2022,1-step,1,Lasso,897.0,773.451
+Cognizant,2022-05,fold0,2022,1-step,1,Lasso,2427.0,1383.302
+Cognizant,2022-06,fold0,2022,1-step,1,Lasso,1738.0,1806.838
+Cognizant,2022-07,fold0,2022,1-step,1,Lasso,817.0,882.251
+Cognizant,2022-08,fold0,2022,1-step,1,Lasso,1059.0,623.84
+Cognizant,2022-09,fold0,2022,1-step,1,Lasso,1030.0,458.214
+Tata Consultancy Services,2021-10,fold0,2022,1-step,1,Lasso,761.0,173.082
+Tata Consultancy Services,2021-11,fold0,2022,1-step,1,Lasso,698.0,20.974
+Tata Consultancy Services,2021-12,fold0,2022,1-step,1,Lasso,663.0,66.125
+Tata Consultancy Services,2022-01,fold0,2022,1-step,1,Lasso,877.0,143.051
+Tata Consultancy Services,2022-02,fold0,2022,1-step,1,Lasso,1050.0,260.901
+Tata Consultancy Services,2022-03,fold0,2022,1-step,1,Lasso,873.0,1246.816
+Tata Consultancy Services,2022-04,fold0,2022,1-step,1,Lasso,1597.0,1482.985
+Tata Consultancy Services,2022-05,fold0,2022,1-step,1,Lasso,1417.0,1377.498
+Tata Consultancy Services,2022-06,fold0,2022,1-step,1,Lasso,1787.0,1556.556
+Tata Consultancy Services,2022-07,fold0,2022,1-step,1,Lasso,747.0,585.494
+Tata Consultancy Services,2022-08,fold0,2022,1-step,1,Lasso,660.0,588.053
+Tata Consultancy Services,2022-09,fold0,2022,1-step,1,Lasso,617.0,603.702
+Wipro,2021-10,fold0,2022,1-step,1,Lasso,395.0,146.605
+Wipro,2021-11,fold0,2022,1-step,1,Lasso,355.0,3.031
+Wipro,2021-12,fold0,2022,1-step,1,Lasso,817.0,183.488
+Wipro,2022-01,fold0,2022,1-step,1,Lasso,92.0,160.654
+Wipro,2022-02,fold0,2022,1-step,1,Lasso,144.0,1117.925
+Wipro,2022-03,fold0,2022,1-step,1,Lasso,600.0,779.588
+Wipro,2022-04,fold0,2022,1-step,1,Lasso,3767.0,2101.747
+Wipro,2022-05,fold0,2022,1-step,1,Lasso,1073.0,2926.982
+Wipro,2022-06,fold0,2022,1-step,1,Lasso,421.0,564.029
+Wipro,2022-07,fold0,2022,1-step,1,Lasso,352.0,592.258
+Wipro,2022-08,fold0,2022,1-step,1,Lasso,179.0,928.51
+Wipro,2022-09,fold0,2022,1-step,1,Lasso,525.0,322.032
+Mastech Digital,2021-10,fold0,2022,1-step,1,Lasso,450.0,256.463
+Mastech Digital,2021-11,fold0,2022,1-step,1,Lasso,336.0,72.262
+Mastech Digital,2021-12,fold0,2022,1-step,1,Lasso,360.0,149.018
+Mastech Digital,2022-01,fold0,2022,1-step,1,Lasso,630.0,173.835
+Mastech Digital,2022-02,fold0,2022,1-step,1,Lasso,648.0,267.115
+Mastech Digital,2022-03,fold0,2022,1-step,1,Lasso,702.0,362.852
+Mastech Digital,2022-04,fold0,2022,1-step,1,Lasso,690.0,440.422
+Mastech Digital,2022-05,fold0,2022,1-step,1,Lasso,510.0,546.46
+Mastech Digital,2022-06,fold0,2022,1-step,1,Lasso,342.0,681.93
+Mastech Digital,2022-07,fold0,2022,1-step,1,Lasso,420.0,603.017
+Mastech Digital,2022-08,fold0,2022,1-step,1,Lasso,396.0,460.488
+Mastech Digital,2022-09,fold0,2022,1-step,1,Lasso,366.0,266.151
+HCL America,2021-10,fold0,2022,1-step,1,Lasso,191.0,1048.207
+HCL America,2021-11,fold0,2022,1-step,1,Lasso,223.0,116.594
+HCL America,2021-12,fold0,2022,1-step,1,Lasso,244.0,218.87
+HCL America,2022-01,fold0,2022,1-step,1,Lasso,303.0,215.698
+HCL America,2022-02,fold0,2022,1-step,1,Lasso,238.0,247.699
+HCL America,2022-03,fold0,2022,1-step,1,Lasso,285.0,343.212
+HCL America,2022-04,fold0,2022,1-step,1,Lasso,213.0,557.347
+HCL America,2022-05,fold0,2022,1-step,1,Lasso,788.0,943.542
+HCL America,2022-06,fold0,2022,1-step,1,Lasso,345.0,1540.148
+HCL America,2022-07,fold0,2022,1-step,1,Lasso,266.0,6550.709
+HCL America,2022-08,fold0,2022,1-step,1,Lasso,228.0,301.839
+HCL America,2022-09,fold0,2022,1-step,1,Lasso,215.0,296.329
+Capgemini America,2021-10,fold0,2022,1-step,1,Lasso,347.0,62.31
+Capgemini America,2021-11,fold0,2022,1-step,1,Lasso,275.0,19.497
+Capgemini America,2021-12,fold0,2022,1-step,1,Lasso,271.0,62.563
+Capgemini America,2022-01,fold0,2022,1-step,1,Lasso,245.0,79.108
+Capgemini America,2022-02,fold0,2022,1-step,1,Lasso,250.0,94.902
+Capgemini America,2022-03,fold0,2022,1-step,1,Lasso,312.0,159.703
+Capgemini America,2022-04,fold0,2022,1-step,1,Lasso,261.0,213.604
+Capgemini America,2022-05,fold0,2022,1-step,1,Lasso,483.0,324.832
+Capgemini America,2022-06,fold0,2022,1-step,1,Lasso,1057.0,612.11
+Capgemini America,2022-07,fold0,2022,1-step,1,Lasso,196.0,247.707
+Capgemini America,2022-08,fold0,2022,1-step,1,Lasso,280.0,165.909
+Capgemini America,2022-09,fold0,2022,1-step,1,Lasso,185.0,185.937
+Accenture,2021-10,fold0,2022,1-step,1,Lasso,225.0,98.932
+Accenture,2021-11,fold0,2022,1-step,1,Lasso,167.0,55.028
+Accenture,2021-12,fold0,2022,1-step,1,Lasso,217.0,132.403
+Accenture,2022-01,fold0,2022,1-step,1,Lasso,190.0,94.743
+Accenture,2022-02,fold0,2022,1-step,1,Lasso,222.0,154.035
+Accenture,2022-03,fold0,2022,1-step,1,Lasso,199.0,219.222
+Accenture,2022-04,fold0,2022,1-step,1,Lasso,293.0,470.526
+Accenture,2022-05,fold0,2022,1-step,1,Lasso,804.0,347.03
+Accenture,2022-06,fold0,2022,1-step,1,Lasso,171.0,401.503
+Accenture,2022-07,fold0,2022,1-step,1,Lasso,151.0,299.721
+Accenture,2022-08,fold0,2022,1-step,1,Lasso,147.0,314.503
+Accenture,2022-09,fold0,2022,1-step,1,Lasso,148.0,164.294
+Compunnel Software,2021-10,fold0,2022,1-step,1,Lasso,212.0,85.468
+Compunnel Software,2021-11,fold0,2022,1-step,1,Lasso,175.0,60.402
+Compunnel Software,2021-12,fold0,2022,1-step,1,Lasso,159.0,63.251
+Compunnel Software,2022-01,fold0,2022,1-step,1,Lasso,159.0,69.232
+Compunnel Software,2022-02,fold0,2022,1-step,1,Lasso,220.0,123.104
+Compunnel Software,2022-03,fold0,2022,1-step,1,Lasso,257.0,220.992
+Compunnel Software,2022-04,fold0,2022,1-step,1,Lasso,201.0,248.915
+Compunnel Software,2022-05,fold0,2022,1-step,1,Lasso,217.0,296.629
+Compunnel Software,2022-06,fold0,2022,1-step,1,Lasso,180.0,337.86
+Compunnel Software,2022-07,fold0,2022,1-step,1,Lasso,156.0,278.7
+Compunnel Software,2022-08,fold0,2022,1-step,1,Lasso,181.0,194.822
+Compunnel Software,2022-09,fold0,2022,1-step,1,Lasso,153.0,136.215
+Tech Mahindra,2021-10,fold0,2022,1-step,1,Lasso,110.0,49.382
+Tech Mahindra,2021-11,fold0,2022,1-step,1,Lasso,82.0,71.275
+Tech Mahindra,2021-12,fold0,2022,1-step,1,Lasso,62.0,29.801
+Tech Mahindra,2022-01,fold0,2022,1-step,1,Lasso,84.0,41.53
+Tech Mahindra,2022-02,fold0,2022,1-step,1,Lasso,53.0,74.713
+Tech Mahindra,2022-03,fold0,2022,1-step,1,Lasso,88.0,113.237
+Tech Mahindra,2022-04,fold0,2022,1-step,1,Lasso,84.0,149.082
+Tech Mahindra,2022-05,fold0,2022,1-step,1,Lasso,395.0,320.567
+Tech Mahindra,2022-06,fold0,2022,1-step,1,Lasso,170.0,364.262
+Tech Mahindra,2022-07,fold0,2022,1-step,1,Lasso,62.0,134.933
+Tech Mahindra,2022-08,fold0,2022,1-step,1,Lasso,68.0,128.135
+Tech Mahindra,2022-09,fold0,2022,1-step,1,Lasso,83.0,114.124
+Infosys,2021-11,fold0,2022,12-step,2,Lasso,4645.0,10.934
+Cognizant,2021-11,fold0,2022,12-step,2,Lasso,734.0,99.975
+Tata Consultancy Services,2021-11,fold0,2022,12-step,2,Lasso,698.0,22.635
+Wipro,2021-11,fold0,2022,12-step,2,Lasso,355.0,3.25
+Mastech Digital,2021-11,fold0,2022,12-step,2,Lasso,336.0,70.782
+HCL America,2021-11,fold0,2022,12-step,2,Lasso,223.0,581.662
+Capgemini America,2021-11,fold0,2022,12-step,2,Lasso,275.0,18.909
+Accenture,2021-11,fold0,2022,12-step,2,Lasso,167.0,49.986
+Compunnel Software,2021-11,fold0,2022,12-step,2,Lasso,175.0,53.649
+Tech Mahindra,2021-11,fold0,2022,12-step,2,Lasso,82.0,57.405
+Infosys,2021-12,fold0,2022,12-step,3,Lasso,7437.0,5266.264
+Cognizant,2021-12,fold0,2022,12-step,3,Lasso,709.0,444.278
+Tata Consultancy Services,2021-12,fold0,2022,12-step,3,Lasso,663.0,349.47
+Wipro,2021-12,fold0,2022,12-step,3,Lasso,817.0,630.868
+Mastech Digital,2021-12,fold0,2022,12-step,3,Lasso,360.0,256.543
+HCL America,2021-12,fold0,2022,12-step,3,Lasso,244.0,493.578
+Capgemini America,2021-12,fold0,2022,12-step,3,Lasso,271.0,123.051
+Accenture,2021-12,fold0,2022,12-step,3,Lasso,217.0,173.813
+Compunnel Software,2021-12,fold0,2022,12-step,3,Lasso,159.0,110.226
+Tech Mahindra,2021-12,fold0,2022,12-step,3,Lasso,62.0,66.924
+Infosys,2022-01,fold0,2022,12-step,4,Lasso,6763.0,10380.202
+Cognizant,2022-01,fold0,2022,12-step,4,Lasso,934.0,453.747
+Tata Consultancy Services,2022-01,fold0,2022,12-step,4,Lasso,877.0,547.092
+Wipro,2022-01,fold0,2022,12-step,4,Lasso,92.0,715.466
+Mastech Digital,2022-01,fold0,2022,12-step,4,Lasso,630.0,290.795
+HCL America,2022-01,fold0,2022,12-step,4,Lasso,303.0,592.057
+Capgemini America,2022-01,fold0,2022,12-step,4,Lasso,245.0,138.627
+Accenture,2022-01,fold0,2022,12-step,4,Lasso,190.0,168.352
+Compunnel Software,2022-01,fold0,2022,12-step,4,Lasso,159.0,136.31
+Tech Mahindra,2022-01,fold0,2022,12-step,4,Lasso,84.0,84.577
+Infosys,2022-02,fold0,2022,12-step,5,Lasso,6351.0,11232.673
+Cognizant,2022-02,fold0,2022,12-step,5,Lasso,768.0,567.502
+Tata Consultancy Services,2022-02,fold0,2022,12-step,5,Lasso,1050.0,739.82
+Wipro,2022-02,fold0,2022,12-step,5,Lasso,144.0,1132.41
+Mastech Digital,2022-02,fold0,2022,12-step,5,Lasso,648.0,362.098
+HCL America,2022-02,fold0,2022,12-step,5,Lasso,238.0,972.037
+Capgemini America,2022-02,fold0,2022,12-step,5,Lasso,250.0,158.699
+Accenture,2022-02,fold0,2022,12-step,5,Lasso,222.0,203.315
+Compunnel Software,2022-02,fold0,2022,12-step,5,Lasso,220.0,163.687
+Tech Mahindra,2022-02,fold0,2022,12-step,5,Lasso,53.0,105.479
+Infosys,2022-03,fold0,2022,12-step,6,Lasso,7315.0,16461.27
+Cognizant,2022-03,fold0,2022,12-step,6,Lasso,894.0,652.088
+Tata Consultancy Services,2022-03,fold0,2022,12-step,6,Lasso,873.0,1303.792
+Wipro,2022-03,fold0,2022,12-step,6,Lasso,600.0,1000.355
+Mastech Digital,2022-03,fold0,2022,12-step,6,Lasso,702.0,397.348
+HCL America,2022-03,fold0,2022,12-step,6,Lasso,285.0,1006.948
+Capgemini America,2022-03,fold0,2022,12-step,6,Lasso,312.0,186.287
+Accenture,2022-03,fold0,2022,12-step,6,Lasso,199.0,207.521
+Compunnel Software,2022-03,fold0,2022,12-step,6,Lasso,257.0,164.872
+Tech Mahindra,2022-03,fold0,2022,12-step,6,Lasso,88.0,120.552
+Infosys,2022-04,fold0,2022,12-step,7,Lasso,39894.0,23339.373
+Cognizant,2022-04,fold0,2022,12-step,7,Lasso,897.0,800.857
+Tata Consultancy Services,2022-04,fold0,2022,12-step,7,Lasso,1597.0,1666.905
+Wipro,2022-04,fold0,2022,12-step,7,Lasso,3767.0,1535.241
+Mastech Digital,2022-04,fold0,2022,12-step,7,Lasso,690.0,448.169
+HCL America,2022-04,fold0,2022,12-step,7,Lasso,213.0,1110.993
+Capgemini America,2022-04,fold0,2022,12-step,7,Lasso,261.0,230.615
+Accenture,2022-04,fold0,2022,12-step,7,Lasso,293.0,278.624
+Compunnel Software,2022-04,fold0,2022,12-step,7,Lasso,201.0,182.053
+Tech Mahindra,2022-04,fold0,2022,12-step,7,Lasso,84.0,143.946
+Infosys,2022-05,fold0,2022,12-step,8,Lasso,9143.0,23792.326
+Cognizant,2022-05,fold0,2022,12-step,8,Lasso,2427.0,986.276
+Tata Consultancy Services,2022-05,fold0,2022,12-step,8,Lasso,1417.0,1271.337
+Wipro,2022-05,fold0,2022,12-step,8,Lasso,1073.0,1361.211
+Mastech Digital,2022-05,fold0,2022,12-step,8,Lasso,510.0,507.527
+HCL America,2022-05,fold0,2022,12-step,8,Lasso,788.0,1993.851
+Capgemini America,2022-05,fold0,2022,12-step,8,Lasso,483.0,268.188
+Accenture,2022-05,fold0,2022,12-step,8,Lasso,804.0,229.564
+Compunnel Software,2022-05,fold0,2022,12-step,8,Lasso,217.0,200.711
+Tech Mahindra,2022-05,fold0,2022,12-step,8,Lasso,395.0,187.387
+Infosys,2022-06,fold0,2022,12-step,9,Lasso,3044.0,14235.12
+Cognizant,2022-06,fold0,2022,12-step,9,Lasso,1738.0,912.52
+Tata Consultancy Services,2022-06,fold0,2022,12-step,9,Lasso,1787.0,1040.813
+Wipro,2022-06,fold0,2022,12-step,9,Lasso,421.0,922.148
+Mastech Digital,2022-06,fold0,2022,12-step,9,Lasso,342.0,529.523
+HCL America,2022-06,fold0,2022,12-step,9,Lasso,345.0,4113.692
+Capgemini America,2022-06,fold0,2022,12-step,9,Lasso,1057.0,267.204
+Accenture,2022-06,fold0,2022,12-step,9,Lasso,171.0,262.993
+Compunnel Software,2022-06,fold0,2022,12-step,9,Lasso,180.0,214.07
+Tech Mahindra,2022-06,fold0,2022,12-step,9,Lasso,170.0,163.71
+Infosys,2022-07,fold0,2022,12-step,10,Lasso,513.0,15191.001
+Cognizant,2022-07,fold0,2022,12-step,10,Lasso,817.0,760.378
+Tata Consultancy Services,2022-07,fold0,2022,12-step,10,Lasso,747.0,894.913
+Wipro,2022-07,fold0,2022,12-step,10,Lasso,352.0,1332.474
+Mastech Digital,2022-07,fold0,2022,12-step,10,Lasso,420.0,450.215
+HCL America,2022-07,fold0,2022,12-step,10,Lasso,266.0,912.373
+Capgemini America,2022-07,fold0,2022,12-step,10,Lasso,196.0,163.124
+Accenture,2022-07,fold0,2022,12-step,10,Lasso,151.0,262.067
+Compunnel Software,2022-07,fold0,2022,12-step,10,Lasso,156.0,197.787
+Tech Mahindra,2022-07,fold0,2022,12-step,10,Lasso,62.0,109.284
+Infosys,2022-08,fold0,2022,12-step,11,Lasso,4605.0,14219.619
+Cognizant,2022-08,fold0,2022,12-step,11,Lasso,1059.0,592.714
+Tata Consultancy Services,2022-08,fold0,2022,12-step,11,Lasso,660.0,1131.6
+Wipro,2022-08,fold0,2022,12-step,11,Lasso,179.0,1170.52
+Mastech Digital,2022-08,fold0,2022,12-step,11,Lasso,396.0,364.694
+HCL America,2022-08,fold0,2022,12-step,11,Lasso,228.0,471.563
+Capgemini America,2022-08,fold0,2022,12-step,11,Lasso,280.0,217.437
+Accenture,2022-08,fold0,2022,12-step,11,Lasso,147.0,221.619
+Compunnel Software,2022-08,fold0,2022,12-step,11,Lasso,181.0,154.282
+Tech Mahindra,2022-08,fold0,2022,12-step,11,Lasso,68.0,145.791
+Infosys,2022-09,fold0,2022,12-step,12,Lasso,2792.0,11615.8
+Cognizant,2022-09,fold0,2022,12-step,12,Lasso,1030.0,530.441
+Tata Consultancy Services,2022-09,fold0,2022,12-step,12,Lasso,617.0,1139.092
+Wipro,2022-09,fold0,2022,12-step,12,Lasso,525.0,647.253
+Mastech Digital,2022-09,fold0,2022,12-step,12,Lasso,366.0,371.335
+HCL America,2022-09,fold0,2022,12-step,12,Lasso,215.0,803.332
+Capgemini America,2022-09,fold0,2022,12-step,12,Lasso,185.0,221.242
+Accenture,2022-09,fold0,2022,12-step,12,Lasso,148.0,201.122
+Compunnel Software,2022-09,fold0,2022,12-step,12,Lasso,153.0,168.704
+Tech Mahindra,2022-09,fold0,2022,12-step,12,Lasso,83.0,153.339
+Infosys,2021-10,fold0,2022,12-step,1,Gradient Boosting,5684.0,4189.423
+Cognizant,2021-10,fold0,2022,12-step,1,Gradient Boosting,999.0,655.169
+Tata Consultancy Services,2021-10,fold0,2022,12-step,1,Gradient Boosting,761.0,354.276
+Wipro,2021-10,fold0,2022,12-step,1,Gradient Boosting,395.0,174.575
+Mastech Digital,2021-10,fold0,2022,12-step,1,Gradient Boosting,450.0,468.852
+HCL America,2021-10,fold0,2022,12-step,1,Gradient Boosting,191.0,606.705
+Capgemini America,2021-10,fold0,2022,12-step,1,Gradient Boosting,347.0,175.9
+Accenture,2021-10,fold0,2022,12-step,1,Gradient Boosting,225.0,210.757
+Compunnel Software,2021-10,fold0,2022,12-step,1,Gradient Boosting,212.0,155.276
+Tech Mahindra,2021-10,fold0,2022,12-step,1,Gradient Boosting,110.0,136.369
+Infosys,2021-10,fold0,2022,1-step,1,Gradient Boosting,5684.0,4189.423
+Infosys,2021-11,fold0,2022,1-step,1,Gradient Boosting,4645.0,16.639
+Infosys,2021-12,fold0,2022,1-step,1,Gradient Boosting,7437.0,1115.893
+Infosys,2022-01,fold0,2022,1-step,1,Gradient Boosting,6763.0,1785.36
+Infosys,2022-02,fold0,2022,1-step,1,Gradient Boosting,6351.0,7137.752
+Infosys,2022-03,fold0,2022,1-step,1,Gradient Boosting,7315.0,8616.602
+Infosys,2022-04,fold0,2022,1-step,1,Gradient Boosting,39894.0,10015.624
+Infosys,2022-05,fold0,2022,1-step,1,Gradient Boosting,9143.0,10984.911
+Infosys,2022-06,fold0,2022,1-step,1,Gradient Boosting,3044.0,7453.319
+Infosys,2022-07,fold0,2022,1-step,1,Gradient Boosting,513.0,5605.045
+Infosys,2022-08,fold0,2022,1-step,1,Gradient Boosting,4605.0,2216.295
+Infosys,2022-09,fold0,2022,1-step,1,Gradient Boosting,2792.0,4107.825
+Cognizant,2021-10,fold0,2022,1-step,1,Gradient Boosting,999.0,655.169
+Cognizant,2021-11,fold0,2022,1-step,1,Gradient Boosting,734.0,73.892
+Cognizant,2021-12,fold0,2022,1-step,1,Gradient Boosting,709.0,362.62
+Cognizant,2022-01,fold0,2022,1-step,1,Gradient Boosting,934.0,338.534
+Cognizant,2022-02,fold0,2022,1-step,1,Gradient Boosting,768.0,769.127
+Cognizant,2022-03,fold0,2022,1-step,1,Gradient Boosting,894.0,904.46
+Cognizant,2022-04,fold0,2022,1-step,1,Gradient Boosting,897.0,1149.174
+Cognizant,2022-05,fold0,2022,1-step,1,Gradient Boosting,2427.0,1184.761
+Cognizant,2022-06,fold0,2022,1-step,1,Gradient Boosting,1738.0,1179.861
+Cognizant,2022-07,fold0,2022,1-step,1,Gradient Boosting,817.0,816.663
+Cognizant,2022-08,fold0,2022,1-step,1,Gradient Boosting,1059.0,967.999
+Cognizant,2022-09,fold0,2022,1-step,1,Gradient Boosting,1030.0,967.999
+Tata Consultancy Services,2021-10,fold0,2022,1-step,1,Gradient Boosting,761.0,354.276
+Tata Consultancy Services,2021-11,fold0,2022,1-step,1,Gradient Boosting,698.0,28.014
+Tata Consultancy Services,2021-12,fold0,2022,1-step,1,Gradient Boosting,663.0,98.916
+Tata Consultancy Services,2022-01,fold0,2022,1-step,1,Gradient Boosting,877.0,507.399
+Tata Consultancy Services,2022-02,fold0,2022,1-step,1,Gradient Boosting,1050.0,550.176
+Tata Consultancy Services,2022-03,fold0,2022,1-step,1,Gradient Boosting,873.0,1136.125
+Tata Consultancy Services,2022-04,fold0,2022,1-step,1,Gradient Boosting,1597.0,1164.549
+Tata Consultancy Services,2022-05,fold0,2022,1-step,1,Gradient Boosting,1417.0,1111.551
+Tata Consultancy Services,2022-06,fold0,2022,1-step,1,Gradient Boosting,1787.0,976.733
+Tata Consultancy Services,2022-07,fold0,2022,1-step,1,Gradient Boosting,747.0,590.079
+Tata Consultancy Services,2022-08,fold0,2022,1-step,1,Gradient Boosting,660.0,784.087
+Tata Consultancy Services,2022-09,fold0,2022,1-step,1,Gradient Boosting,617.0,939.264
+Wipro,2021-10,fold0,2022,1-step,1,Gradient Boosting,395.0,174.575
+Wipro,2021-11,fold0,2022,1-step,1,Gradient Boosting,355.0,58.049
+Wipro,2021-12,fold0,2022,1-step,1,Gradient Boosting,817.0,296.43
+Wipro,2022-01,fold0,2022,1-step,1,Gradient Boosting,92.0,263.668
+Wipro,2022-02,fold0,2022,1-step,1,Gradient Boosting,144.0,322.797
+Wipro,2022-03,fold0,2022,1-step,1,Gradient Boosting,600.0,495.961
+Wipro,2022-04,fold0,2022,1-step,1,Gradient Boosting,3767.0,878.328
+Wipro,2022-05,fold0,2022,1-step,1,Gradient Boosting,1073.0,1304.983
+Wipro,2022-06,fold0,2022,1-step,1,Gradient Boosting,421.0,455.052
+Wipro,2022-07,fold0,2022,1-step,1,Gradient Boosting,352.0,578.076
+Wipro,2022-08,fold0,2022,1-step,1,Gradient Boosting,179.0,678.615
+Wipro,2022-09,fold0,2022,1-step,1,Gradient Boosting,525.0,295.424
+Mastech Digital,2021-10,fold0,2022,1-step,1,Gradient Boosting,450.0,468.852
+Mastech Digital,2021-11,fold0,2022,1-step,1,Gradient Boosting,336.0,73.367
+Mastech Digital,2021-12,fold0,2022,1-step,1,Gradient Boosting,360.0,220.077
+Mastech Digital,2022-01,fold0,2022,1-step,1,Gradient Boosting,630.0,229.453
+Mastech Digital,2022-02,fold0,2022,1-step,1,Gradient Boosting,648.0,324.845
+Mastech Digital,2022-03,fold0,2022,1-step,1,Gradient Boosting,702.0,373.729
+Mastech Digital,2022-04,fold0,2022,1-step,1,Gradient Boosting,690.0,399.224
+Mastech Digital,2022-05,fold0,2022,1-step,1,Gradient Boosting,510.0,420.665
+Mastech Digital,2022-06,fold0,2022,1-step,1,Gradient Boosting,342.0,465.941
+Mastech Digital,2022-07,fold0,2022,1-step,1,Gradient Boosting,420.0,408.706
+Mastech Digital,2022-08,fold0,2022,1-step,1,Gradient Boosting,396.0,276.822
+Mastech Digital,2022-09,fold0,2022,1-step,1,Gradient Boosting,366.0,368.49
+HCL America,2021-10,fold0,2022,1-step,1,Gradient Boosting,191.0,606.705
+HCL America,2021-11,fold0,2022,1-step,1,Gradient Boosting,223.0,68.091
+HCL America,2021-12,fold0,2022,1-step,1,Gradient Boosting,244.0,281.694
+HCL America,2022-01,fold0,2022,1-step,1,Gradient Boosting,303.0,258.712
+HCL America,2022-02,fold0,2022,1-step,1,Gradient Boosting,238.0,284.053
+HCL America,2022-03,fold0,2022,1-step,1,Gradient Boosting,285.0,308.418
+HCL America,2022-04,fold0,2022,1-step,1,Gradient Boosting,213.0,443.197
+HCL America,2022-05,fold0,2022,1-step,1,Gradient Boosting,788.0,514.414
+HCL America,2022-06,fold0,2022,1-step,1,Gradient Boosting,345.0,707.988
+HCL America,2022-07,fold0,2022,1-step,1,Gradient Boosting,266.0,836.454
+HCL America,2022-08,fold0,2022,1-step,1,Gradient Boosting,228.0,314.86
+HCL America,2022-09,fold0,2022,1-step,1,Gradient Boosting,215.0,319.194
+Capgemini America,2021-10,fold0,2022,1-step,1,Gradient Boosting,347.0,175.9
+Capgemini America,2021-11,fold0,2022,1-step,1,Gradient Boosting,275.0,91.693
+Capgemini America,2021-12,fold0,2022,1-step,1,Gradient Boosting,271.0,177.896
+Capgemini America,2022-01,fold0,2022,1-step,1,Gradient Boosting,245.0,177.103
+Capgemini America,2022-02,fold0,2022,1-step,1,Gradient Boosting,250.0,196.883
+Capgemini America,2022-03,fold0,2022,1-step,1,Gradient Boosting,312.0,239.611
+Capgemini America,2022-04,fold0,2022,1-step,1,Gradient Boosting,261.0,246.237
+Capgemini America,2022-05,fold0,2022,1-step,1,Gradient Boosting,483.0,301.506
+Capgemini America,2022-06,fold0,2022,1-step,1,Gradient Boosting,1057.0,529.802
+Capgemini America,2022-07,fold0,2022,1-step,1,Gradient Boosting,196.0,290.928
+Capgemini America,2022-08,fold0,2022,1-step,1,Gradient Boosting,280.0,70.34
+Capgemini America,2022-09,fold0,2022,1-step,1,Gradient Boosting,185.0,259.659
+Accenture,2021-10,fold0,2022,1-step,1,Gradient Boosting,225.0,210.757
+Accenture,2021-11,fold0,2022,1-step,1,Gradient Boosting,167.0,64.476
+Accenture,2021-12,fold0,2022,1-step,1,Gradient Boosting,217.0,207.566
+Accenture,2022-01,fold0,2022,1-step,1,Gradient Boosting,190.0,180.428
+Accenture,2022-02,fold0,2022,1-step,1,Gradient Boosting,222.0,236.156
+Accenture,2022-03,fold0,2022,1-step,1,Gradient Boosting,199.0,255.062
+Accenture,2022-04,fold0,2022,1-step,1,Gradient Boosting,293.0,304.749
+Accenture,2022-05,fold0,2022,1-step,1,Gradient Boosting,804.0,435.342
+Accenture,2022-06,fold0,2022,1-step,1,Gradient Boosting,171.0,338.551
+Accenture,2022-07,fold0,2022,1-step,1,Gradient Boosting,151.0,84.893
+Accenture,2022-08,fold0,2022,1-step,1,Gradient Boosting,147.0,284.611
+Accenture,2022-09,fold0,2022,1-step,1,Gradient Boosting,148.0,376.777
+Compunnel Software,2021-10,fold0,2022,1-step,1,Gradient Boosting,212.0,155.276
+Compunnel Software,2021-11,fold0,2022,1-step,1,Gradient Boosting,175.0,64.29
+Compunnel Software,2021-12,fold0,2022,1-step,1,Gradient Boosting,159.0,145.65
+Compunnel Software,2022-01,fold0,2022,1-step,1,Gradient Boosting,159.0,122.345
+Compunnel Software,2022-02,fold0,2022,1-step,1,Gradient Boosting,220.0,173.812
+Compunnel Software,2022-03,fold0,2022,1-step,1,Gradient Boosting,257.0,214.817
+Compunnel Software,2022-04,fold0,2022,1-step,1,Gradient Boosting,201.0,186.917
+Compunnel Software,2022-05,fold0,2022,1-step,1,Gradient Boosting,217.0,192.946
+Compunnel Software,2022-06,fold0,2022,1-step,1,Gradient Boosting,180.0,214.408
+Compunnel Software,2022-07,fold0,2022,1-step,1,Gradient Boosting,156.0,206.08
+Compunnel Software,2022-08,fold0,2022,1-step,1,Gradient Boosting,181.0,180.108
+Compunnel Software,2022-09,fold0,2022,1-step,1,Gradient Boosting,153.0,176.938
+Tech Mahindra,2021-10,fold0,2022,1-step,1,Gradient Boosting,110.0,136.369
+Tech Mahindra,2021-11,fold0,2022,1-step,1,Gradient Boosting,82.0,90.553
+Tech Mahindra,2021-12,fold0,2022,1-step,1,Gradient Boosting,62.0,114.387
+Tech Mahindra,2022-01,fold0,2022,1-step,1,Gradient Boosting,84.0,131.009
+Tech Mahindra,2022-02,fold0,2022,1-step,1,Gradient Boosting,53.0,136.655
+Tech Mahindra,2022-03,fold0,2022,1-step,1,Gradient Boosting,88.0,178.177
+Tech Mahindra,2022-04,fold0,2022,1-step,1,Gradient Boosting,84.0,151.722
+Tech Mahindra,2022-05,fold0,2022,1-step,1,Gradient Boosting,395.0,254.392
+Tech Mahindra,2022-06,fold0,2022,1-step,1,Gradient Boosting,170.0,284.72
+Tech Mahindra,2022-07,fold0,2022,1-step,1,Gradient Boosting,62.0,168.391
+Tech Mahindra,2022-08,fold0,2022,1-step,1,Gradient Boosting,68.0,134.452
+Tech Mahindra,2022-09,fold0,2022,1-step,1,Gradient Boosting,83.0,178.701
+Infosys,2021-11,fold0,2022,12-step,2,Gradient Boosting,4645.0,33.953
+Cognizant,2021-11,fold0,2022,12-step,2,Gradient Boosting,734.0,23.785
+Tata Consultancy Services,2021-11,fold0,2022,12-step,2,Gradient Boosting,698.0,10.313
+Wipro,2021-11,fold0,2022,12-step,2,Gradient Boosting,355.0,44.898
+Mastech Digital,2021-11,fold0,2022,12-step,2,Gradient Boosting,336.0,77.311
+HCL America,2021-11,fold0,2022,12-step,2,Gradient Boosting,223.0,94.236
+Capgemini America,2021-11,fold0,2022,12-step,2,Gradient Boosting,275.0,134.796
+Accenture,2021-11,fold0,2022,12-step,2,Gradient Boosting,167.0,97.31
+Compunnel Software,2021-11,fold0,2022,12-step,2,Gradient Boosting,175.0,93.783
+Tech Mahindra,2021-11,fold0,2022,12-step,2,Gradient Boosting,82.0,110.46
+Infosys,2021-12,fold0,2022,12-step,3,Gradient Boosting,7437.0,3944.347
+Cognizant,2021-12,fold0,2022,12-step,3,Gradient Boosting,709.0,659.413
+Tata Consultancy Services,2021-12,fold0,2022,12-step,3,Gradient Boosting,663.0,290.661
+Wipro,2021-12,fold0,2022,12-step,3,Gradient Boosting,817.0,335.55
+Mastech Digital,2021-12,fold0,2022,12-step,3,Gradient Boosting,360.0,290.244
+HCL America,2021-12,fold0,2022,12-step,3,Gradient Boosting,244.0,311.013
+Capgemini America,2021-12,fold0,2022,12-step,3,Gradient Boosting,271.0,166.428
+Accenture,2021-12,fold0,2022,12-step,3,Gradient Boosting,217.0,220.681
+Compunnel Software,2021-12,fold0,2022,12-step,3,Gradient Boosting,159.0,136.856
+Tech Mahindra,2021-12,fold0,2022,12-step,3,Gradient Boosting,62.0,113.112
+Infosys,2022-01,fold0,2022,12-step,4,Gradient Boosting,6763.0,5479.875
+Cognizant,2022-01,fold0,2022,12-step,4,Gradient Boosting,934.0,599.987
+Tata Consultancy Services,2022-01,fold0,2022,12-step,4,Gradient Boosting,877.0,822.982
+Wipro,2022-01,fold0,2022,12-step,4,Gradient Boosting,92.0,472.579
+Mastech Digital,2022-01,fold0,2022,12-step,4,Gradient Boosting,630.0,264.674
+HCL America,2022-01,fold0,2022,12-step,4,Gradient Boosting,303.0,504.298
+Capgemini America,2022-01,fold0,2022,12-step,4,Gradient Boosting,245.0,178.908
+Accenture,2022-01,fold0,2022,12-step,4,Gradient Boosting,190.0,184.372
+Compunnel Software,2022-01,fold0,2022,12-step,4,Gradient Boosting,159.0,146.142
+Tech Mahindra,2022-01,fold0,2022,12-step,4,Gradient Boosting,84.0,137.585
+Infosys,2022-02,fold0,2022,12-step,5,Gradient Boosting,6351.0,7090.654
+Cognizant,2022-02,fold0,2022,12-step,5,Gradient Boosting,768.0,1011.667
+Tata Consultancy Services,2022-02,fold0,2022,12-step,5,Gradient Boosting,1050.0,1080.577
+Wipro,2022-02,fold0,2022,12-step,5,Gradient Boosting,144.0,1496.969
+Mastech Digital,2022-02,fold0,2022,12-step,5,Gradient Boosting,648.0,423.66
+HCL America,2022-02,fold0,2022,12-step,5,Gradient Boosting,238.0,782.589
+Capgemini America,2022-02,fold0,2022,12-step,5,Gradient Boosting,250.0,220.302
+Accenture,2022-02,fold0,2022,12-step,5,Gradient Boosting,222.0,433.825
+Compunnel Software,2022-02,fold0,2022,12-step,5,Gradient Boosting,220.0,177.854
+Tech Mahindra,2022-02,fold0,2022,12-step,5,Gradient Boosting,53.0,158.447
+Infosys,2022-03,fold0,2022,12-step,6,Gradient Boosting,7315.0,8359.245
+Cognizant,2022-03,fold0,2022,12-step,6,Gradient Boosting,894.0,1346.073
+Tata Consultancy Services,2022-03,fold0,2022,12-step,6,Gradient Boosting,873.0,1797.959
+Wipro,2022-03,fold0,2022,12-step,6,Gradient Boosting,600.0,1514.45
+Mastech Digital,2022-03,fold0,2022,12-step,6,Gradient Boosting,702.0,415.493
+HCL America,2022-03,fold0,2022,12-step,6,Gradient Boosting,285.0,1531.113
+Capgemini America,2022-03,fold0,2022,12-step,6,Gradient Boosting,312.0,176.247
+Accenture,2022-03,fold0,2022,12-step,6,Gradient Boosting,199.0,274.292
+Compunnel Software,2022-03,fold0,2022,12-step,6,Gradient Boosting,257.0,173.228
+Tech Mahindra,2022-03,fold0,2022,12-step,6,Gradient Boosting,88.0,177.724
+Infosys,2022-04,fold0,2022,12-step,7,Gradient Boosting,39894.0,10802.78
+Cognizant,2022-04,fold0,2022,12-step,7,Gradient Boosting,897.0,1690.027
+Tata Consultancy Services,2022-04,fold0,2022,12-step,7,Gradient Boosting,1597.0,1785.437
+Wipro,2022-04,fold0,2022,12-step,7,Gradient Boosting,3767.0,1334.097
+Mastech Digital,2022-04,fold0,2022,12-step,7,Gradient Boosting,690.0,679.144
+HCL America,2022-04,fold0,2022,12-step,7,Gradient Boosting,213.0,2991.124
+Capgemini America,2022-04,fold0,2022,12-step,7,Gradient Boosting,261.0,264.711
+Accenture,2022-04,fold0,2022,12-step,7,Gradient Boosting,293.0,373.937
+Compunnel Software,2022-04,fold0,2022,12-step,7,Gradient Boosting,201.0,179.343
+Tech Mahindra,2022-04,fold0,2022,12-step,7,Gradient Boosting,84.0,146.667
+Infosys,2022-05,fold0,2022,12-step,8,Gradient Boosting,9143.0,9501.519
+Cognizant,2022-05,fold0,2022,12-step,8,Gradient Boosting,2427.0,1993.335
+Tata Consultancy Services,2022-05,fold0,2022,12-step,8,Gradient Boosting,1417.0,2007.685
+Wipro,2022-05,fold0,2022,12-step,8,Gradient Boosting,1073.0,1658.093
+Mastech Digital,2022-05,fold0,2022,12-step,8,Gradient Boosting,510.0,533.879
+HCL America,2022-05,fold0,2022,12-step,8,Gradient Boosting,788.0,1110.706
+Capgemini America,2022-05,fold0,2022,12-step,8,Gradient Boosting,483.0,265.545
+Accenture,2022-05,fold0,2022,12-step,8,Gradient Boosting,804.0,254.499
+Compunnel Software,2022-05,fold0,2022,12-step,8,Gradient Boosting,217.0,183.033
+Tech Mahindra,2022-05,fold0,2022,12-step,8,Gradient Boosting,395.0,207.251
+Infosys,2022-06,fold0,2022,12-step,9,Gradient Boosting,3044.0,4287.023
+Cognizant,2022-06,fold0,2022,12-step,9,Gradient Boosting,1738.0,1523.47
+Tata Consultancy Services,2022-06,fold0,2022,12-step,9,Gradient Boosting,1787.0,947.66
+Wipro,2022-06,fold0,2022,12-step,9,Gradient Boosting,421.0,458.483
+Mastech Digital,2022-06,fold0,2022,12-step,9,Gradient Boosting,342.0,425.801
+HCL America,2022-06,fold0,2022,12-step,9,Gradient Boosting,345.0,1672.624
+Capgemini America,2022-06,fold0,2022,12-step,9,Gradient Boosting,1057.0,259.597
+Accenture,2022-06,fold0,2022,12-step,9,Gradient Boosting,171.0,201.128
+Compunnel Software,2022-06,fold0,2022,12-step,9,Gradient Boosting,180.0,185.941
+Tech Mahindra,2022-06,fold0,2022,12-step,9,Gradient Boosting,170.0,181.235
+Infosys,2022-07,fold0,2022,12-step,10,Gradient Boosting,513.0,5434.729
+Cognizant,2022-07,fold0,2022,12-step,10,Gradient Boosting,817.0,1129.734
+Tata Consultancy Services,2022-07,fold0,2022,12-step,10,Gradient Boosting,747.0,955.028
+Wipro,2022-07,fold0,2022,12-step,10,Gradient Boosting,352.0,977.53
+Mastech Digital,2022-07,fold0,2022,12-step,10,Gradient Boosting,420.0,356.835
+HCL America,2022-07,fold0,2022,12-step,10,Gradient Boosting,266.0,1435.799
+Capgemini America,2022-07,fold0,2022,12-step,10,Gradient Boosting,196.0,199.18
+Accenture,2022-07,fold0,2022,12-step,10,Gradient Boosting,151.0,533.805
+Compunnel Software,2022-07,fold0,2022,12-step,10,Gradient Boosting,156.0,171.934
+Tech Mahindra,2022-07,fold0,2022,12-step,10,Gradient Boosting,62.0,169.979
+Infosys,2022-08,fold0,2022,12-step,11,Gradient Boosting,4605.0,4859.334
+Cognizant,2022-08,fold0,2022,12-step,11,Gradient Boosting,1059.0,1197.899
+Tata Consultancy Services,2022-08,fold0,2022,12-step,11,Gradient Boosting,660.0,1244.824
+Wipro,2022-08,fold0,2022,12-step,11,Gradient Boosting,179.0,952.101
+Mastech Digital,2022-08,fold0,2022,12-step,11,Gradient Boosting,396.0,430.808
+HCL America,2022-08,fold0,2022,12-step,11,Gradient Boosting,228.0,712.7
+Capgemini America,2022-08,fold0,2022,12-step,11,Gradient Boosting,280.0,210.079
+Accenture,2022-08,fold0,2022,12-step,11,Gradient Boosting,147.0,239.544
+Compunnel Software,2022-08,fold0,2022,12-step,11,Gradient Boosting,181.0,173.81
+Tech Mahindra,2022-08,fold0,2022,12-step,11,Gradient Boosting,68.0,163.198
+Infosys,2022-09,fold0,2022,12-step,12,Gradient Boosting,2792.0,3629.733
+Cognizant,2022-09,fold0,2022,12-step,12,Gradient Boosting,1030.0,772.224
+Tata Consultancy Services,2022-09,fold0,2022,12-step,12,Gradient Boosting,617.0,1346.318
+Wipro,2022-09,fold0,2022,12-step,12,Gradient Boosting,525.0,422.334
+Mastech Digital,2022-09,fold0,2022,12-step,12,Gradient Boosting,366.0,360.99
+HCL America,2022-09,fold0,2022,12-step,12,Gradient Boosting,215.0,716.559
+Capgemini America,2022-09,fold0,2022,12-step,12,Gradient Boosting,185.0,265.255
+Accenture,2022-09,fold0,2022,12-step,12,Gradient Boosting,148.0,288.234
+Compunnel Software,2022-09,fold0,2022,12-step,12,Gradient Boosting,153.0,179.971
+Tech Mahindra,2022-09,fold0,2022,12-step,12,Gradient Boosting,83.0,174.254
+Infosys,2021-10,fold0,2022,12-step,1,ETS,5684.0,2924.478
+Infosys,2021-10,fold0,2022,1-step,1,ETS,5684.0,2924.478
+Infosys,2021-11,fold0,2022,12-step,2,ETS,4645.0,64.869
+Infosys,2021-11,fold0,2022,1-step,1,ETS,4645.0,64.873
+Infosys,2021-12,fold0,2022,12-step,3,ETS,7437.0,1896.149
+Infosys,2021-12,fold0,2022,1-step,1,ETS,7437.0,1897.083
+Infosys,2022-01,fold0,2022,12-step,4,ETS,6763.0,8000.973
+Infosys,2022-01,fold0,2022,1-step,1,ETS,6763.0,8006.005
+Infosys,2022-02,fold0,2022,12-step,5,ETS,6351.0,4957.511
+Infosys,2022-02,fold0,2022,1-step,1,ETS,6351.0,4960.547
+Infosys,2022-03,fold0,2022,12-step,6,ETS,7315.0,10710.706
+Infosys,2022-03,fold0,2022,1-step,1,ETS,7315.0,10717.528
+Infosys,2022-04,fold0,2022,12-step,7,ETS,39894.0,18618.131
+Infosys,2022-04,fold0,2022,1-step,1,ETS,39894.0,18629.278
+Infosys,2022-05,fold0,2022,12-step,8,ETS,9143.0,30250.22
+Infosys,2022-05,fold0,2022,1-step,1,ETS,9143.0,30270.639
+Infosys,2022-06,fold0,2022,12-step,9,ETS,3044.0,9042.96
+Infosys,2022-06,fold0,2022,1-step,1,ETS,3044.0,9047.982
+Infosys,2022-07,fold0,2022,12-step,10,ETS,513.0,4882.025
+Infosys,2022-07,fold0,2022,1-step,1,ETS,513.0,4884.204
+Infosys,2022-08,fold0,2022,12-step,11,ETS,4605.0,6425.15
+Infosys,2022-08,fold0,2022,1-step,1,ETS,4605.0,6426.571
+Infosys,2022-09,fold0,2022,12-step,12,ETS,2792.0,7857.281
+Infosys,2022-09,fold0,2022,1-step,1,ETS,2792.0,7858.756
+Cognizant,2021-10,fold0,2022,12-step,1,ETS,999.0,455.532
+Cognizant,2021-10,fold0,2022,1-step,1,ETS,999.0,455.532
+Cognizant,2021-11,fold0,2022,12-step,2,ETS,734.0,292.92
+Cognizant,2021-11,fold0,2022,1-step,1,ETS,734.0,292.943
+Cognizant,2021-12,fold0,2022,12-step,3,ETS,709.0,793.948
+Cognizant,2021-12,fold0,2022,1-step,1,ETS,709.0,794.083
+Cognizant,2022-01,fold0,2022,12-step,4,ETS,934.0,537.101
+Cognizant,2022-01,fold0,2022,1-step,1,ETS,934.0,537.186
+Cognizant,2022-02,fold0,2022,12-step,5,ETS,768.0,648.951
+Cognizant,2022-02,fold0,2022,1-step,1,ETS,768.0,649.09
+Cognizant,2022-03,fold0,2022,12-step,6,ETS,894.0,734.115
+Cognizant,2022-03,fold0,2022,1-step,1,ETS,894.0,734.285
+Cognizant,2022-04,fold0,2022,12-step,7,ETS,897.0,996.882
+Cognizant,2022-04,fold0,2022,1-step,1,ETS,897.0,997.132
+Cognizant,2022-05,fold0,2022,12-step,8,ETS,2427.0,768.738
+Cognizant,2022-05,fold0,2022,1-step,1,ETS,2427.0,768.922
+Cognizant,2022-06,fold0,2022,12-step,9,ETS,1738.0,1315.875
+Cognizant,2022-06,fold0,2022,1-step,1,ETS,1738.0,1316.343
+Cognizant,2022-07,fold0,2022,12-step,10,ETS,817.0,1266.063
+Cognizant,2022-07,fold0,2022,1-step,1,ETS,817.0,1266.548
+Cognizant,2022-08,fold0,2022,12-step,11,ETS,1059.0,1295.607
+Cognizant,2022-08,fold0,2022,1-step,1,ETS,1059.0,1296.046
+Cognizant,2022-09,fold0,2022,12-step,12,ETS,1030.0,1561.279
+Cognizant,2022-09,fold0,2022,1-step,1,ETS,1030.0,1561.777
+Tata Consultancy Services,2021-10,fold0,2022,12-step,1,ETS,761.0,181.432
+Tata Consultancy Services,2021-10,fold0,2022,1-step,1,ETS,761.0,181.432
+Tata Consultancy Services,2021-11,fold0,2022,12-step,2,ETS,698.0,51.8
+Tata Consultancy Services,2021-11,fold0,2022,1-step,1,ETS,698.0,51.808
+Tata Consultancy Services,2021-12,fold0,2022,12-step,3,ETS,663.0,120.077
+Tata Consultancy Services,2021-12,fold0,2022,1-step,1,ETS,663.0,120.126
+Tata Consultancy Services,2022-01,fold0,2022,12-step,4,ETS,877.0,233.375
+Tata Consultancy Services,2022-01,fold0,2022,1-step,1,ETS,877.0,233.509
+Tata Consultancy Services,2022-02,fold0,2022,12-step,5,ETS,1050.0,349.144
+Tata Consultancy Services,2022-02,fold0,2022,1-step,1,ETS,1050.0,349.39
+Tata Consultancy Services,2022-03,fold0,2022,12-step,6,ETS,873.0,941.285
+Tata Consultancy Services,2022-03,fold0,2022,1-step,1,ETS,873.0,942.051
+Tata Consultancy Services,2022-04,fold0,2022,12-step,7,ETS,1597.0,1752.234
+Tata Consultancy Services,2022-04,fold0,2022,1-step,1,ETS,1597.0,1753.647
+Tata Consultancy Services,2022-05,fold0,2022,12-step,8,ETS,1417.0,1587.377
+Tata Consultancy Services,2022-05,fold0,2022,1-step,1,ETS,1417.0,1588.642
+Tata Consultancy Services,2022-06,fold0,2022,12-step,9,ETS,1787.0,1394.39
+Tata Consultancy Services,2022-06,fold0,2022,1-step,1,ETS,1787.0,1395.486
+Tata Consultancy Services,2022-07,fold0,2022,12-step,10,ETS,747.0,762.415
+Tata Consultancy Services,2022-07,fold0,2022,1-step,1,ETS,747.0,763.033
+Tata Consultancy Services,2022-08,fold0,2022,12-step,11,ETS,660.0,632.903
+Tata Consultancy Services,2022-08,fold0,2022,1-step,1,ETS,660.0,633.415
+Tata Consultancy Services,2022-09,fold0,2022,12-step,12,ETS,617.0,1250.78
+Tata Consultancy Services,2022-09,fold0,2022,1-step,1,ETS,617.0,1251.797
+Wipro,2021-10,fold0,2022,12-step,1,ETS,395.0,132.495
+Wipro,2021-10,fold0,2022,1-step,1,ETS,395.0,132.495
+Wipro,2021-11,fold0,2022,12-step,2,ETS,355.0,8.471
+Wipro,2021-11,fold0,2022,1-step,1,ETS,355.0,8.472
+Wipro,2021-12,fold0,2022,12-step,3,ETS,817.0,228.092
+Wipro,2021-12,fold0,2022,1-step,1,ETS,817.0,228.2
+Wipro,2022-01,fold0,2022,12-step,4,ETS,92.0,156.141
+Wipro,2022-01,fold0,2022,1-step,1,ETS,92.0,156.235
+Wipro,2022-02,fold0,2022,12-step,5,ETS,144.0,1510.081
+Wipro,2022-02,fold0,2022,1-step,1,ETS,144.0,1510.907
+Wipro,2022-03,fold0,2022,12-step,6,ETS,600.0,642.584
+Wipro,2022-03,fold0,2022,1-step,1,ETS,600.0,642.784
+Wipro,2022-04,fold0,2022,12-step,7,ETS,3767.0,1567.606
+Wipro,2022-04,fold0,2022,1-step,1,ETS,3767.0,1568.084
+Wipro,2022-05,fold0,2022,12-step,8,ETS,1073.0,1453.906
+Wipro,2022-05,fold0,2022,1-step,1,ETS,1073.0,1454.477
+Wipro,2022-06,fold0,2022,12-step,9,ETS,421.0,527.176
+Wipro,2022-06,fold0,2022,1-step,1,ETS,421.0,527.367
+Wipro,2022-07,fold0,2022,12-step,10,ETS,352.0,470.245
+Wipro,2022-07,fold0,2022,1-step,1,ETS,352.0,470.405
+Wipro,2022-08,fold0,2022,12-step,11,ETS,179.0,818.115
+Wipro,2022-08,fold0,2022,1-step,1,ETS,179.0,818.369
+Wipro,2022-09,fold0,2022,12-step,12,ETS,525.0,641.605
+Wipro,2022-09,fold0,2022,1-step,1,ETS,525.0,641.707
+Mastech Digital,2021-10,fold0,2022,12-step,1,ETS,450.0,467.312
+Mastech Digital,2021-10,fold0,2022,1-step,1,ETS,450.0,467.312
+Mastech Digital,2021-11,fold0,2022,12-step,2,ETS,336.0,189.701
+Mastech Digital,2021-11,fold0,2022,1-step,1,ETS,336.0,189.7
+Mastech Digital,2021-12,fold0,2022,12-step,3,ETS,360.0,367.525
+Mastech Digital,2021-12,fold0,2022,1-step,1,ETS,360.0,367.545
+Mastech Digital,2022-01,fold0,2022,12-step,4,ETS,630.0,384.684
+Mastech Digital,2022-01,fold0,2022,1-step,1,ETS,630.0,384.704
+Mastech Digital,2022-02,fold0,2022,12-step,5,ETS,648.0,423.651
+Mastech Digital,2022-02,fold0,2022,1-step,1,ETS,648.0,423.695
+Mastech Digital,2022-03,fold0,2022,12-step,6,ETS,702.0,499.419
+Mastech Digital,2022-03,fold0,2022,1-step,1,ETS,702.0,499.493
+Mastech Digital,2022-04,fold0,2022,12-step,7,ETS,690.0,498.654
+Mastech Digital,2022-04,fold0,2022,1-step,1,ETS,690.0,498.746
+Mastech Digital,2022-05,fold0,2022,12-step,8,ETS,510.0,456.377
+Mastech Digital,2022-05,fold0,2022,1-step,1,ETS,510.0,456.477
+Mastech Digital,2022-06,fold0,2022,12-step,9,ETS,342.0,506.36
+Mastech Digital,2022-06,fold0,2022,1-step,1,ETS,342.0,506.478
+Mastech Digital,2022-07,fold0,2022,12-step,10,ETS,420.0,526.775
+Mastech Digital,2022-07,fold0,2022,1-step,1,ETS,420.0,526.878
+Mastech Digital,2022-08,fold0,2022,12-step,11,ETS,396.0,497.895
+Mastech Digital,2022-08,fold0,2022,1-step,1,ETS,396.0,497.981
+Mastech Digital,2022-09,fold0,2022,12-step,12,ETS,366.0,470.836
+Mastech Digital,2022-09,fold0,2022,1-step,1,ETS,366.0,470.907
+HCL America,2021-10,fold0,2022,12-step,1,ETS,191.0,419.846
+HCL America,2021-10,fold0,2022,1-step,1,ETS,191.0,419.846
+HCL America,2021-11,fold0,2022,12-step,2,ETS,223.0,221.879
+HCL America,2021-11,fold0,2022,1-step,1,ETS,223.0,221.862
+HCL America,2021-12,fold0,2022,12-step,3,ETS,244.0,330.738
+HCL America,2021-12,fold0,2022,1-step,1,ETS,244.0,330.712
+HCL America,2022-01,fold0,2022,12-step,4,ETS,303.0,270.088
+HCL America,2022-01,fold0,2022,1-step,1,ETS,303.0,270.059
+HCL America,2022-02,fold0,2022,12-step,5,ETS,238.0,259.345
+HCL America,2022-02,fold0,2022,1-step,1,ETS,238.0,259.32
+HCL America,2022-03,fold0,2022,12-step,6,ETS,285.0,264.226
+HCL America,2022-03,fold0,2022,1-step,1,ETS,285.0,264.198
+HCL America,2022-04,fold0,2022,12-step,7,ETS,213.0,259.532
+HCL America,2022-04,fold0,2022,1-step,1,ETS,213.0,259.507
+HCL America,2022-05,fold0,2022,12-step,8,ETS,788.0,619.051
+HCL America,2022-05,fold0,2022,1-step,1,ETS,788.0,618.978
+HCL America,2022-06,fold0,2022,12-step,9,ETS,345.0,434.373
+HCL America,2022-06,fold0,2022,1-step,1,ETS,345.0,434.333
+HCL America,2022-07,fold0,2022,12-step,10,ETS,266.0,1847.59
+HCL America,2022-07,fold0,2022,1-step,1,ETS,266.0,1847.375
+HCL America,2022-08,fold0,2022,12-step,11,ETS,228.0,252.182
+HCL America,2022-08,fold0,2022,1-step,1,ETS,228.0,252.103
+HCL America,2022-09,fold0,2022,12-step,12,ETS,215.0,321.375
+HCL America,2022-09,fold0,2022,1-step,1,ETS,215.0,321.272
+Capgemini America,2021-10,fold0,2022,12-step,1,ETS,347.0,95.727
+Capgemini America,2021-10,fold0,2022,1-step,1,ETS,347.0,95.727
+Capgemini America,2021-11,fold0,2022,12-step,2,ETS,275.0,50.816
+Capgemini America,2021-11,fold0,2022,1-step,1,ETS,275.0,50.827
+Capgemini America,2021-12,fold0,2022,12-step,3,ETS,271.0,124.749
+Capgemini America,2021-12,fold0,2022,1-step,1,ETS,271.0,124.822
+Capgemini America,2022-01,fold0,2022,12-step,4,ETS,245.0,146.826
+Capgemini America,2022-01,fold0,2022,1-step,1,ETS,245.0,146.957
+Capgemini America,2022-02,fold0,2022,12-step,5,ETS,250.0,168.894
+Capgemini America,2022-02,fold0,2022,1-step,1,ETS,250.0,169.092
+Capgemini America,2022-03,fold0,2022,12-step,6,ETS,312.0,235.497
+Capgemini America,2022-03,fold0,2022,1-step,1,ETS,312.0,235.837
+Capgemini America,2022-04,fold0,2022,12-step,7,ETS,261.0,192.703
+Capgemini America,2022-04,fold0,2022,1-step,1,ETS,261.0,193.03
+Capgemini America,2022-05,fold0,2022,12-step,8,ETS,483.0,321.403
+Capgemini America,2022-05,fold0,2022,1-step,1,ETS,483.0,322.023
+Capgemini America,2022-06,fold0,2022,12-step,9,ETS,1057.0,628.825
+Capgemini America,2022-06,fold0,2022,1-step,1,ETS,1057.0,630.195
+Capgemini America,2022-07,fold0,2022,12-step,10,ETS,196.0,233.331
+Capgemini America,2022-07,fold0,2022,1-step,1,ETS,196.0,233.904
+Capgemini America,2022-08,fold0,2022,12-step,11,ETS,280.0,280.544
+Capgemini America,2022-08,fold0,2022,1-step,1,ETS,280.0,281.278
+Capgemini America,2022-09,fold0,2022,12-step,12,ETS,185.0,246.395
+Capgemini America,2022-09,fold0,2022,1-step,1,ETS,185.0,247.077
+Accenture,2021-10,fold0,2022,12-step,1,ETS,225.0,137.858
+Accenture,2021-10,fold0,2022,1-step,1,ETS,225.0,137.858
+Accenture,2021-11,fold0,2022,12-step,2,ETS,167.0,100.343
+Accenture,2021-11,fold0,2022,1-step,1,ETS,167.0,100.351
+Accenture,2021-12,fold0,2022,12-step,3,ETS,217.0,209.251
+Accenture,2021-12,fold0,2022,1-step,1,ETS,217.0,209.287
+Accenture,2022-01,fold0,2022,12-step,4,ETS,190.0,145.59
+Accenture,2022-01,fold0,2022,1-step,1,ETS,190.0,145.623
+Accenture,2022-02,fold0,2022,12-step,5,ETS,222.0,186.867
+Accenture,2022-02,fold0,2022,1-step,1,ETS,222.0,186.927
+Accenture,2022-03,fold0,2022,12-step,6,ETS,199.0,175.574
+Accenture,2022-03,fold0,2022,1-step,1,ETS,199.0,175.645
+Accenture,2022-04,fold0,2022,12-step,7,ETS,293.0,286.754
+Accenture,2022-04,fold0,2022,1-step,1,ETS,293.0,286.895
+Accenture,2022-05,fold0,2022,12-step,8,ETS,804.0,328.386
+Accenture,2022-05,fold0,2022,1-step,1,ETS,804.0,328.573
+Accenture,2022-06,fold0,2022,12-step,9,ETS,171.0,211.32
+Accenture,2022-06,fold0,2022,1-step,1,ETS,171.0,211.484
+Accenture,2022-07,fold0,2022,12-step,10,ETS,151.0,205.817
+Accenture,2022-07,fold0,2022,1-step,1,ETS,151.0,205.994
+Accenture,2022-08,fold0,2022,12-step,11,ETS,147.0,211.63
+Accenture,2022-08,fold0,2022,1-step,1,ETS,147.0,211.824
+Accenture,2022-09,fold0,2022,12-step,12,ETS,148.0,243.447
+Accenture,2022-09,fold0,2022,1-step,1,ETS,148.0,243.678
+Compunnel Software,2021-10,fold0,2022,12-step,1,ETS,212.0,149.353
+Compunnel Software,2021-10,fold0,2022,1-step,1,ETS,212.0,149.353
+Compunnel Software,2021-11,fold0,2022,12-step,2,ETS,175.0,125.267
+Compunnel Software,2021-11,fold0,2022,1-step,1,ETS,175.0,125.272
+Compunnel Software,2021-12,fold0,2022,12-step,3,ETS,159.0,124.925
+Compunnel Software,2021-12,fold0,2022,1-step,1,ETS,159.0,124.933
+Compunnel Software,2022-01,fold0,2022,12-step,4,ETS,159.0,129.61
+Compunnel Software,2022-01,fold0,2022,1-step,1,ETS,159.0,129.622
+Compunnel Software,2022-02,fold0,2022,12-step,5,ETS,220.0,169.427
+Compunnel Software,2022-02,fold0,2022,1-step,1,ETS,220.0,169.446
+Compunnel Software,2022-03,fold0,2022,12-step,6,ETS,257.0,204.532
+Compunnel Software,2022-03,fold0,2022,1-step,1,ETS,257.0,204.56
+Compunnel Software,2022-04,fold0,2022,12-step,7,ETS,201.0,192.874
+Compunnel Software,2022-04,fold0,2022,1-step,1,ETS,201.0,192.906
+Compunnel Software,2022-05,fold0,2022,12-step,8,ETS,217.0,202.114
+Compunnel Software,2022-05,fold0,2022,1-step,1,ETS,217.0,202.147
+Compunnel Software,2022-06,fold0,2022,12-step,9,ETS,180.0,209.44
+Compunnel Software,2022-06,fold0,2022,1-step,1,ETS,180.0,209.476
+Compunnel Software,2022-07,fold0,2022,12-step,10,ETS,156.0,205.885
+Compunnel Software,2022-07,fold0,2022,1-step,1,ETS,156.0,205.918
+Compunnel Software,2022-08,fold0,2022,12-step,11,ETS,181.0,173.131
+Compunnel Software,2022-08,fold0,2022,1-step,1,ETS,181.0,173.154
+Compunnel Software,2022-09,fold0,2022,12-step,12,ETS,153.0,178.253
+Compunnel Software,2022-09,fold0,2022,1-step,1,ETS,153.0,178.277
+Tech Mahindra,2021-10,fold0,2022,12-step,1,ETS,110.0,79.046
+Tech Mahindra,2021-10,fold0,2022,1-step,1,ETS,110.0,79.046
+Tech Mahindra,2021-11,fold0,2022,12-step,2,ETS,82.0,152.447
+Tech Mahindra,2021-11,fold0,2022,1-step,1,ETS,82.0,152.454
+Tech Mahindra,2021-12,fold0,2022,12-step,3,ETS,62.0,74.42
+Tech Mahindra,2021-12,fold0,2022,1-step,1,ETS,62.0,74.418
+Tech Mahindra,2022-01,fold0,2022,12-step,4,ETS,84.0,85.391
+Tech Mahindra,2022-01,fold0,2022,1-step,1,ETS,84.0,85.385
+Tech Mahindra,2022-02,fold0,2022,12-step,5,ETS,53.0,118.852
+Tech Mahindra,2022-02,fold0,2022,1-step,1,ETS,53.0,118.843
+Tech Mahindra,2022-03,fold0,2022,12-step,6,ETS,88.0,127.709
+Tech Mahindra,2022-03,fold0,2022,1-step,1,ETS,88.0,127.684
+Tech Mahindra,2022-04,fold0,2022,12-step,7,ETS,84.0,113.914
+Tech Mahindra,2022-04,fold0,2022,1-step,1,ETS,84.0,113.881
+Tech Mahindra,2022-05,fold0,2022,12-step,8,ETS,395.0,195.175
+Tech Mahindra,2022-05,fold0,2022,1-step,1,ETS,395.0,195.105
+Tech Mahindra,2022-06,fold0,2022,12-step,9,ETS,170.0,369.971
+Tech Mahindra,2022-06,fold0,2022,1-step,1,ETS,170.0,369.857
+Tech Mahindra,2022-07,fold0,2022,12-step,10,ETS,62.0,111.135
+Tech Mahindra,2022-07,fold0,2022,1-step,1,ETS,62.0,111.087
+Tech Mahindra,2022-08,fold0,2022,12-step,11,ETS,68.0,108.425
+Tech Mahindra,2022-08,fold0,2022,1-step,1,ETS,68.0,108.366
+Tech Mahindra,2022-09,fold0,2022,12-step,12,ETS,83.0,130.496
+Tech Mahindra,2022-09,fold0,2022,1-step,1,ETS,83.0,130.41
+Infosys,2021-10,fold0,2022,12-step,1,SARIMA,5684.0,2643.244
+Infosys,2021-10,fold0,2022,1-step,1,SARIMA,5684.0,2643.244
+Infosys,2021-11,fold0,2022,12-step,2,SARIMA,4645.0,745.838
+Infosys,2021-11,fold0,2022,1-step,1,SARIMA,4645.0,941.831
+Infosys,2021-12,fold0,2022,12-step,3,SARIMA,7437.0,1748.924
+Infosys,2021-12,fold0,2022,1-step,1,SARIMA,7437.0,3051.857
+Infosys,2022-01,fold0,2022,12-step,4,SARIMA,6763.0,2586.009
+Infosys,2022-01,fold0,2022,1-step,1,SARIMA,6763.0,4018.062
+Infosys,2022-02,fold0,2022,12-step,5,SARIMA,6351.0,2298.901
+Infosys,2022-02,fold0,2022,1-step,1,SARIMA,6351.0,3080.681
+Infosys,2022-03,fold0,2022,12-step,6,SARIMA,7315.0,2354.561
+Infosys,2022-03,fold0,2022,1-step,1,SARIMA,7315.0,3208.353
+Infosys,2022-04,fold0,2022,12-step,7,SARIMA,39894.0,2542.232
+Infosys,2022-04,fold0,2022,1-step,1,SARIMA,39894.0,3590.115
+Infosys,2022-05,fold0,2022,12-step,8,SARIMA,9143.0,2661.28
+Infosys,2022-05,fold0,2022,1-step,1,SARIMA,9143.0,6154.054
+Infosys,2022-06,fold0,2022,12-step,9,SARIMA,3044.0,2236.677
+Infosys,2022-06,fold0,2022,1-step,1,SARIMA,3044.0,3256.962
+Infosys,2022-07,fold0,2022,12-step,10,SARIMA,513.0,2235.945
+Infosys,2022-07,fold0,2022,1-step,1,SARIMA,513.0,2455.9
+Infosys,2022-08,fold0,2022,12-step,11,SARIMA,4605.0,2378.956
+Infosys,2022-08,fold0,2022,1-step,1,SARIMA,4605.0,1519.968
+Infosys,2022-09,fold0,2022,12-step,12,SARIMA,2792.0,2237.325
+Infosys,2022-09,fold0,2022,1-step,1,SARIMA,2792.0,2735.687
+Cognizant,2021-10,fold0,2022,12-step,1,SARIMA,999.0,2220.25
+Cognizant,2021-10,fold0,2022,1-step,1,SARIMA,999.0,2220.25
+Cognizant,2021-11,fold0,2022,12-step,2,SARIMA,734.0,4373.376
+Cognizant,2021-11,fold0,2022,1-step,1,SARIMA,734.0,3759.557
+Cognizant,2021-12,fold0,2022,12-step,3,SARIMA,709.0,1527.87
+Cognizant,2021-12,fold0,2022,1-step,1,SARIMA,709.0,1089.473
+Cognizant,2022-01,fold0,2022,12-step,4,SARIMA,934.0,2529.643
+Cognizant,2022-01,fold0,2022,1-step,1,SARIMA,934.0,2187.375
+Cognizant,2022-02,fold0,2022,12-step,5,SARIMA,768.0,2287.606
+Cognizant,2022-02,fold0,2022,1-step,1,SARIMA,768.0,1894.169
+Cognizant,2022-03,fold0,2022,12-step,6,SARIMA,894.0,2027.764
+Cognizant,2022-03,fold0,2022,1-step,1,SARIMA,894.0,1649.054
+Cognizant,2022-04,fold0,2022,12-step,7,SARIMA,897.0,1752.146
+Cognizant,2022-04,fold0,2022,1-step,1,SARIMA,897.0,1500.36
+Cognizant,2022-05,fold0,2022,12-step,8,SARIMA,2427.0,1178.463
+Cognizant,2022-05,fold0,2022,1-step,1,SARIMA,2427.0,1038.059
+Cognizant,2022-06,fold0,2022,12-step,9,SARIMA,1738.0,1080.763
+Cognizant,2022-06,fold0,2022,1-step,1,SARIMA,1738.0,1239.331
+Cognizant,2022-07,fold0,2022,12-step,10,SARIMA,817.0,1550.163
+Cognizant,2022-07,fold0,2022,1-step,1,SARIMA,817.0,1696.135
+Cognizant,2022-08,fold0,2022,12-step,11,SARIMA,1059.0,1678.236
+Cognizant,2022-08,fold0,2022,1-step,1,SARIMA,1059.0,1486.517
+Cognizant,2022-09,fold0,2022,12-step,12,SARIMA,1030.0,1775.518
+Cognizant,2022-09,fold0,2022,1-step,1,SARIMA,1030.0,1627.23
+Tata Consultancy Services,2021-10,fold0,2022,12-step,1,SARIMA,761.0,912.609
+Tata Consultancy Services,2021-10,fold0,2022,1-step,1,SARIMA,761.0,912.609
+Tata Consultancy Services,2021-11,fold0,2022,12-step,2,SARIMA,698.0,666.303
+Tata Consultancy Services,2021-11,fold0,2022,1-step,1,SARIMA,698.0,603.317
+Tata Consultancy Services,2021-12,fold0,2022,12-step,3,SARIMA,663.0,692.077
+Tata Consultancy Services,2021-12,fold0,2022,1-step,1,SARIMA,663.0,709.875
+Tata Consultancy Services,2022-01,fold0,2022,12-step,4,SARIMA,877.0,710.318
+Tata Consultancy Services,2022-01,fold0,2022,1-step,1,SARIMA,877.0,693.854
+Tata Consultancy Services,2022-02,fold0,2022,12-step,5,SARIMA,1050.0,715.159
+Tata Consultancy Services,2022-02,fold0,2022,1-step,1,SARIMA,1050.0,802.463
+Tata Consultancy Services,2022-03,fold0,2022,12-step,6,SARIMA,873.0,802.855
+Tata Consultancy Services,2022-03,fold0,2022,1-step,1,SARIMA,873.0,990.293
+Tata Consultancy Services,2022-04,fold0,2022,12-step,7,SARIMA,1597.0,792.149
+Tata Consultancy Services,2022-04,fold0,2022,1-step,1,SARIMA,1597.0,829.246
+Tata Consultancy Services,2022-05,fold0,2022,12-step,8,SARIMA,1417.0,761.518
+Tata Consultancy Services,2022-05,fold0,2022,1-step,1,SARIMA,1417.0,1117.079
+Tata Consultancy Services,2022-06,fold0,2022,12-step,9,SARIMA,1787.0,775.388
+Tata Consultancy Services,2022-06,fold0,2022,1-step,1,SARIMA,1787.0,1088.656
+Tata Consultancy Services,2022-07,fold0,2022,12-step,10,SARIMA,747.0,708.93
+Tata Consultancy Services,2022-07,fold0,2022,1-step,1,SARIMA,747.0,1118.864
+Tata Consultancy Services,2022-08,fold0,2022,12-step,11,SARIMA,660.0,734.185
+Tata Consultancy Services,2022-08,fold0,2022,1-step,1,SARIMA,660.0,755.471
+Tata Consultancy Services,2022-09,fold0,2022,12-step,12,SARIMA,617.0,751.635
+Tata Consultancy Services,2022-09,fold0,2022,1-step,1,SARIMA,617.0,709.14
+Wipro,2021-10,fold0,2022,12-step,1,SARIMA,395.0,338.789
+Wipro,2021-10,fold0,2022,1-step,1,SARIMA,395.0,338.789
+Wipro,2021-11,fold0,2022,12-step,2,SARIMA,355.0,30.261
+Wipro,2021-11,fold0,2022,1-step,1,SARIMA,355.0,30.615
+Wipro,2021-12,fold0,2022,12-step,3,SARIMA,817.0,433.799
+Wipro,2021-12,fold0,2022,1-step,1,SARIMA,817.0,519.056
+Wipro,2022-01,fold0,2022,12-step,4,SARIMA,92.0,335.065
+Wipro,2022-01,fold0,2022,1-step,1,SARIMA,92.0,351.067
+Wipro,2022-02,fold0,2022,12-step,5,SARIMA,144.0,1090.745
+Wipro,2022-02,fold0,2022,1-step,1,SARIMA,144.0,992.237
+Wipro,2022-03,fold0,2022,12-step,6,SARIMA,600.0,530.82
+Wipro,2022-03,fold0,2022,1-step,1,SARIMA,600.0,457.384
+Wipro,2022-04,fold0,2022,12-step,7,SARIMA,3767.0,887.433
+Wipro,2022-04,fold0,2022,1-step,1,SARIMA,3767.0,895.467
+Wipro,2022-05,fold0,2022,12-step,8,SARIMA,1073.0,842.609
+Wipro,2022-05,fold0,2022,1-step,1,SARIMA,1073.0,937.271
+Wipro,2022-06,fold0,2022,12-step,9,SARIMA,421.0,422.714
+Wipro,2022-06,fold0,2022,1-step,1,SARIMA,421.0,430.312
+Wipro,2022-07,fold0,2022,12-step,10,SARIMA,352.0,415.692
+Wipro,2022-07,fold0,2022,1-step,1,SARIMA,352.0,415.568
+Wipro,2022-08,fold0,2022,12-step,11,SARIMA,179.0,700.297
+Wipro,2022-08,fold0,2022,1-step,1,SARIMA,179.0,691.787
+Wipro,2022-09,fold0,2022,12-step,12,SARIMA,525.0,466.573
+Wipro,2022-09,fold0,2022,1-step,1,SARIMA,525.0,422.034
+Mastech Digital,2021-10,fold0,2022,12-step,1,SARIMA,450.0,570.879
+Mastech Digital,2021-10,fold0,2022,1-step,1,SARIMA,450.0,570.879
+Mastech Digital,2021-11,fold0,2022,12-step,2,SARIMA,336.0,757.219
+Mastech Digital,2021-11,fold0,2022,1-step,1,SARIMA,336.0,712.498
+Mastech Digital,2021-12,fold0,2022,12-step,3,SARIMA,360.0,648.694
+Mastech Digital,2021-12,fold0,2022,1-step,1,SARIMA,360.0,526.899
+Mastech Digital,2022-01,fold0,2022,12-step,4,SARIMA,630.0,655.382
+Mastech Digital,2022-01,fold0,2022,1-step,1,SARIMA,630.0,563.706
+Mastech Digital,2022-02,fold0,2022,12-step,5,SARIMA,648.0,642.54
+Mastech Digital,2022-02,fold0,2022,1-step,1,SARIMA,648.0,636.075
+Mastech Digital,2022-03,fold0,2022,12-step,6,SARIMA,702.0,637.697
+Mastech Digital,2022-03,fold0,2022,1-step,1,SARIMA,702.0,639.08
+Mastech Digital,2022-04,fold0,2022,12-step,7,SARIMA,690.0,656.062
+Mastech Digital,2022-04,fold0,2022,1-step,1,SARIMA,690.0,672.398
+Mastech Digital,2022-05,fold0,2022,12-step,8,SARIMA,510.0,654.869
+Mastech Digital,2022-05,fold0,2022,1-step,1,SARIMA,510.0,663.38
+Mastech Digital,2022-06,fold0,2022,12-step,9,SARIMA,342.0,627.79
+Mastech Digital,2022-06,fold0,2022,1-step,1,SARIMA,342.0,588.868
+Mastech Digital,2022-07,fold0,2022,12-step,10,SARIMA,420.0,628.645
+Mastech Digital,2022-07,fold0,2022,1-step,1,SARIMA,420.0,538.151
+Mastech Digital,2022-08,fold0,2022,12-step,11,SARIMA,396.0,632.159
+Mastech Digital,2022-08,fold0,2022,1-step,1,SARIMA,396.0,570.161
+Mastech Digital,2022-09,fold0,2022,12-step,12,SARIMA,366.0,651.371
+Mastech Digital,2022-09,fold0,2022,1-step,1,SARIMA,366.0,577.89
+HCL America,2021-10,fold0,2022,12-step,1,SARIMA,191.0,329.586
+HCL America,2021-10,fold0,2022,1-step,1,SARIMA,191.0,329.586
+HCL America,2021-11,fold0,2022,12-step,2,SARIMA,223.0,332.306
+HCL America,2021-11,fold0,2022,1-step,1,SARIMA,223.0,327.775
+HCL America,2021-12,fold0,2022,12-step,3,SARIMA,244.0,330.203
+HCL America,2021-12,fold0,2022,1-step,1,SARIMA,244.0,326.904
+HCL America,2022-01,fold0,2022,12-step,4,SARIMA,303.0,330.613
+HCL America,2022-01,fold0,2022,1-step,1,SARIMA,303.0,328.105
+HCL America,2022-02,fold0,2022,12-step,5,SARIMA,238.0,331.211
+HCL America,2022-02,fold0,2022,1-step,1,SARIMA,238.0,330.485
+HCL America,2022-03,fold0,2022,12-step,6,SARIMA,285.0,331.146
+HCL America,2022-03,fold0,2022,1-step,1,SARIMA,285.0,328.402
+HCL America,2022-04,fold0,2022,12-step,7,SARIMA,213.0,330.741
+HCL America,2022-04,fold0,2022,1-step,1,SARIMA,213.0,329.494
+HCL America,2022-05,fold0,2022,12-step,8,SARIMA,788.0,329.343
+HCL America,2022-05,fold0,2022,1-step,1,SARIMA,788.0,325.716
+HCL America,2022-06,fold0,2022,12-step,9,SARIMA,345.0,328.477
+HCL America,2022-06,fold0,2022,1-step,1,SARIMA,345.0,335.782
+HCL America,2022-07,fold0,2022,12-step,10,SARIMA,266.0,321.404
+HCL America,2022-07,fold0,2022,1-step,1,SARIMA,266.0,321.802
+HCL America,2022-08,fold0,2022,12-step,11,SARIMA,228.0,330.865
+HCL America,2022-08,fold0,2022,1-step,1,SARIMA,228.0,329.293
+HCL America,2022-09,fold0,2022,12-step,12,SARIMA,215.0,329.431
+HCL America,2022-09,fold0,2022,1-step,1,SARIMA,215.0,326.358
+Capgemini America,2021-10,fold0,2022,12-step,1,SARIMA,347.0,283.918
+Capgemini America,2021-10,fold0,2022,1-step,1,SARIMA,347.0,283.918
+Capgemini America,2021-11,fold0,2022,12-step,2,SARIMA,275.0,258.519
+Capgemini America,2021-11,fold0,2022,1-step,1,SARIMA,275.0,283.6
+Capgemini America,2021-12,fold0,2022,12-step,3,SARIMA,271.0,302.496
+Capgemini America,2021-12,fold0,2022,1-step,1,SARIMA,271.0,311.239
+Capgemini America,2022-01,fold0,2022,12-step,4,SARIMA,245.0,305.402
+Capgemini America,2022-01,fold0,2022,1-step,1,SARIMA,245.0,290.301
+Capgemini America,2022-02,fold0,2022,12-step,5,SARIMA,250.0,302.222
+Capgemini America,2022-02,fold0,2022,1-step,1,SARIMA,250.0,273.017
+Capgemini America,2022-03,fold0,2022,12-step,6,SARIMA,312.0,307.802
+Capgemini America,2022-03,fold0,2022,1-step,1,SARIMA,312.0,282.019
+Capgemini America,2022-04,fold0,2022,12-step,7,SARIMA,261.0,305.894
+Capgemini America,2022-04,fold0,2022,1-step,1,SARIMA,261.0,307.812
+Capgemini America,2022-05,fold0,2022,12-step,8,SARIMA,483.0,315.621
+Capgemini America,2022-05,fold0,2022,1-step,1,SARIMA,483.0,293.345
+Capgemini America,2022-06,fold0,2022,12-step,9,SARIMA,1057.0,335.803
+Capgemini America,2022-06,fold0,2022,1-step,1,SARIMA,1057.0,408.628
+Capgemini America,2022-07,fold0,2022,12-step,10,SARIMA,196.0,304.014
+Capgemini America,2022-07,fold0,2022,1-step,1,SARIMA,196.0,516.152
+Capgemini America,2022-08,fold0,2022,12-step,11,SARIMA,280.0,306.628
+Capgemini America,2022-08,fold0,2022,1-step,1,SARIMA,280.0,250.451
+Capgemini America,2022-09,fold0,2022,12-step,12,SARIMA,185.0,311.787
+Capgemini America,2022-09,fold0,2022,1-step,1,SARIMA,185.0,298.994
+Accenture,2021-10,fold0,2022,12-step,1,SARIMA,225.0,390.017
+Accenture,2021-10,fold0,2022,1-step,1,SARIMA,225.0,390.017
+Accenture,2021-11,fold0,2022,12-step,2,SARIMA,167.0,456.347
+Accenture,2021-11,fold0,2022,1-step,1,SARIMA,167.0,409.585
+Accenture,2021-12,fold0,2022,12-step,3,SARIMA,217.0,336.042
+Accenture,2021-12,fold0,2022,1-step,1,SARIMA,217.0,275.766
+Accenture,2022-01,fold0,2022,12-step,4,SARIMA,190.0,402.142
+Accenture,2022-01,fold0,2022,1-step,1,SARIMA,190.0,369.023
+Accenture,2022-02,fold0,2022,12-step,5,SARIMA,222.0,368.488
+Accenture,2022-02,fold0,2022,1-step,1,SARIMA,222.0,317.986
+Accenture,2022-03,fold0,2022,12-step,6,SARIMA,199.0,372.066
+Accenture,2022-03,fold0,2022,1-step,1,SARIMA,199.0,336.785
+Accenture,2022-04,fold0,2022,12-step,7,SARIMA,293.0,314.628
+Accenture,2022-04,fold0,2022,1-step,1,SARIMA,293.0,278.194
+Accenture,2022-05,fold0,2022,12-step,8,SARIMA,804.0,378.873
+Accenture,2022-05,fold0,2022,1-step,1,SARIMA,804.0,373.605
+Accenture,2022-06,fold0,2022,12-step,9,SARIMA,171.0,384.033
+Accenture,2022-06,fold0,2022,1-step,1,SARIMA,171.0,445.342
+Accenture,2022-07,fold0,2022,12-step,10,SARIMA,151.0,372.351
+Accenture,2022-07,fold0,2022,1-step,1,SARIMA,151.0,317.613
+Accenture,2022-08,fold0,2022,12-step,11,SARIMA,147.0,367.179
+Accenture,2022-08,fold0,2022,1-step,1,SARIMA,147.0,307.514
+Accenture,2022-09,fold0,2022,12-step,12,SARIMA,148.0,378.873
+Accenture,2022-09,fold0,2022,1-step,1,SARIMA,148.0,316.518
+Compunnel Software,2021-10,fold0,2022,12-step,1,SARIMA,212.0,150.251
+Compunnel Software,2021-10,fold0,2022,1-step,1,SARIMA,212.0,150.251
+Compunnel Software,2021-11,fold0,2022,12-step,2,SARIMA,175.0,133.092
+Compunnel Software,2021-11,fold0,2022,1-step,1,SARIMA,175.0,175.473
+Compunnel Software,2021-12,fold0,2022,12-step,3,SARIMA,159.0,145.032
+Compunnel Software,2021-12,fold0,2022,1-step,1,SARIMA,159.0,180.634
+Compunnel Software,2022-01,fold0,2022,12-step,4,SARIMA,159.0,135.637
+Compunnel Software,2022-01,fold0,2022,1-step,1,SARIMA,159.0,146.025
+Compunnel Software,2022-02,fold0,2022,12-step,5,SARIMA,220.0,164.728
+Compunnel Software,2022-02,fold0,2022,1-step,1,SARIMA,220.0,187.1
+Compunnel Software,2022-03,fold0,2022,12-step,6,SARIMA,257.0,190.241
+Compunnel Software,2022-03,fold0,2022,1-step,1,SARIMA,257.0,239.91
+Compunnel Software,2022-04,fold0,2022,12-step,7,SARIMA,201.0,167.624
+Compunnel Software,2022-04,fold0,2022,1-step,1,SARIMA,201.0,213.406
+Compunnel Software,2022-05,fold0,2022,12-step,8,SARIMA,217.0,168.29
+Compunnel Software,2022-05,fold0,2022,1-step,1,SARIMA,217.0,194.681
+Compunnel Software,2022-06,fold0,2022,12-step,9,SARIMA,180.0,173.746
+Compunnel Software,2022-06,fold0,2022,1-step,1,SARIMA,180.0,213.047
+Compunnel Software,2022-07,fold0,2022,12-step,10,SARIMA,156.0,171.68
+Compunnel Software,2022-07,fold0,2022,1-step,1,SARIMA,156.0,176.62
+Compunnel Software,2022-08,fold0,2022,12-step,11,SARIMA,181.0,160.938
+Compunnel Software,2022-08,fold0,2022,1-step,1,SARIMA,181.0,149.032
+Compunnel Software,2022-09,fold0,2022,12-step,12,SARIMA,153.0,157.87
+Compunnel Software,2022-09,fold0,2022,1-step,1,SARIMA,153.0,173.474
+Tech Mahindra,2021-10,fold0,2022,12-step,1,SARIMA,110.0,139.83
+Tech Mahindra,2021-10,fold0,2022,1-step,1,SARIMA,110.0,139.83
+Tech Mahindra,2021-11,fold0,2022,12-step,2,SARIMA,82.0,169.102
+Tech Mahindra,2021-11,fold0,2022,1-step,1,SARIMA,82.0,164.963
+Tech Mahindra,2021-12,fold0,2022,12-step,3,SARIMA,62.0,127.539
+Tech Mahindra,2021-12,fold0,2022,1-step,1,SARIMA,62.0,118.339
+Tech Mahindra,2022-01,fold0,2022,12-step,4,SARIMA,84.0,134.541
+Tech Mahindra,2022-01,fold0,2022,1-step,1,SARIMA,84.0,124.898
+Tech Mahindra,2022-02,fold0,2022,12-step,5,SARIMA,53.0,145.428
+Tech Mahindra,2022-02,fold0,2022,1-step,1,SARIMA,53.0,138.525
+Tech Mahindra,2022-03,fold0,2022,12-step,6,SARIMA,88.0,152.145
+Tech Mahindra,2022-03,fold0,2022,1-step,1,SARIMA,88.0,137.122
+Tech Mahindra,2022-04,fold0,2022,12-step,7,SARIMA,84.0,144.9
+Tech Mahindra,2022-04,fold0,2022,1-step,1,SARIMA,84.0,136.93
+Tech Mahindra,2022-05,fold0,2022,12-step,8,SARIMA,395.0,178.58
+Tech Mahindra,2022-05,fold0,2022,1-step,1,SARIMA,395.0,168.814
+Tech Mahindra,2022-06,fold0,2022,12-step,9,SARIMA,170.0,168.481
+Tech Mahindra,2022-06,fold0,2022,1-step,1,SARIMA,170.0,182.935
+Tech Mahindra,2022-07,fold0,2022,12-step,10,SARIMA,62.0,143.822
+Tech Mahindra,2022-07,fold0,2022,1-step,1,SARIMA,62.0,143.956
+Tech Mahindra,2022-08,fold0,2022,12-step,11,SARIMA,68.0,149.17
+Tech Mahindra,2022-08,fold0,2022,1-step,1,SARIMA,68.0,136.774
+Tech Mahindra,2022-09,fold0,2022,12-step,12,SARIMA,83.0,158.644
+Tech Mahindra,2022-09,fold0,2022,1-step,1,SARIMA,83.0,146.298
+Accenture,2021-10,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",225.0,187.123
+Accenture,2021-10,fold0,2022,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",225.0,187.123
+Accenture,2021-11,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",167.0,116.436
+Accenture,2021-11,fold0,2022,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",167.0,128.072
+Accenture,2021-12,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",217.0,201.199
+Accenture,2021-12,fold0,2022,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",217.0,233.369
+Accenture,2022-01,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",190.0,181.598
+Accenture,2022-01,fold0,2022,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",190.0,207.509
+Accenture,2022-02,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",222.0,221.794
+Accenture,2022-02,fold0,2022,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",222.0,283.582
+Accenture,2022-03,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",199.0,245.047
+Accenture,2022-03,fold0,2022,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",199.0,254.236
+Accenture,2022-04,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",293.0,321.117
+Accenture,2022-04,fold0,2022,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",293.0,326.105
+Accenture,2022-05,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",804.0,368.352
+Accenture,2022-05,fold0,2022,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",804.0,310.252
+Accenture,2022-06,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",171.0,334.508
+Accenture,2022-06,fold0,2022,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",171.0,268.023
+Accenture,2022-07,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",151.0,199.21
+Accenture,2022-07,fold0,2022,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",151.0,344.192
+Accenture,2022-08,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",147.0,265.283
+Accenture,2022-08,fold0,2022,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",147.0,269.255
+Accenture,2022-09,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",148.0,259.188
+Accenture,2022-09,fold0,2022,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",148.0,298.896
+Capgemini America,2021-10,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",347.0,138.389
+Capgemini America,2021-10,fold0,2022,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",347.0,138.389
+Capgemini America,2021-11,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",275.0,81.328
+Capgemini America,2021-11,fold0,2022,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",275.0,83.314
+Capgemini America,2021-12,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",271.0,154.043
+Capgemini America,2021-12,fold0,2022,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",271.0,171.894
+Capgemini America,2022-01,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",245.0,167.073
+Capgemini America,2022-01,fold0,2022,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",245.0,188.953
+Capgemini America,2022-02,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",250.0,184.086
+Capgemini America,2022-02,fold0,2022,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",250.0,209.283
+Capgemini America,2022-03,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",312.0,237.367
+Capgemini America,2022-03,fold0,2022,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",312.0,225.449
+Capgemini America,2022-04,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",261.0,248.285
+Capgemini America,2022-04,fold0,2022,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",261.0,247.441
+Capgemini America,2022-05,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",483.0,317.348
+Capgemini America,2022-05,fold0,2022,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",483.0,301.424
+Capgemini America,2022-06,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1057.0,527.911
+Capgemini America,2022-06,fold0,2022,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",1057.0,366.697
+Capgemini America,2022-07,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",196.0,314.996
+Capgemini America,2022-07,fold0,2022,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",196.0,250.703
+Capgemini America,2022-08,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",280.0,173.837
+Capgemini America,2022-08,fold0,2022,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",280.0,260.851
+Capgemini America,2022-09,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",185.0,245.344
+Capgemini America,2022-09,fold0,2022,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",185.0,275.736
+Cognizant,2021-10,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",999.0,662.252
+Cognizant,2021-10,fold0,2022,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",999.0,662.252
+Cognizant,2021-11,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",734.0,331.265
+Cognizant,2021-11,fold0,2022,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",734.0,252.42
+Cognizant,2021-12,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",709.0,564.453
+Cognizant,2021-12,fold0,2022,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",709.0,800.331
+Cognizant,2022-01,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",934.0,570.075
+Cognizant,2022-01,fold0,2022,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",934.0,792.388
+Cognizant,2022-02,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",768.0,781.442
+Cognizant,2022-02,fold0,2022,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",768.0,979.486
+Cognizant,2022-03,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",894.0,891.017
+Cognizant,2022-03,fold0,2022,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",894.0,1113.715
+Cognizant,2022-04,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",897.0,1111.479
+Cognizant,2022-04,fold0,2022,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",897.0,1298.525
+Cognizant,2022-05,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",2427.0,1068.62
+Cognizant,2022-05,fold0,2022,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",2427.0,1220.125
+Cognizant,2022-06,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1738.0,1341.949
+Cognizant,2022-06,fold0,2022,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",1738.0,1245.126
+Cognizant,2022-07,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",817.0,1126.375
+Cognizant,2022-07,fold0,2022,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",817.0,1199.067
+Cognizant,2022-08,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1059.0,1045.418
+Cognizant,2022-08,fold0,2022,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",1059.0,1211.877
+Cognizant,2022-09,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1030.0,1043.287
+Cognizant,2022-09,fold0,2022,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",1030.0,1124.488
+Compunnel Software,2021-10,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",212.0,132.157
+Compunnel Software,2021-10,fold0,2022,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",212.0,132.157
+Compunnel Software,2021-11,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",175.0,99.094
+Compunnel Software,2021-11,fold0,2022,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",175.0,97.534
+Compunnel Software,2021-12,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",159.0,124.424
+Compunnel Software,2021-12,fold0,2022,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",159.0,129.927
+Compunnel Software,2022-01,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",159.0,117.588
+Compunnel Software,2022-01,fold0,2022,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",159.0,134.108
+Compunnel Software,2022-02,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",220.0,165.72
+Compunnel Software,2022-02,fold0,2022,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",220.0,167.56
+Compunnel Software,2022-03,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",257.0,221.63
+Compunnel Software,2022-03,fold0,2022,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",257.0,186.993
+Compunnel Software,2022-04,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",201.0,211.735
+Compunnel Software,2022-04,fold0,2022,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",201.0,182.546
+Compunnel Software,2022-05,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",217.0,218.0
+Compunnel Software,2022-05,fold0,2022,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",217.0,192.575
+Compunnel Software,2022-06,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",180.0,235.002
+Compunnel Software,2022-06,fold0,2022,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",180.0,200.403
+Compunnel Software,2022-07,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",156.0,209.688
+Compunnel Software,2022-07,fold0,2022,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",156.0,195.163
+Compunnel Software,2022-08,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",181.0,170.545
+Compunnel Software,2022-08,fold0,2022,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",181.0,173.117
+Compunnel Software,2022-09,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",153.0,163.729
+Compunnel Software,2022-09,fold0,2022,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",153.0,181.57
+HCL America,2021-10,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",191.0,502.193
+HCL America,2021-10,fold0,2022,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",191.0,502.193
+HCL America,2021-11,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",223.0,166.16
+HCL America,2021-11,fold0,2022,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",223.0,221.048
+HCL America,2021-12,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",244.0,297.031
+HCL America,2021-12,fold0,2022,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",244.0,394.257
+HCL America,2022-01,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",303.0,280.316
+HCL America,2022-01,fold0,2022,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",303.0,448.742
+HCL America,2022-02,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",238.0,297.721
+HCL America,2022-02,fold0,2022,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",238.0,530.428
+HCL America,2022-03,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",285.0,328.702
+HCL America,2022-03,fold0,2022,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",285.0,645.572
+HCL America,2022-04,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",213.0,397.138
+HCL America,2022-04,fold0,2022,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",213.0,759.747
+HCL America,2022-05,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",788.0,563.236
+HCL America,2022-05,fold0,2022,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",788.0,827.871
+HCL America,2022-06,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",345.0,617.245
+HCL America,2022-06,fold0,2022,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",345.0,948.853
+HCL America,2022-07,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",266.0,1177.968
+HCL America,2022-07,fold0,2022,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",266.0,1070.519
+HCL America,2022-08,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",228.0,290.046
+HCL America,2022-08,fold0,2022,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",228.0,446.867
+HCL America,2022-09,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",215.0,302.911
+HCL America,2022-09,fold0,2022,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",215.0,498.816
+Infosys,2021-10,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",5684.0,2690.091
+Infosys,2021-10,fold0,2022,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",5684.0,2690.091
+Infosys,2021-11,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",4645.0,79.25
+Infosys,2021-11,fold0,2022,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",4645.0,84.896
+Infosys,2021-12,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",7437.0,1557.669
+Infosys,2021-12,fold0,2022,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",7437.0,2561.092
+Infosys,2022-01,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",6763.0,4105.608
+Infosys,2022-01,fold0,2022,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",6763.0,5571.718
+Infosys,2022-02,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",6351.0,4586.27
+Infosys,2022-02,fold0,2022,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",6351.0,5085.192
+Infosys,2022-03,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",7315.0,6544.102
+Infosys,2022-03,fold0,2022,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",7315.0,6980.817
+Infosys,2022-04,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",39894.0,9244.518
+Infosys,2022-04,fold0,2022,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",39894.0,9324.701
+Infosys,2022-05,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",9143.0,14474.118
+Infosys,2022-05,fold0,2022,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",9143.0,10147.511
+Infosys,2022-06,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",3044.0,6493.076
+Infosys,2022-06,fold0,2022,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",3044.0,5122.485
+Infosys,2022-07,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",513.0,4843.564
+Infosys,2022-07,fold0,2022,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",513.0,4510.153
+Infosys,2022-08,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",4605.0,3563.842
+Infosys,2022-08,fold0,2022,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",4605.0,4712.527
+Infosys,2022-09,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",2792.0,4716.818
+Infosys,2022-09,fold0,2022,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",2792.0,3844.254
+Mastech Digital,2021-10,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",450.0,429.17
+Mastech Digital,2021-10,fold0,2022,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",450.0,429.17
+Mastech Digital,2021-11,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",336.0,178.971
+Mastech Digital,2021-11,fold0,2022,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",336.0,178.556
+Mastech Digital,2021-12,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",360.0,296.98
+Mastech Digital,2021-12,fold0,2022,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",360.0,377.797
+Mastech Digital,2022-01,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",630.0,322.234
+Mastech Digital,2022-01,fold0,2022,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",630.0,384.54
+Mastech Digital,2022-02,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",648.0,411.392
+Mastech Digital,2022-02,fold0,2022,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",648.0,462.83
+Mastech Digital,2022-03,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",702.0,478.943
+Mastech Digital,2022-03,fold0,2022,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",702.0,495.427
+Mastech Digital,2022-04,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",690.0,517.19
+Mastech Digital,2022-04,fold0,2022,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",690.0,576.208
+Mastech Digital,2022-05,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",510.0,533.202
+Mastech Digital,2022-05,fold0,2022,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",510.0,547.799
+Mastech Digital,2022-06,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",342.0,562.39
+Mastech Digital,2022-06,fold0,2022,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",342.0,537.349
+Mastech Digital,2022-07,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",420.0,514.416
+Mastech Digital,2022-07,fold0,2022,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",420.0,516.491
+Mastech Digital,2022-08,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",396.0,436.129
+Mastech Digital,2022-08,fold0,2022,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",396.0,510.052
+Mastech Digital,2022-09,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",366.0,410.92
+Mastech Digital,2022-09,fold0,2022,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",366.0,480.301
+Tata Consultancy Services,2021-10,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",761.0,336.27
+Tata Consultancy Services,2021-10,fold0,2022,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",761.0,336.27
+Tata Consultancy Services,2021-11,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",698.0,79.579
+Tata Consultancy Services,2021-11,fold0,2022,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",698.0,62.073
+Tata Consultancy Services,2021-12,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",663.0,174.304
+Tata Consultancy Services,2021-12,fold0,2022,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",663.0,300.255
+Tata Consultancy Services,2022-01,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",877.0,361.622
+Tata Consultancy Services,2022-01,fold0,2022,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",877.0,519.84
+Tata Consultancy Services,2022-02,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1050.0,484.002
+Tata Consultancy Services,2022-02,fold0,2022,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",1050.0,659.249
+Tata Consultancy Services,2022-03,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",873.0,1072.204
+Tata Consultancy Services,2022-03,fold0,2022,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",873.0,1184.797
+Tata Consultancy Services,2022-04,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1597.0,1247.639
+Tata Consultancy Services,2022-04,fold0,2022,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",1597.0,1429.563
+Tata Consultancy Services,2022-05,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1417.0,1279.451
+Tata Consultancy Services,2022-05,fold0,2022,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",1417.0,1354.474
+Tata Consultancy Services,2022-06,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1787.0,1208.806
+Tata Consultancy Services,2022-06,fold0,2022,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",1787.0,1033.675
+Tata Consultancy Services,2022-07,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",747.0,757.282
+Tata Consultancy Services,2022-07,fold0,2022,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",747.0,830.165
+Tata Consultancy Services,2022-08,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",660.0,687.605
+Tata Consultancy Services,2022-08,fold0,2022,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",660.0,874.215
+Tata Consultancy Services,2022-09,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",617.0,828.286
+Tata Consultancy Services,2022-09,fold0,2022,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",617.0,1009.432
+Tech Mahindra,2021-10,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",110.0,95.899
+Tech Mahindra,2021-10,fold0,2022,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",110.0,95.899
+Tech Mahindra,2021-11,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",82.0,113.56
+Tech Mahindra,2021-11,fold0,2022,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",82.0,116.184
+Tech Mahindra,2021-12,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",62.0,78.736
+Tech Mahindra,2021-12,fold0,2022,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",62.0,93.338
+Tech Mahindra,2022-01,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",84.0,92.048
+Tech Mahindra,2022-01,fold0,2022,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",84.0,108.407
+Tech Mahindra,2022-02,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",53.0,118.042
+Tech Mahindra,2022-02,fold0,2022,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",53.0,130.937
+Tech Mahindra,2022-03,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",88.0,139.925
+Tech Mahindra,2022-03,fold0,2022,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",88.0,143.469
+Tech Mahindra,2022-04,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",84.0,139.014
+Tech Mahindra,2022-04,fold0,2022,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",84.0,135.382
+Tech Mahindra,2022-05,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",395.0,220.277
+Tech Mahindra,2022-05,fold0,2022,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",395.0,196.981
+Tech Mahindra,2022-06,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",170.0,278.402
+Tech Mahindra,2022-06,fold0,2022,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",170.0,213.975
+Tech Mahindra,2022-07,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",62.0,138.324
+Tech Mahindra,2022-07,fold0,2022,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",62.0,149.011
+Tech Mahindra,2022-08,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",68.0,123.555
+Tech Mahindra,2022-08,fold0,2022,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",68.0,144.051
+Tech Mahindra,2022-09,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",83.0,136.181
+Tech Mahindra,2022-09,fold0,2022,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",83.0,162.53
+Wipro,2021-10,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",395.0,196.175
+Wipro,2021-10,fold0,2022,12-step,1,"Average of Ridge, GBM, ETS, SARIMA",395.0,196.175
+Wipro,2021-11,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",355.0,20.637
+Wipro,2021-11,fold0,2022,12-step,2,"Average of Ridge, GBM, ETS, SARIMA",355.0,18.372
+Wipro,2021-12,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",817.0,299.986
+Wipro,2021-12,fold0,2022,12-step,3,"Average of Ridge, GBM, ETS, SARIMA",817.0,373.36
+Wipro,2022-01,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",92.0,239.383
+Wipro,2022-01,fold0,2022,12-step,4,"Average of Ridge, GBM, ETS, SARIMA",92.0,342.786
+Wipro,2022-02,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",144.0,827.219
+Wipro,2022-02,fold0,2022,12-step,5,"Average of Ridge, GBM, ETS, SARIMA",144.0,1332.389
+Wipro,2022-03,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",600.0,571.863
+Wipro,2022-03,fold0,2022,12-step,6,"Average of Ridge, GBM, ETS, SARIMA",600.0,829.723
+Wipro,2022-04,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",3767.0,1201.162
+Wipro,2022-04,fold0,2022,12-step,7,"Average of Ridge, GBM, ETS, SARIMA",3767.0,1292.646
+Wipro,2022-05,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",1073.0,1422.291
+Wipro,2022-05,fold0,2022,12-step,8,"Average of Ridge, GBM, ETS, SARIMA",1073.0,1289.496
+Wipro,2022-06,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",421.0,505.594
+Wipro,2022-06,fold0,2022,12-step,9,"Average of Ridge, GBM, ETS, SARIMA",421.0,536.32
+Wipro,2022-07,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",352.0,509.644
+Wipro,2022-07,fold0,2022,12-step,10,"Average of Ridge, GBM, ETS, SARIMA",352.0,666.074
+Wipro,2022-08,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",179.0,741.678
+Wipro,2022-08,fold0,2022,12-step,11,"Average of Ridge, GBM, ETS, SARIMA",179.0,832.338
+Wipro,2022-09,fold0,2022,1-step,1,"Average of Ridge, GBM, ETS, SARIMA",525.0,399.913
+Wipro,2022-09,fold0,2022,12-step,12,"Average of Ridge, GBM, ETS, SARIMA",525.0,527.325

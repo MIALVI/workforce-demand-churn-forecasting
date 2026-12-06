@@ -6,3 +6,9 @@ data/raw/
 
 # Local-only study guide (never push)
 .github/PROJECT_KNOWLEDGE_BASE.md
+
+# Local virtual environment and tool-generated skill folders (never push)
+venv/
+.venv/
+.agents/
+.claude/
